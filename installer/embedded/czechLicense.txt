@@ -1,0 +1,51 @@
+﻿CENTRUM VÝKONU NEXUS - PODMÍNKY POUŽITÍ
+=======================================
+
+Před instalací si prosím pozorně přečtěte.
+
+1. CO PROGRAM DĚLÁ
+   NEXUS přímo ovládá váš hardware:
+   - Zapisuje otáčky ventilátorů, tepelný režim, podsvícení
+     klávesnice a nastavení baterie přes rozhraní WMI v HP BIOS.
+   - Na podporovaných mobilních procesorech AMD Ryzen zapisuje
+     limity příkonu (ve wattech) do SMU procesoru pomocí ovladače
+     jádra PawnIO.
+   - Vytváří, mění a aktivuje schémata napájení systému Windows.
+   - Volitelně: přetaktování (OC) grafik NVIDIA, prioritizace sítě
+     (QoS), aplikace po spuštění a úlohy čištění.
+
+2. RIZIKO
+   Tato nastavení působí na úrovni BIOS / hardwaru. Chybné nebo
+   extrémní hodnoty mohou způsobit přehřátí, nestabilitu, ztrátu dat
+   nebo poškození hardwaru. Software je poskytován "TAK, JAK JE",
+   bez jakékoli výslovné či předpokládané záruky. POUŽÍVÁTE JEJ ZCELA
+   NA VLASTNÍ NEBEZPEČÍ. Vývojář neodpovídá za žádné škody.
+
+3. KOMPATIBILITA
+   NEXUS je určen pouze pro notebooky HP (OMEN / Victus). U jiných
+   značek zůstávají funkce ventilátorů a podsvícení klávesnice
+   vypnuté. Limity příkonu CPU se zapínají jen u známých mobilních
+   řad Ryzen.
+
+4. ŽÁDNÉ PROPOJENÍ
+   NEXUS je nezávislý projekt. Není spojen se společnostmi HP Inc.,
+   OMEN, AMD ani NVIDIA, ani jimi schválen či sponzorován. Všechny
+   ochranné známky patří jejich příslušným vlastníkům.
+
+5. PawnIO
+   PawnIO je samostatný podepsaný ovladač s otevřeným zdrojovým kódem
+   od autora namazso a má vlastní licenci. Pokud ovladač nainstaloval
+   NEXUS, bude při odinstalaci NEXUS odebrán; pokud už byl
+   nainstalován, budete dotázáni.
+
+6. NASTAVENÍ
+   Vaše nastavení se ukládají do %APPDATA%\NEXUS a zůstávají
+   zachována i při aktualizacích.
+
+Volbou "Souhlasím s podmínkami licenční smlouvy" potvrzujete, že
+jste si tyto podmínky přečetli a přijímáte uvedená rizika.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus

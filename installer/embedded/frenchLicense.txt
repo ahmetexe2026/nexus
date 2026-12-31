@@ -1,0 +1,55 @@
+﻿CENTRE DE PERFORMANCES NEXUS - CONDITIONS D'UTILISATION
+=======================================================
+
+Veuillez lire attentivement avant l'installation.
+
+1. CE QUE FAIT LE LOGICIEL
+   NEXUS contrôle directement votre matériel :
+   - Écrit la vitesse des ventilateurs, le mode thermique,
+     l'éclairage du clavier et les réglages de batterie via
+     l'interface WMI du HP BIOS.
+   - Sur les processeurs mobiles AMD Ryzen pris en charge, écrit des
+     limites de puissance (watts) dans le SMU du CPU via le pilote
+     noyau PawnIO.
+   - Crée, modifie et active des modes d'alimentation Windows.
+   - En option : overclocking (OC) du GPU NVIDIA, priorisation réseau
+     (QoS), applications de démarrage et tâches de nettoyage.
+
+2. RISQUES
+   Ces réglages agissent au niveau du BIOS / du matériel. Des valeurs
+   incorrectes ou extrêmes peuvent provoquer une surchauffe, une
+   instabilité, une perte de données ou des dommages matériels. Le
+   logiciel est fourni "EN L'ÉTAT", sans aucune garantie, expresse
+   ou implicite. VOUS L'UTILISEZ ENTIÈREMENT À VOS PROPRES RISQUES.
+   Le développeur ne peut être tenu responsable d'aucun dommage.
+
+3. COMPATIBILITÉ
+   NEXUS est conçu uniquement pour les ordinateurs portables HP
+   (OMEN / Victus). Sur les autres marques, les fonctions de
+   ventilation et d'éclairage du clavier restent désactivées. Les
+   limites de puissance du CPU ne sont activées que sur les familles
+   Ryzen mobiles connues.
+
+4. AUCUNE AFFILIATION
+   NEXUS est un projet indépendant. Il n'est ni affilié à, ni
+   approuvé ou sponsorisé par HP Inc., OMEN, AMD ou NVIDIA. Toutes
+   les marques appartiennent à leurs propriétaires respectifs.
+
+5. PawnIO
+   PawnIO est un pilote distinct, signé et open source, développé par
+   namazso et soumis à sa propre licence. Si NEXUS a installé le
+   pilote, il est supprimé lors de la désinstallation de NEXUS ; s'il
+   était déjà présent, la question vous est posée.
+
+6. PARAMÈTRES
+   Vos paramètres sont enregistrés dans %APPDATA%\NEXUS et sont
+   conservés lors des mises à jour.
+
+En sélectionnant "Je comprends et j'accepte les termes du contrat de
+licence", vous confirmez avoir lu ces conditions et en accepter les
+risques.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus

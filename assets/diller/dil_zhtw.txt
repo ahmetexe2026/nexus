@@ -1,0 +1,859 @@
+Kontrol Paneli	控制面板
+Fan & Soğutma	風扇與散熱
+GPU & Overclock	GPU與超頻
+Klavye ışığı	鍵盤燈光
+Optimizasyon	最佳化
+Başlangıç	啟動項
+Ayarlar	設定
+PERFORMANS MERKEZİ	性能中心
+NEXUS Performans Merkezi	NEXUS 性能中心
+Başlangıç Uygulamaları	啟動應用
+Bir mod seç: Windows güç planı + HP BIOS termal modu + GPU gücü birlikte ayarlanır.	選擇模式：Windows電源計劃、HP BIOS散熱模式和GPU功率會一起設定。
+CANLI DURUM	實時狀態
+Telemetri oyun açıkken durur — FPS'e dokunmaz	游戲時遙測暫停 — 不影響FPS
+AKTİF MOD	當前模式
+Yönetici yetkisi aktif	管理員權限已啟用
+HP BIOS bağlı	HP BIOS已連接
+OMEN tuşu: aç / gizle  ·  kapatınca tepside çalışır	OMEN鍵：顯示 / 隱藏  ·  關閉后在托盤中繼續運行
+DURUM	狀態
+Hazır	就緒
+Oyun yok	無游戲
+Oyunda: 	游戲中： 
+Oyun algılama: 	游戲檢測： 
+Fan: 	風扇： 
+  ·  Oyun alg.: 	  ·  游戲檢測： 
+AÇIK	開
+KAPALI	已關閉
+Sessiz	安靜
+Dengeli	平衡
+PERFORMANS	性能
+maksimum	最大
+PİL · SERİN · SESSİZ	電池 · 涼爽 · 安靜
+Günlük kullanım	日常使用
+OYUN · İÇERİK	游戲 · 創作
+ADAPTÖR TAKILI OLMALI	需接電源
+Turbo kapalı, CPU en fazla 15 W, GPU temel güçte. Pil ömrü, serinlik, düşük fan sesi.	睿頻關閉，CPU最高15 W，GPU基礎功率。續航長、涼爽、風扇安靜。
+CPU en fazla 20 W, akıllı boost + Dynamic Boost. Tarayıcı, ofis, video, hafif oyun.	CPU最高20 W，智慧睿頻 + Dynamic Boost。瀏覽器、辦公、影片、輕度游戲。
+CPU en fazla 30 W, HP performans termal modu, GPU tam güç (cTGP + Dynamic Boost).	CPU最高30 W，HP性能散熱模式，GPU滿功率（cTGP + Dynamic Boost）。
+CPU 15 W · Boost kapalı · GPU temel	CPU 15 W · 睿頻關 · GPU基礎
+CPU 20 W · EPP 50 · DB açık	CPU 20 W · EPP 50 · DB開
+CPU 30 W · BIOS perf · GPU maks	CPU 30 W · BIOS性能 · GPU最大
+, CPU sınırı yok (PawnIO)	，無CPU限制（PawnIO）
+Her şey tavanda: GPU tam güç, CPU uyanık, fanlar MAX (ayarlanabilir).	一切拉滿：GPU滿功率，CPU始終喚醒，風扇MAX（可調）。
+Boost kapalı · GPU temel	睿頻關 · GPU基礎
+Boost · EPP 40 · DB açık	睿頻 · EPP 40 · DB開
+BIOS perf · GPU maks · EPP 15	BIOS性能 · GPU最大 · EPP 15
+EPP 0 · Min %100 · Fan MAX	EPP 0 · 最低100% · 風扇MAX
+aktif	使用中
+UYGULANIYOR	正在應用
+ modu uygulanıyor…	 模式正在應用…
+ modu uygulandı	 模式已應用
+Windows varsayılanı	Windows預設
+  ·  BIOS 	  ·  BIOS 
+VARSAYILAN	預設
+, GPU 	，GPU 
+Temel	基礎
+  ·  Uyarı: pilde çalışıyorsun	  ·  注意：正在使用電池
+Hata: 	錯誤： 
+Performans modu uygulandı  ·  BIOS performans, GPU maksimum	已應用性能模式  ·  BIOS性能，GPU最大
+CPU KULLANIM	CPU占用
+CPU FREKANS	CPU頻率
+BELLEK	記憶體
+FANLAR	風扇
+GPU KULLANIM	GPU占用
+GPU Sıcaklık	GPU溫度
+GPU GÜÇ	GPU功耗
+GPU SAAT	GPU頻率
+ iş parçacığı	 線程
+taban 	基礎 
+en hızlı çekirdek · ort. 	最快核心 · 平均 
+Uykuda	休眠
+pil tasarrufu	省電
+NVML yok	無NVML
+BIOS YOK	無BIOS
+Normal	普通
+ılık	偏熱
+sıcak	熱
+bellek 	記憶體 
+Adaptör  ·  %	電源  ·  %
+Pilde  ·  %	電池  ·  %
+Akıllı Mod (AI)	智慧模式（AI）
+Kapalı — modu sen seçiyorsun	關閉 — 由你選擇模式
+İzleniyor… (birkaç saniye içinde karar verir)	監測中…（幾秒內決定）
+İzleniyor: 	監測中： 
+ (bu panel)	 （本面板）
+Akıllı Mod açık: mod ve fanlar otomatik yönetilecek	智慧模式已開啟：模式和風扇將自動管理
+Akıllı Mod kapalı	智慧模式已關閉
+Oyun: 	游戲： 
+ (tam ekran)	 （全螢幕）
+ → Maksimum	 → 最大
+ → Performans	 → 性能
+Pilde oyun: 	電池游戲： 
+Pilde yoğun iş → Dengeli	電池高負載 → 平衡
+Pilde → Sessiz (pil tasarrufu)	使用電池 → 安靜（省電）
+ → Sessiz (pil koruma)	 → 安靜（電池保護）
+Pil %	電池 %
+Öğrenilen: 	已學習： 
+Yoğun iş (CPU %	高負載（CPU %
+Boşta → Dengeli	空閑 → 平衡
+  ·  ısı koruması: fanlar MAX	  ·  過熱保護：風扇MAX
+GPU maks. güç	GPU最大功率
+GPU Dynamic Boost	GPU Dynamic Boost
+GPU temel güç	GPU基礎功率
+AI öğrendi: 	AI已學習： 
+ (bu uygulamaya dönünce otomatik)	 （回到此應用時自動）
+AI yönetiyor · 	AI管理中 · 
+Ön plandaki uygulamayı, tam ekranı, CPU/GPU yükünü, sıcaklığı ve pili izler; modu ve fanları kendisi seçer. Elle seçtiğin modu uygulamaya göre öğrenir.	監測前臺應用、全螢幕、CPU/GPU負載、溫度和電池，自動選擇模式和風扇。會按應用記住你手動選擇的模式。
+HP BIOS üzerinden doğrudan fan kontrolü. Ayarlar 60 sn'de bir tazelenir (BIOS 120 sn'de geri alır).	通過HP BIOS直接控制風扇。設定每60秒刷新一次（BIOS會在120秒后恢復）。
+CPU fanı	CPU風扇
+GPU fanı	GPU風扇
+FAN MODU	風扇模式
+maks ~	最高 ~
+HP BIOS fan kontrolü hazır	HP BIOS風扇控制已就緒
+HP BIOS erişimi yok	無法訪問HP BIOS
+BIOS kontrol ediliyor…	正在檢查BIOS…
+HP BIOS fan kontrolü kullanılamıyor	HP BIOS風扇控制不可用
+otomatik	自動
+manuel	手動
+Akıllı Eğri	智慧曲線
+eğri	曲線
+BIOS eğrisi · fanlar durmaz	BIOS曲線 · 風扇不停轉
+uykuda (pil tasarrufu)	休眠（省電）
+GPU uykuda	GPU休眠
+Fanlar HP BIOS'un kendi eğrisiyle çalışır. HP'nin eğrisi düşük sıcaklıkta fanları tamamen durduruyor; NEXUS bunu engeller: fanlar durursa en düşük kademede (~1800 / 2100 rpm) döndürür, 65°C üstünde kontrolü tekrar BIOS'a bırakır.\n\n	風扇按HP BIOS自帶曲線運行。HP曲線在低溫時會讓風扇完全停轉；NEXUS會阻止這種情況：風扇停轉時以最低檔（約1800 / 2100 rpm）運轉，超過65°C再交還BIOS控制。\n\n
+Fanlar BIOS otomatik kontrolünde (durma engelli)	風扇由BIOS自動控制（防止停轉）
+Tüm fanlar tam hız ~5500 rpm	所有風扇全速 約5500 rpm
+CPU / GPU fanını sabit hıza al	CPU / GPU風扇固定轉速
+Sıcaklığa göre senin eğrin	按溫度自定義曲線
+MANUEL HIZ	手動轉速
+İkisini eşitle	兩者同步
+Fanlar HP BIOS'un kendi eğrisiyle çalışır (fabrika davranışı).\n\n	風扇按HP BIOS自帶曲線運行（出廠行為）。\n\n
+İpucu: Performans/Maksimum modda BIOS zaten daha agresif soğutur. Oyunda sıcaklık 85°C üstüne çıkıyorsa 	提示：在性能/最大模式下BIOS散熱已更積極。如果游戲中溫度超過85°C， 
+"Akıllı Eğri" veya "Maksimum" kullan; GPU daha uzun süre yüksek boost'ta kalır = daha stabil FPS.	請使用"智慧曲線"或"最大"；GPU能更久保持高睿頻 = FPS更穩定。
+Tüm fanlar tam hızda (yaklaşık 5500 rpm). En serin ve en gürültülü ayar.\n\n	所有風扇全速（約5500 rpm）。最涼、最吵的設定。\n\n
+Uzun oyun oturumlarında GPU/CPU'nun ısıdan dolayı hız düşürmesini (throttling) en aza indirir.\n	在長時間游戲中盡量減少GPU/CPU因過熱降頻（throttling）。\n
+Uygulama kapanınca fanlar otomatik olarak BIOS kontrolüne geri döner.	關閉應用后，風扇會自動交還BIOS控制。
+Maksimum mod aktif → fanlar şu an MAX (Ayarlar'dan değiştirilebilir)	最大模式已啟用 → 風扇當前為MAX（可在設定中更改）
+Fanlar BIOS otomatik kontrolünde	風扇由BIOS自動控制
+Fanlar MAKSİMUM	風扇最大
+ (pilde: manuel tam hız)	 （電池：手動全速）
+Hedef: CPU 	目標：CPU 
+Fanlar: Maksimum	風扇：最大
+Fanlar: Otomatik	風扇：自動
+RTX 4070 güç limiti (HP BIOS) ve saat ofsetleri (NVIDIA NVAPI). Afterburner gerekmez.	RTX 4070功率限制（HP BIOS）和頻率偏移（NVIDIA NVAPI）。無需Afterburner。
+GPU GÜÇ LİMİTİ (TGP)	GPU功率限制（TGP）
+cTGP = HP'nin özel güç sınırı, Dynamic Boost = CPU'dan GPU'ya güç aktarımı. İkisi açıkken RTX 4070 en yüksek watt'ı çeker = en çok FPS. Modlar bunu otomatik ayarlar, burada elle değiştirebilirsin.	cTGP = HP專屬功率上限，Dynamic Boost = 將CPU功率轉移給GPU。兩者都開啟時RTX 4070功耗最高 = FPS最高。模式會自動設定，也可以在這里手動更改。
+cTGP kapalı · DB kapalı	cTGP關 · DB關
+cTGP kapalı · DB açık	cTGP關 · DB開
+cTGP açık · DB açık	cTGP開 · DB開
+Şu an: 	當前： 
+OKUNAMADI	無法讀取
+OVERCLOCK (P0 SAAT OFSETİ)	超頻（P0頻率偏移）
+Önce "Güvenli" ile başla, oyunda çökme/artefakt yoksa artır. Ofsetler yeniden başlatınca sıfırlanır; "açılışta uygula" açıksa uygulama tekrar uygular.	先從"安全"開始，游戲中無崩潰/花屏再提高。偏移在重啟后歸零；若開啟"啟動時應用"，應用會重新應用。
+Çekirdek saati	核心頻率
+Bellek saati	顯示記憶體頻率
+STOK	預設
+GÜVENLİ	安全
+Agresif	激進
+Uygula	應用
+Sıfırla	重置
+Açılışta uygula	啟動時應用
+Şu an: çekirdek 	當前：核心 
+ · bellek 	 · 顯示記憶體 
+NVAPI hazır · OC yapılabilir	NVAPI就緒 · 可超頻
+NVAPI kontrol ediliyor…	正在檢查NVAPI…
+NVAPI okunamadı	無法讀取NVAPI
+NVAPI YOK	無NVAPI
+MSI AFTERBURNER ÇAKIŞMASI	與MSI AFTERBURNER沖突
+Devre dışı bırak	禁用
+Afterburner yüklü değil, çakışma yok.	未安裝Afterburner，無沖突。
+Afterburner ÇALIŞIYOR	Afterburner正在運行
+Afterburner kapalı	Afterburner已關閉
+, Windows açılışında başlıyor	，隨Windows啟動
+. Açılışta GPU'ya 	。啟動時對GPU應用 
+ OC uyguluyor.	 超頻。
+ Kendi eğrisi bu uygulamanın OC'sinin üstüne eklenir; ikisini aynı anda kullanma.	 它的曲線會疊加在本應用的超頻上；請勿同時使用。
+Afterburner stoka döndürülüp kapatılacak ve Windows açılışında başlamayacak. OC artık bu uygulamadan yapılacak. Devam?	Afterburner將恢復預設、關閉，且不再隨Windows啟動。今后超頻由本應用完成。繼續嗎？
+Afterburner devre dışı bırakıldı	Afterburner已禁用
+OC uygulandı: çekirdek 	超頻已應用：核心 
+ / bellek 	 / 顯示記憶體 
+OC uygulanamadı: 	無法應用超頻： 
+GPU güç limiti güncellendi (sonraki mod seçimine kadar geçerli)	GPU功率限制已更新（到下次選擇模式前有效）
+GPU güç limiti ayarlanamadı (kod 	無法設定GPU功率限制（代碼 
+Victus 16 tek bölge RGB, doğrudan HP BIOS üzerinden. Oyunda efekt durur, takılma olmaz.	Victus 16 單區RGB，直接通過HP BIOS控制。游戲中效果暫停，不會卡頓。
+ÖNİZLEME  ·  Victus tek bölge RGB (tüm klavye aynı renkte yanar)	預覽  ·  Victus 單區RGB（整個鍵盤同一種顏色）
+Sabit	常亮
+Renk 1	顏色1
+Nefes	呼吸
+Söner / yanar	漸暗 / 漸亮
+Kalp Atışı	心跳
+Tuk-tuk nabız	怦怦脈動
+Flaş	閃爍
+Hızlı çakma	快速閃爍
+İki Renk	雙色
+Renk 1 ↔ Renk 2	顏色1 ↔ 顏色2
+Renk Döngüsü	顏色循環
+Gökkuşağı	彩虹
+Ateş	火焰
+Titreyen alev	搖曳的火焰
+Mum	燭光
+Sıcak titreşim	暖色閃動
+Okyanus	海洋
+Mavi dalgalar	藍色波浪
+Polis	警燈
+Kırmızı / mavi	紅 / 藍
+CPU SICAKLIK	CPU溫度
+Yeşil → kırmızı	綠 → 紅
+Işık kapalı	燈光關閉
+RENK	顏色
+Renk 1  (ana)	顏色1（主色）
+Renk 2  (İki Renk efekti)	顏色2（雙色效果）
+Özel renk…	自定義顏色…
+OMEN teması	OMEN主題
+Parlaklık	亮度
+Efekt hızı	效果速度
+yavaş	慢
+orta	中
+hızlı	快
+Oyunda efekti durdur	游戲中停止效果
+Oyun algılanınca efekt yazmayı bırakır, klavye sabit renkte kalır. Takılmayı önler, açık kalması önerilir.	檢測到游戲時停止寫入效果，鍵盤保持固定顏色。可防止卡頓，建議開啟。
+OMEN LIGHT STUDIO	OMEN LIGHT STUDIO
+Light Studio'yu kaldır	卸載Light Studio
+Şu an klavyeyi Light Studio yönetiyor. Bir efekt veya renk seçince bu uygulama devralır.	當前鍵盤由Light Studio控制。選擇效果或顏色后由本應用接管。
+Yüklü. Bu uygulama klavyeyi yönettiği için Light Studio durduruldu; kaldırırsan açılışta tekrar başlamaz.	已安裝。由于本應用管理鍵盤，Light Studio已停止；卸載后不會再隨Windows啟動。
+OMEN Light Studio kaldırılacak; klavye ışığı artık bu uygulamadan yönetilecek (efektler dahil). Microsoft Store'dan tekrar kurulabilir. Devam edilsin mi?	將卸載OMEN Light Studio；鍵盤燈光（含效果）今后由本應用管理。可從Microsoft Store重新安裝。繼續嗎？
+OMEN Light Studio kaldırıldı, klavye ışığı bu uygulamada	OMEN Light Studio已卸載，鍵盤燈光由本應用管理
+Klavye ışığına erişilemiyor (HP BIOS)	無法訪問鍵盤燈光（HP BIOS）
+Klavye ışığı: HP BIOS erişimi yok	鍵盤燈光：無法訪問HP BIOS
+Bilgisayarın tüm FPS'i etkileyen ayarları. Tek tıkla uygulanır, hepsi geri alınabilir.	電腦上所有影響FPS的設定。一鍵應用，全部可撤銷。
+Yenile	刷新
+KONTROL…	檢查中…
+ÇALIŞIYOR	運行中
+Uygulandı: 	已應用： 
+Başarısız: 	失敗： 
+HATA	錯誤
+OMEN Gaming Hub'ı kaldır (bu uygulama yerine geçer)	卸載OMEN Gaming Hub（本應用可替代）
+OGH, arka plan servisi ve oyun içi katmanı (OMEN Overlay) FPS yer, aynı BIOS'u kullandığı için fan ayarlarıyla çakışır. Uygulama, servis ve görevler kaldırılır.	OGH、其后臺服務和游戲內覆蓋層（OMEN Overlay）會占用FPS，并且因使用同一個BIOS而與風扇設定沖突。將卸載應用、服務和任務。
+OMEN Gaming Hub kaldırılacak; HP Omen HSA servisi devre dışı kalacak ve OMEN Overlay görevleri silinecek.\n\nFan, performans modu, GPU gücü ve OMEN tuşu bu uygulamadan yönetilecek. İstersen Microsoft Store'dan tekrar kurabilirsin.\n\nDevam edilsin mi?	將卸載OMEN Gaming Hub；HP Omen HSA服務將被禁用，OMEN Overlay任務將被刪除。\n\n風扇、性能模式、GPU功率和OMEN鍵將由本應用管理。你可以從Microsoft Store重新安裝。\n\n繼續嗎？
+YÜKLÜ	已安裝
+SERVİS AÇIK	服務運行中
+Kaldır	卸載
+KALDIRILDI	已卸載
+Geri yükle	恢復
+NVIDIA genel 3D ayarları (en yüksek FPS)	NVIDIA全局3D設定（最高FPS）
+NVIDIA App / Denetim Masası genel profili: güç yönetimi maksimum performans, düşük gecikme açık, doku filtreleme yüksek performans, V-Sync kapalı, FPS sınırı yok, gölgelendirici önbelleği sınırsız.	NVIDIA App / 控制面板全局設定檔：電源管理最高性能、低延遲開啟、紋理過濾高性能、垂直同步關閉、無FPS限制、著色器快取無限制。
+OPTİMUM 	最佳 
+ AYARLI	 已設定
+Varsayılana dön	恢復預設
+Ekran yenileme hızı	螢幕刷新率
+Oyunda en yüksek Hz (240), pilde / günlük kullanımda 60 Hz pil ömrünü uzatır. Tek tıkla ikisi arasında geçiş yapar.	游戲時用最高Hz（240），用電池 / 日常使用時用60 Hz延長續航。一鍵切換。
+ Hz · EN YÜKSEK	 Hz · 最高
+60 Hz yap	設為60 Hz
+ Hz yap	 Hz：應用
+GPU modu: Discrete (MUX)	GPU模式：獨顯直連（MUX）
+Ekranı doğrudan RTX 4070'e bağlar; Radeon üzerinden kopyalama olmaz, CS2 gibi oyunlarda FPS artar ve gecikme düşer. Pil ömrü kısalır. Yeniden başlatma gerekir.	讓螢幕直接連接RTX 4070；不經Radeon中轉，在CS2等游戲中FPS提升、延遲降低。續航變短。需要重啟。
+GPU modu değiştirilecek. Değişiklik yeniden başlattıktan sonra geçerli olur. Devam edilsin mi?	將更改GPU模式。重啟后生效。繼續嗎？
+DESTEKLENMİYOR	不支持
+Hibrite dön	恢復混合
+Discrete yap	切換為獨顯
+HİBRİT	混合
+CS2 → RTX 4070 (yüksek performanslı GPU)	CS2 → RTX 4070（高性能GPU）
+Windows Grafik ayarında cs2.exe'yi NVIDIA GPU'ya sabitler; dahili Radeon'da çalışıp FPS düşmesini önler.	在Windows圖形設定中將cs2.exe固定到NVIDIA GPU；防止在核顯Radeon上運行導致FPS下降。
+CS2 BULUNAMADI	未找到CS2
+ÖNERİLİR	推薦
+Geri al	撤銷
+CS2 için Windows güç kısıtlamasını kapat	為CS2關閉Windows功率限制
+CS2'nin EcoQoS ile yavaşlatılmasını engeller (powercfg /powerthrottling).	防止CS2被EcoQoS降速（powercfg /powerthrottling）。
+Xbox arka plan kaydını kapat (Game DVR)	關閉Xbox后臺錄制（Game DVR）
+Oyun sırasında sürekli arka planda video kaydını kapatır. FPS ve kare süresi tutarlılığını artırır.	關閉游戲中持續的后臺錄像。提升FPS和幀時間穩定性。
+Geri aç	重新開啟
+Kapat	關閉
+Aç	開啟
+Windows Oyun Modu	Windows游戲模式
+Oyun açıkken arka plan güncellemelerini ve bildirimleri kısar. Açık kalması önerilir.	游戲時減少后臺更新和通知。建議開啟。
+Donanım hızlandırmalı GPU zamanlama (HAGS)	硬體加速GPU計劃（HAGS）
+Kare gecikmesini azaltır, DLSS Frame Generation için gerekli. Yeniden başlatma gerekir.	降低幀延遲，DLSS幀生成必需。需要重啟。
+Fare ivmesi (CS2 nişan tutarlılığı)	滑鼠加速（CS2瞄準一致性）
+"İşaretçi hassasiyetini artır" kapalıyken fare hareketi 1:1 olur; nişan kas hafızası tutarlı kalır.	關閉"提高指針精確度"后滑鼠移動為1:1；瞄準肌肉記憶保持一致。
+Bellek Bütünlüğü (VBS / HVCI)	記憶體完整性（VBS / HVCI）
+Açıkken oyunlarda %5-10 FPS kaybı olabilir. Bir güvenlik özelliğidir: kapatıp kapatmamak senin kararın. Windows Güvenliği'nde açılır.	開啟時游戲可能損失5-10% FPS。這是一項安全功能：是否關閉由你決定。在Windows安全中心打開。
+Ayarı aç	打開設定
+MSI Afterburner açılış OC'si	MSI Afterburner開機超頻
+Afterburner Windows açılışında GPU'ya OC uyguluyorsa bu uygulamanın OC'siyle çakışır. GPU sayfasından devre dışı bırakabilirsin.	如果Afterburner在Windows啟動時對GPU超頻，會與本應用的超頻沖突。可在GPU頁面禁用。
+YÜKLÜ DEĞİL	未安裝
+Stoka döndür	恢復預設
+GPU saat kilidini sıfırla	重置GPU頻率鎖定
+nvidia-smi ile konmuş saat kilitlerini kaldırır; RTX 4070 tekrar serbest boost yapar.	移除用nvidia-smi設定的頻率鎖定；RTX 4070可再次自由睿頻。
+ARAÇ	工具
+Eski VictusMiniControl kalıntılarını temizle	清理舊版VictusMiniControl殘留
+Eski başlangıç görevini ve eski güç planlarını siler, Dengeli planın bozulmuş değerlerini düzeltir.	刪除舊的啟動任務和電源計劃，修復平衡計劃中損壞的數值。
+BULUNDU	已發現
+Temizle	清理
+TEMİZ	干凈
+Windows güç planlarını fabrikaya döndür	將Windows電源計劃恢復出廠
+Tüm güç planlarını Windows varsayılanına sıfırlar. Bir mod seçince uygulama planlarını yeniden oluşturur.	將所有電源計劃重置為Windows預設。選擇模式時應用會重新創建計劃。
+Tüm Windows güç planları fabrika ayarlarına dönecek. Devam edilsin mi?	所有Windows電源計劃都將恢復出廠設定。繼續嗎？
+Fabrikaya dön	恢復出廠
+Windows açılışında çalışan programlar. Kapatılanlar RAM ve CPU'yu oyuna bırakır.	隨Windows啟動的程序。禁用后可把記憶體和CPU留給游戲。
+gerekli	必需
+oyunda gereksiz	游戲時不需要
+ açılışta başlayacak	 將隨Windows啟動
+ artık açılışta başlamayacak	 將不再隨Windows啟動
+Otomasyon, OMEN tuşu ve başlangıç seçenekleri.	自動化、OMEN鍵和啟動選項。
+ARAYÜZ TEMASI	界面主題
+DİL / LANGUAGE	語言 / LANGUAGE
+Ghost Kırmızı	幽靈紅
+Neon Mavi	霓虹藍
+Mor Gece	紫夜
+Zümrüt	翡翠
+Gün Batımı	日落
+Sakura	櫻花
+Siyah Beyaz	黑白
+Siyah	黑色
+Beyaz	白色
+Altın	金色
+Windows açılışında başlat	隨Windows啟動
+Oturum açılınca tepside, yönetici olarak sessizce başlar (pilde de). OMEN tuşu için gerekli.	登錄后以管理員身份在托盤靜默啟動（使用電池時也會）。OMEN鍵需要此項。
+OMEN tuşu bu uygulamayı açsın	OMEN鍵打開本應用
+Klavyedeki OMEN tuşu paneli açar / gizler. OMEN Gaming Hub'ı kaldırırsan yalnızca bu uygulama açılır.	鍵盤上的OMEN鍵可顯示 / 隱藏面板。卸載OMEN Gaming Hub后，只會打開本應用。
+Oyun açılınca otomatik MAKSİMUM	啟動游戲時自動切換到最大
+Listeden bir oyun algılanınca (adaptör takılıysa) Maksimum moda geçer, oyun kapanınca önceki moda döner.	檢測到列表中的游戲時（接電源）切換到最大模式，游戲關閉后恢復之前的模式。
+Maksimum modunda fanlar MAX	最大模式下風扇MAX
+Maksimum moddayken fanlar tam hızda döner (en serin, en stabil boost). Kapalıysa Fan sayfasındaki mod kullanılır.	最大模式下風扇全速運轉（最涼、睿頻最穩定）。關閉時使用風扇頁面的模式。
+CPU watt sınırı (Sessiz 15 W · Dengeli 20 W · Performans 30 W)	CPU功率限制（安靜 15 W · 平衡 20 W · 性能 30 W）
+CPU Güç	CPU功耗
+ÇALIŞMA ŞEKLİ	工作方式
+Plana göre	按計劃
+Sabit watt	固定功率
+AI yönetsin	交給AI
+Sessiz 15 · Dengeli 20 · Performans 30 W	安靜 15 · 平衡 20 · 性能 30 W
+Seçtiğin watt tüm modlarda	所選功率用于所有模式
+Yüke ve sıcaklığa göre otomatik	按負載和溫度自動調整
+WATT SEÇ	選擇功率
+MOD PLANI	模式計劃
+Plana dön	返回計劃
+Soğutucu şart	需要散熱器
+Ölçülüyor…	測量中…
+Rastgele	隨機
+Lav	熔巖
+Kuzey Işığı	北極光
+Neon	霓虹
+Fırtına	風暴
+Matrix	矩陣
+CPU Yükü	CPU負載
+Yeni renk geçişi	新的顏色過渡
+Akan kızıl	流動的深紅
+Turuncu → mor	橙 → 紫
+Yeşil ↔ mor	綠 ↔ 紫
+Camgöbeği / pembe	青 / 粉
+Şimşek çakar	閃電
+Yeşil kod	綠色代碼
+Yüke göre nabız	隨負載脈動
+AI: pilde ekranı 60 Hz yap	AI：使用電池時螢幕設為60 Hz
+ortalama 	平均 
+sabit 	固定 
+ · maks 	 · 最高 
+sınır 	上限 
+Yalnızca Akıllı Mod açıkken çalışır. Kullanmak için önce Kontrol Paneli'nden Akıllı Modu aç.	僅在智慧模式開啟時生效。請先在控制面板中開啟智慧模式。
+Akıllı Mod şu an direksiyonda	當前由智慧模式掌控
+Akıllı Modu kapat ve seç	關閉智慧模式并選擇
+önerilen	推薦
+· rapor için tıkla	· 點擊查看報告
+AI Raporu	AI報告
+Tam ekran	全螢幕
+Pencere	窗口
+Oyun & Performans	游戲與性能
+İnternet Boost	網路加速
+Alan Boşaltma	釋放空間
+Temalar	主題
+CPU & GPU Güç	CPU與GPU功耗
+DİL	語言
+Koyu mod	深色模式
+açık mod	淺色模式
+KOYU TEMALAR	深色主題
+AÇIK TEMALAR	淺色主題
+GÖRÜNÜM MODU	顯示模式
+Evet	是
+Hayır	否
+Tamam	確定
+Vazgeç	取消
+Sistem	系統
+Ağ	網路
+Kontroller	控制
+Açılış animasyonu	啟動動畫
+Animasyon sesleri	動畫音效
+Kapanış animasyonu	關閉動畫
+Açılış ve kapanış animasyonlarına eşlik eden sinematik sesler (darbeler, yıldırım, kül). Kapalıysa animasyonlar sessiz oynar.	伴隨啟動和關閉動畫的電影感音效（撞擊、雷電、灰燼）。關閉時動畫靜音播放。
+Pencereyi kapatınca yıldırım düşer, pencere yanıp kül olarak savrulur (yaklaşık 2 sn).	關閉窗口時落下一道閃電，窗口燃燒并化為灰燼飄散（約2秒）。
+Açılış sesi	啟動音效
+Animasyona eşlik eden sinematik ses (darbeler, yıldırım, akor). Kapalıysa animasyon sessiz oynar.	伴隨動畫的電影感音效（撞擊、雷電、和弦）。關閉時動畫靜音播放。
+AI KİLİTLİ	AI已鎖定
+AI SEÇTİ	AI已選擇
+AI KAPALI	AI關閉
+AI: arka plan uygulamalarını verimli çalıştır	AI：讓后臺應用高效運行
+Uygulama açılırken 7 saniyelik NEXUS giriş animasyonu (tıkla / tuşa bas: geç). Tepside başlarken gösterilmez.	打開應用時播放7秒NEXUS開場動畫（點擊 / 按鍵：跳過）。從托盤啟動時不顯示。
+Ön planda olmayan uygulamalar Windows Verimlilik moduna (EcoQoS) alınır. İndirme / disk işi yapanlara, oyunlara ve sisteme dokunulmaz.	不在前臺的應用會進入Windows效率模式（EcoQoS）。不影響正在下載 / 讀寫磁盤的應用、游戲和系統。
+Akıllı Mod açıkken pile geçince (oyun yoksa) ekranı 60 Hz'e alır, adaptör takılınca en yüksek Hz'e döner. Pil ömrünü belirgin uzatır.	智慧模式開啟時，切換到電池（無游戲）會將螢幕設為60 Hz，接上電源恢復最高Hz。明顯延長續航。
+Her mod kendi watt'ı	每個模式使用自己的功率
+Yüke ve ısıya göre, en verimli	按負載和熱量，最高效
+Zorla tam hız (sabit watt seçiliyken)	強制全速（固定功率時）
+Oyun açılınca profili otomatik uygula	啟動游戲時自動應用設定檔
+Oyun ekle…	添加游戲…
+SON OYUN OTURUMU	最近一次游戲會話
+BOOST MODU	加速模式
+Özelleştir	自定義
+Öncelik	優先
+Sınırla	限制
+İNDİRME	下載
+YÜKLEME	上傳
+GECİKME	延遲
+SİNYAL	訊號
+Bağlantı	連接
+TEMİZLENEBİLECEKLER	可清理項目
+Seçilenleri temizle	清理所選項
+Yeniden tara	重新掃描
+Windows Disk Temizleme	Windows磁盤清理
+EFEKTLER  ·  ilk satır en iyileri	效果  ·  第一行為最佳
+Müzik	音樂
+Ekran Rengi	螢幕顏色
+Plazma	等離子
+Gökkuşağı Nefes	彩虹呼吸
+Yıldızlar	星空
+EKRAN BELLEĞİ	顯示記憶體
+CPU GÜCÜ (WATT)	CPU功耗（瓦）
+EKRAN KARTI HIZ AŞIRTMA	顯卡超頻
+HIZLI İŞLEMLER	快捷操作
+Serin ve sessiz	涼爽安靜
+Oyun ve iş	游戲與工作
+En yüksek güç	最高功率
+Shift+F2 / Esc ile kapat	按Shift+F2 / Esc關閉
+OTURUM İSTATİSTİKLERİ	會話統計
+EN ÇOK BELLEK KULLANANLAR	記憶體占用最多
+SİSTEM DURUMU	系統狀態
+SÜRÜCÜLER	驅動程式器
+Belleği boşalt	釋放記憶體
+BAĞLANTI AYRINTILARI	連接詳情
+Akıllı Modu aç	開啟智慧模式
+Akıllı Modu kapat	關閉智慧模式
+Klavye ışığı aç / kapa	鍵盤燈開 / 關
+Ekran 60 / en yüksek Hz	螢幕 60 / 最高Hz
+Ryzen SMU üzerinden işlemcinin çekebileceği gücü ve sıcaklığı (75 / 85 / 90°C) sınırlar; HP geri alırsa 3 sn'de bir yeniden uygular. Maksimum modda sınır yoktur.	通過Ryzen SMU限制處理器的功率和溫度（75 / 85 / 90°C）；若HP恢復，則每3秒重新應用。最大模式下無限制。
+Oyunda OMEN Light Studio'yu duraklat	游戲中暫停OMEN Light Studio
+Oyun açılınca klavye ışığı uygulaması durur (klavye son rengini korur, takılma yapmaz); oyun kapanınca efektler geri gelir.	啟動游戲時鍵盤燈應用暫停（鍵盤保持最后的顏色，不卡頓）；游戲關閉后效果恢復。
+Oyun sırasında GPU OC	游戲時GPU超頻
+Oyun algılanınca GPU sayfasındaki OC değerleri uygulanır, oyun kapanınca stoka döner.	檢測到游戲時應用GPU頁面的超頻值，游戲關閉后恢復預設。
+Adaptör çıkınca otomatik SESSİZ	拔掉電源自動切換安靜
+Pile geçince Sessiz moda, adaptör takılınca önceki moda döner.	切換到電池時進入安靜模式，接上電源恢復之前的模式。
+Canlı telemetri	實時遙測
+Panel açıkken CPU/GPU/fan değerlerini gösterir. Oyun sırasında ve pencere gizliyken zaten durur.	面板打開時顯示CPU/GPU/風扇數值。游戲中和窗口隱藏時會自動停止。
+Windows açılışında başlatma etkin	已啟用隨Windows啟動
+Windows açılışında başlatma kapatıldı	已關閉隨Windows啟動
+Başlangıç görevi ayarlanamadı	無法設定啟動任務
+PİL SAĞLIĞI	電池健康
+Pil sağlığı ölçülüyor…	正在測量電池健康…
+Pil sağlığı: %	電池健康：%
+ (fabrika kapasitesine göre)	 （相對出廠容量）
+Pil sağlığı okunamadı	無法讀取電池健康
+HP Adaptive Battery Extender	HP Adaptive Battery Extender
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar (BIOS ayarı).	長時間接電源時，HP會自動將充電限制在約80%（BIOS設定）。
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar · durum: 	長時間接電源時，HP會自動將充電限制在約80% · 狀態： 
+AKTİF (sınırlıyor)	已啟用（限制中）
+beklemede	等待中
+BIOS ayarı okunamadı.	無法讀取BIOS設定。
+ (yeniden başlatınca kesinleşir)	 （重啟后確認）
+açıldı	已開啟
+kapatıldı	已關閉
+BIOS ayarı değiştirilemedi (kod 	無法更改BIOS設定（代碼 
+Şarj uyarısı: pil bu seviyeye gelince haber ver	充電提醒：電量到達此水平時通知
+Uyarı kapalı.	提醒已關閉。
+Pilde çalışıyor (%	正在使用電池（%
+ — uyarı seviyesi (%	 — 已超過提醒電量（%
+) aşıldı: adaptörü çıkarabilirsin.	）：可以拔掉電源。
+Şarj oluyor: %	充電中：%
+'e gelince haber verilecek.	時會通知你。
+Pil sağlığı için adaptörü çıkarabilirsin (uyarı seviyesi %	為了電池健康，可以拔掉電源（提醒電量 %
+OYUN LİSTESİ  (exe adları, virgülle ayır)	游戲列表（exe名稱，用逗號分隔）
+Oyun listesi kaydedildi	游戲列表已保存
+MAKSİMUM FPS İÇİN İPUÇLARI	最高FPS小貼士
+•  Pilde FPS 30'a kilitleniyorsa: NVIDIA Uygulaması → Grafik → "Pil Güçlendirme / Battery Boost" KAPALI olmalı.\n	•  如果用電池時FPS被鎖定在30：NVIDIA App → 圖形 → "電池增強 / Battery Boost"必須關閉。\n
+•  En yüksek FPS: adaptör takılı + Maksimum mod + GPU gücü Maksimum + ekran en yüksek Hz.\n	•  最高FPS：接電源 + 最大模式 + GPU功率最大 + 螢幕最高Hz。\n
+•  CS2 başlatma seçenekleri (Steam → CS2 → Özellikler):  -novid +fps_max 0\n	•  CS2啟動選項（Steam → CS2 → 屬性）：  -novid +fps_max 0\n
+•  NVIDIA Denetim Masası → 3D ayarları → Güç yönetimi: "Maksimum performansı tercih et", Düşük gecikme: Açık.	•  NVIDIA控制面板 → 3D設定 → 電源管理模式："最高性能優先"，低延遲模式：開。
+Paneli aç	打開面板
+Çıkış	退出
+Uygulama tepside çalışmaya devam ediyor. OMEN tuşu ile tekrar açabilirsin.	應用仍在托盤中運行。可用OMEN鍵再次打開。
+ algılandı → MAKSİMUM	 已檢測 → 最大
+Oyun analizi	游戲分析
+GPU darboğazı (GPU tam yükte: daha fazla FPS için GPU OC / ayarları düşür)	GPU瓶頸（GPU滿載：想要更高FPS請超頻GPU / 降低畫質）
+CPU darboğazı (tek çekirdek dolu: GPU OC FPS'i artırmaz, CPU gücü / oyun ayarları önemli)	CPU瓶頸（單核滿載：GPU超頻不會提升FPS，CPU功率 / 游戲設定更關鍵）
+Darboğaz yok gibi (FPS sınırı, V-Sync veya oyun motoru sınırı olabilir)	似乎沒有瓶頸（可能是FPS限制、垂直同步或引擎上限）
+: ort. GPU %	：平均GPU %
+, en yoğun çekirdek %	，最忙核心 %
+, CPU %	，CPU %
+ | CPU ort. 	 | CPU平均 
+ — ISIDAN KISILIYOR (sürenin %	 — 因過熱降頻（%
+'inde ≥95°C): soğutma / termal macun	的時間 ≥95°C）：檢查散熱 / 硅脂
+Güç planı etkinleştirilemedi (kod 	無法啟用電源計劃（代碼 
+OYUN LİSTESİ	游戲列表
+Bu oyunlar açılınca NEXUS Maksimum moda geçer (Akıllı Mod tam ekran oyunları ayrıca kendisi de tanır).	這些游戲啟動時NEXUS會切換到最大模式（智慧模式也會自行識別全螢幕游戲）。
+Seçileni kaldır	移除所選
+Oyunun .exe dosyasını seç	選擇游戲的.exe檔案
+Oyun (*.exe)	游戲（*.exe）
+Önce listeden bir oyun seç	請先從列表中選擇一個游戲
+Stok 0/0 · Güvenli +100/+500 · Performans +150/+800 · Agresif +200/+1000 MHz (çekirdek / bellek) — butonlar hemen uygular	預設 0/0 · 安全 +100/+500 · 性能 +150/+800 · 激進 +200/+1000 MHz（核心 / 顯示記憶體）— 按鈕立即生效
+Bu değişiklik bilgisayar yeniden başlatılınca geçerli olur. Açık işlerini kaydet.	此更改在電腦重啟后生效。請保存正在進行的工作。
+Şimdi yeniden başlat	立即重啟
+Daha sonra	稍后
+Bilgisayar yeniden başlatılıyor…	電腦正在重啟…
+Değişiklik bir sonraki yeniden başlatmada geçerli olacak	更改將在下次重啟時生效
+PawnIO yok	無PawnIO
+OMEN ile ilgili her şeyi kaldır (NEXUS yerine geçer)	卸載所有OMEN相關組件（NEXUS可替代）
+OMEN Gaming Hub, OMEN Light Studio, HP Omen HSA servisi ve OMEN Overlay / Install Monitor görevlerini kaldırır. Fan, mod, GPU, klavye ışığı ve OMEN tuşu NEXUS'ta.	卸載OMEN Gaming Hub、OMEN Light Studio、HP Omen HSA服務以及OMEN Overlay / Install Monitor任務。風扇、模式、GPU、鍵盤燈和OMEN鍵由NEXUS管理。
+OMEN Gaming Hub, OMEN Light Studio, HP Omen servisi ve OMEN görevleri kaldırılacak.\n\nBunların hepsini NEXUS yönetir (fan, performans modu, GPU gücü, klavye ışığı, OMEN tuşu). Microsoft Store'dan tekrar kurulabilir.\n\nDevam edilsin mi?	將卸載OMEN Gaming Hub、OMEN Light Studio、HP Omen服務和OMEN任務。\n\n這些全部由NEXUS管理（風扇、性能模式、GPU功率、鍵盤燈、OMEN鍵）。可從Microsoft Store重新安裝。\n\n繼續嗎？
+ BİLEŞEN BULUNDU	 個組件已發現
+Hepsini kaldır	全部卸載
+Otomatik bellek temizleme (oyunlar için)	自動清理記憶體（游戲用）
+Oyun açılınca ve oyun sırasında boş RAM azalınca Windows'un bekleme belleğini boşaltır; uzun oyunlarda takılmayı ve RAM dolmasını azaltır.	啟動游戲時以及游戲中可用記憶體不足時，清空Windows待機記憶體；減少長時間游戲的卡頓和記憶體占滿。
+Yapay zekâ çekirdeği sistemi yönetiyor	AI核心正在管理系統
+Yapay zekâ çekirdeği uykuda · başlatmak için çekirdeğe tıkla	AI核心休眠中 · 點擊核心啟動
+  (önce çekirdeği aç)	  （請先開啟核心）
+Çekirdeğe tıkla: AI'yi kapat. Kapanınca tüm AI özellikleri devre dışı kalır, sistem planına döner.	點擊核心：關閉AI。關閉后所有AI功能停用，系統恢復原計劃。
+Çekirdeğe tıkla: AI'yi başlat.	點擊核心：啟動AI。
+Akıllı plan	智慧計劃
+Yüke, oyuna, pile ve ısıya göre Sessiz / Dengeli / Performans / Maksimum arasında geçer.	根據負載、游戲、電池和溫度在安靜 / 平衡 / 性能 / 最大之間切換。
+CPU güç yönetimi	CPU功率管理
+GPU güç yönetimi	GPU功率管理
+Oyunda darboğaza göre 80 / 95 / 120 W, ısınınca bir kademe düşer.	游戲中按瓶頸使用80 / 95 / 120 W，過熱時降一檔。
+Isı koruması	過熱保護
+Uygulama öğrenme	應用學習
+derin boşta	深度空閑
+2 dakika dokunulmazsa en düşük güce iner, dokununca geri döner.	2分鐘無操作時降到最低功率，有操作時恢復。
+Derin boştayken klavye ışığını kısar.	深度空閑時調暗鍵盤燈。
+Pile geçince (oyun yoksa) ekranı 60 Hz yapar, adaptörde en yüksek Hz.	切換到電池（無游戲）時螢幕設為60 Hz，接電源時最高Hz。
+Bellek temizliği	記憶體清理
+Pil koruması	電池保護
+Oyun algılanınca (adaptörde) güvenli GPU hız aşırtması açar.	檢測到游戲時（接電源）開啟安全的GPU超頻。
+Oyunda ağ önceliği	游戲網路優先
+Oyun açılınca İnternet Boost'u otomatik açar, oyuna öncelik verir.	啟動游戲時自動開啟網路加速并優先游戲。
+ açıldı	 已開啟
+ kapatıldı	 已關閉
+Hazır ayar: 	預設： 
+EN ÇOK FPS	最高FPS
+Her şey AI'de	全部交給AI
+yük sıçraması	負載突增
+öğrenilmiş: 	已學習： 
+güç sınırına takıldı	達到功率上限
+tek çekirdek tepkisi	單核響應
+2 dk dokunulmadı → derin boşta (CPU 	2分鐘無操作 → 深度空閑（CPU 
+, klavye ışığı kısıldı	，鍵盤燈已調暗
+Geri döndün → normal güç	歡迎回來 → 正常功率
+ → tasarruf: CPU en fazla 15 W	 → 節能：CPU最高15 W
+ doldu → bekleme belleği boşaltıldı	 已滿 → 已清空待機記憶體
+Sıcaklık hızla artıyor (	溫度快速上升（
+çok düşük (≤12 W)	很低（≤12 W）
+düşük (13-20 W)	低（13-20 W）
+ · derin boşta	 · 深度空閑
+Zamanın dağılımı: 	時間分布： 
+Bağlantı yok	無連接
+Beklemede (öncelik verilecek uygulama yok)	等待中（無需優先的應用）
+Aktif · 	已啟用 · 
+ öncelikli, 	 個優先， 
+ sınırlı uygulama	 個應用受限
+Geçici dosyalar	臨時檔案
+Kullanıcı ve Windows Temp klasörleri	用戶和Windows的Temp檔案夾
+Windows Update önbelleği	Windows更新快取
+Kurulmuş güncellemelerin indirilen dosyaları	已安裝更新的下載檔案
+Teslim İyileştirme önbelleği	傳遞最佳化快取
+Windows'un diğer PC'lerle paylaştığı güncelleme parçaları	Windows與其他電腦共享的更新片段
+Geri Dönüşüm Kutusu	回收站
+Tüm sürücülerdeki silinmiş dosyalar	所有驅動程式器上已刪除的檔案
+Hata raporları ve döküm dosyaları	錯誤報告和轉儲檔案
+WER raporları, mavi ekran dökümleri, LiveKernelReports	WER報告、藍屏轉儲、LiveKernelReports
+Tarayıcı önbellekleri	瀏覽器快取
+Chrome, Edge, Brave, Opera GX (geçmiş / şifreler silinmez)	Chrome、Edge、Brave、Opera GX（不刪除歷史記錄 / 密碼）
+Küçük resim önbelleği	縮略圖快取
+Gezgin küçük resimleri (yeniden oluşturulur)	資源管理器縮略圖（會重新生成）
+Gölgelendirici önbelleği	著色器快取
+En yeni 2 yedek kalır	保留最新的2個備份
+ açık: kapatınca temizlenir	 正在運行：關閉后清理
+Şafak	黎明
+Lila Bahçe	丁香花園
+Altın Kum	金沙
+AI yönetiyor	AI管理中
+ boş / 	 可用 / 
+Koyu / açık mod (her mod kendi seçtiğin temayı kullanır)	深色 / 淺色模式（每種模式記住自己的主題）
+İndirme / yükleme hızı ve gecikme. Tıkla: İnternet Boost	下載 / 上傳速度和延遲。點擊：網路加速
+, tam hız kilidi	，鎖定全速
+GPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'GPU güç yönetimi'ni kapatın.	GPU功率當前由AI管理 · 請在NEXUS × AI選單中關閉"GPU功率管理"。
+ teması · 	 主題 · 
+ tema · koyu ve açık mod için ayrı seç. Başlıktaki ay / güneş düğmesi ikisi arasında geçiş yapar.	 個主題 · 深色和淺色模式分別選擇。標題欄的月亮 / 太陽按鈕在兩者間切換。
+ANİME · JAPON	動漫 · 日式
+SADE TEMALAR  ·  tek renk, düz	簡約主題  ·  單色、扁平
+İpucu: koyu bir tema seçince koyu modun teması o olur, açık tema seçince açık modunki. Ay / güneş düğmesi ikisini hatırlar.	提示：選擇深色主題會成為深色模式的主題，選擇淺色主題會成為淺色模式的主題。月亮 / 太陽按鈕會記住兩者。
+MAKS FPS · DÜŞÜK GECİKME	最高FPS · 低延遲
+AAA / Sinematik	AAA / 電影級
+GÖRSEL KALİTE · DENGELİ ISI	畫質優先 · 溫度均衡
+Performans mod, CPU 45 W, GPU OC +100/+500, akıllı fan eğrisi, oyun önceliği yüksek, ağ önceliği.	性能模式，CPU 45 W，GPU超頻 +100/+500，智慧風扇曲線，游戲高優先級，網路優先。
+Serin & Sessiz	涼爽安靜
+DÜŞÜK FAN · DÜŞÜK ISI	低風扇 · 低溫
+Dengeli mod, CPU 20 W, ekran 60 Hz, OC yok. Pilde oyun algılanınca otomatik seçilir.	平衡模式，CPU 20 W，螢幕60 Hz，不超頻。用電池檢測到游戲時自動選擇。
+Yayıncı	主播
+OYUN + YAYIN / DISCORD	游戲 + 直播 / DISCORD
+Performans mod, CPU 45 W (kodlama için pay), GPU OC +100/+500, fan eğrisi, OBS ve Discord'a ağ önceliği.	性能模式，CPU 45 W（為編碼留余量），GPU超頻 +100/+500，風扇曲線，OBS和Discord網路優先。
+AI Otomatik	AI自動
+AKILLI MOD KARAR VERİR	由智慧模式決定
+Oyun açılınca mod, watt, OC, fan, öncelik ve ağ birlikte ayarlanır.  Oyun içi panel: Shift+F2	啟動游戲時模式、功率、超頻、風扇、優先級和網路一并設定。  游戲內面板：Shift+F2
+Oyun algılanınca profil uygulanır, kapanınca her şey eski haline döner. Pilde "Pil Oyunu" kullanılır.	檢測到游戲時應用設定檔，關閉后一切恢復原樣。用電池時使用"電池游戲"。
+AI kapalı · NEXUS × AI menüsünden AI'yi açın.	AI已關閉 · 請在NEXUS × AI選單中開啟AI。
+Varsayılan oyun modu: 	預設游戲模式： 
+Varsayılan (	預設（
+Tıkla: bu oyunun profilini değiştir (Varsayılan → eSpor → AAA → … )	點擊：更改此游戲的設定檔（預設 → 電競 → AAA → …）
+Henüz kayıtlı oyun oturumu yok. Bir oyun oynayınca sıcaklık / watt / frekans özeti burada görünür.	還沒有保存的游戲會話。玩過游戲后，這里會顯示溫度 / 功率 / 頻率摘要。
+Oyun modu: 	游戲模式： 
+Oyuna ve seçtiğin uygulamalara ağ önceliği verir, arka planda internet yiyen uygulamaları sınırlar.	為游戲和所選應用提供網路優先級，并限制后臺占用網路的應用。
+Ağ trafiğine dokunulmaz	不改動網路流量
+Oyunda oyuna öncelik verir	游戲時優先游戲
+Seçtiğin uygulamalar, her zaman	所選應用，始終
+ÇALIŞAN UYGULAMALAR · ÖNCELİK / SINIR	運行中的應用 · 優先 / 限制
+çalışmıyor	未運行
+ · kanal 	 · 頻道 
+ · ort. 	 · 平均 
+Durum: 	狀態： 
+ · oyun bekleniyor	 · 等待游戲
+taranıyor…	掃描中…
+Seçili: 	已選： 
+ boşaltılabilir	 可釋放
+Seçilen 	將清理所選的 
+ kategori temizlenecek. Silinen dosyalar geri alınamaz (kişisel dosyalara dokunulmaz). Devam edilsin mi?	 個類別。刪除的檔案無法恢復（不會動個人檔案）。繼續嗎？
+Temizleniyor…	清理中…
+ boşaltıldı	 已釋放
+Alan boşaltma: 	釋放空間： 
+Boşaltıldı	已釋放
+Boost kapalı	加速關閉
+Trafiğe dokunma	不改動流量
+Oyuna öncelik	游戲優先
+Boost özel	自定義加速
+Seçtiğin uygulamalar	所選應用
+en hızlı çekirdek	最快核心
+CPU sıcaklık (°C)	CPU溫度（°C）
+CPU güç (W)	CPU功耗（W）
+GPU sıcaklık (°C)	GPU溫度（°C）
+GPU güç (W)	GPU功耗（W）
+Süre · mod · oyun	時長 · 模式 · 游戲
+adaptörde	接電源
+ Hz (en fazla 	 Hz（最高 
+Akıllı Mod	智慧模式
+ · CPU 	 · CPU 
+CPU sınırı	CPU限制
+ · adaptörde	 · 接電源
+ · pilde	 · 用電池
+Açık kalma	運行時間
+İşlem sayısı	處理程序數
+Adaptör	適配器
+Bağlantı hızı	連接速度
+Radyo / kanal	無線 / 頻道
+Gecikme (1.1.1.1)	延遲（1.1.1.1）
+ ms · ort 	 ms · 平均 
+Paket kaybı	丟包
+Toplam indirilen / yüklenen	總下載 / 上傳
+Donanım bağlanıyor…	正在連接硬體…
+Profiller yükleniyor…	正在加載設定檔…
+Gece Yarısı	午夜
+Kızıl Gezegen	紅色星球
+Gül Kurusu	干枯玫瑰
+Neon Şehir	霓虹城市
+Mürdüm	梅紫
+Çelik	鋼鐵
+Şeftali	蜜桃
+Gül	玫瑰
+Gökyüzü	天空
+Pamuk Şeker	棉花糖
+Kiraz Çiçeği	櫻花
+Çöl Güneşi	沙漠驕陽
+Pastel Yeşil	粉綠
+Deniz Köpüğü	海沫
+Kırmızı	紅色
+Yeşil	綠色
+Fuşya	品紅
+Açık Mor	淺紫
+Açık Mavi	淺藍
+Açık Yeşil	淺綠
+Açık Pembe	淺粉
+(yok)	（無）
+NVAPI kullanılamıyor	NVAPI不可用
+P-state okunamadı (	無法讀取P狀態（
+P0 bulunamadı	未找到P0
+Düzenlenebilir saat yok	沒有可編輯的頻率
+NVAPI hata kodu 	NVAPI錯誤代碼 
+Güç yönetimi: maksimum performans	電源管理：最高性能
+Düşük gecikme: açık	低延遲：開
+Doku filtreleme: yüksek performans	紋理過濾：高性能
+Dikey eşitleme: kapalı	垂直同步：關
+Kare hızı sınırı: kapalı	幀率限制：關
+Gölgelendirici önbelleği: sınırsız	著色器快取：無限制
+DRS oturumu açılamadı	無法打開DRS會話
+DRS ayarları yüklenemedi	無法加載DRS設定
+Genel profil bulunamadı	未找到全局設定檔
+Kaydedilemedi (	無法保存（
+ ayarlanamadı (	 無法設定（
+Intel işlemci: AMD güç sınırı yok	Intel處理器：無AMD功率限制
+Bu Ryzen ailesi desteklenmiyor (	不支持此Ryzen系列（
+İşlemci tanınamadı	無法識別處理器
+PawnIO sürücüsü açılamadı (	無法打開PawnIO驅動程式（
+Modül yüklenemedi (	無法加載模塊（
+ başarısız (	 失敗（
+Otomatik: fan durması engellendi · CPU 	自動：已防止風扇停轉 · CPU 
+AI kapalı — açmak ve ayarlamak için tıkla	AI已關閉 — 點擊開啟并設定
+Başlatılıyor…	正在啟動…
+Watt'ı sabitle, mod planına bırak ya da AI yönetsin. Watt düştükçe sistem serinler ve pil uzar.	固定功率、交給模式計劃或讓AI管理。功率越低系統越涼，續航越長。
+Her mod kendi watt'ını kullanır. İstediğin an buna dönebilirsin.	每個模式使用自己的功率。隨時可以切回此項。
+ · sıcaklık sınırı 	 · 溫度上限 
+EKO · SERİN	節能 · 涼爽
+Mod / AI belirler	由模式 / AI決定
+Eko · saat sınırı	節能 · 頻率限制
+Serin · saat sınırı	涼爽 · 頻率限制
+cTGP + Dynamic Boost · en çok FPS	cTGP + Dynamic Boost · 最高FPS
+CPU yavaşlamaz, GPU saatleri en yükseğe kilitlenir. Watt bir TAVANDIR: çekilen güç yüke bağlıdır.	CPU不降頻，GPU頻率鎖定在最高。功率是上限：實際功耗取決于負載。
+Sabit CPU ve GPU watt'ını kaldırır, her mod kendi planına döner.	移除固定的CPU和GPU功率，各模式恢復自己的計劃。
+CPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'CPU güç yönetimi'ni kapatın.	CPU功率當前由AI管理 · 請在NEXUS × AI選單中關閉"CPU功率管理"。
+Eko / serin (saat sınırı)	節能 / 涼爽（頻率限制）
+Temel güç (TGP)	基礎功率（TGP）
+Sabit: 	固定： 
+Plana göre (seçmek için çubuğa tıkla): 	按計劃（點擊滑條選擇）： 
+Seçili (uygulamak için bırak / tıkla): 	已選（松開 / 點擊應用）： 
+  ·  sıcaklık sınırı 	  ·  溫度上限 
+  ·  soğutucu / stand önerilir	  ·  建議使用散熱器 / 支架
+Plan: 	計劃： 
+Plan kullanılıyor.	正在使用計劃。
+Şu an SABİT watt kullanılıyor, plan beklemede.	當前使用固定功率，計劃暫停。
+AI yönetiyor (CPU + GPU) · değiştirmek için NEXUS × AI menüsü.	AI管理中（CPU + GPU） · 在NEXUS × AI選單中更改。
+GPU gücünü AI yönetiyor	GPU功率由AI管理
+ · NEXUS × AI menüsünden değiştir	 · 在NEXUS × AI選單中更改
+ W · sınır 	 W · 上限 
+Fabrika saatleri: OC yok (0 / 0). Sorun yaşarsan buna dön.	出廠頻率：不超頻（0 / 0）。遇到問題時恢復此項。
+Güvenli OC: çekirdek +100, bellek +500 MHz. Neredeyse her RTX 4070'te sorunsuz, ilk deneme için.	安全超頻：核心 +100，顯示記憶體 +500 MHz。幾乎所有RTX 4070都穩定，適合首次嘗試。
+Performans OC: çekirdek +150, bellek +800 MHz. Güvenli'de sorun yoksa bunu dene.	性能超頻：核心 +150，顯示記憶體 +800 MHz。安全檔穩定時可嘗試。
+Sürgülerdeki çekirdek / bellek ofsetini GPU'ya uygular.	將滑塊上的核心 / 顯示記憶體偏移應用到GPU。
+OC'yi kaldırır, GPU fabrika saatlerine döner.	取消超頻，GPU恢復出廠頻率。
+Açıksa OC her Windows açılışında ve uykudan dönüşte otomatik uygulanır.	開啟后，每次Windows啟動和從睡眠喚醒時自動應用超頻。
+GPU çekirdek saatine eklenen MHz. Yükseldikçe FPS artar, fazlası çökme yapar.	加到GPU核心頻率上的MHz。越高FPS越高，過高會崩潰。
+Ekran kartı belleğine eklenen MHz. Yüksek çözünürlükte FPS'e yardım eder.	加到顯示記憶體上的MHz。有助于高分辨率下的FPS。
+AI bir hatayla karşılaştı, devam ediyor (	AI遇到錯誤，仍在繼續運行（
+°C → güç 	°C → 功率降至 
+ W kısıldı	 W
+  ·  CPU 	  ·  CPU 
+ ısı	 熱量
+ · GPU 	 · GPU 
+ arka plan uygulaması verimli modda	 個后臺應用處于效率模式
+pilde yoğun	電池高負載
+orta yük	中等負載
+boşta	空閑
+GPU darboğazı	GPU瓶頸
+CPU darboğazı	CPU瓶頸
+yoğun iş	高負載
+ → Dengeli	 → 平衡
+Pilde · 	用電池 · 
+hafif iş	輕度工作
+ → Sessiz	 → 安靜
+ · ısı yüksek → Performans	 · 溫度高 → 性能
+) → Performans	） → 性能
+Uzun süre boşta → Sessiz	長時間空閑 → 安靜
+) → Dengeli	） → 平衡
+Oyun profili: 	游戲設定檔： 
+Plan → 	計劃 → 
+maks. güç	最大功率
+temel güç	基礎功率
+Sese göre yanar	隨聲音亮起
+Akışkan renkler	流動色彩
+Parıltı	閃光
+Donanım uyumluluğu	硬體兼容性
+Listede seçili oyunu kaldırır.	從列表中移除所選游戲。
+Performans: HP performans modu, GPU tam güç (120 W), agresif CPU boost. Çoğu oyun için.	性能：HP性能模式，GPU滿功率（120 W），積極的CPU睿頻。適合大多數游戲。
+Maksimum: iki fan da tam hız (~5800 / 6100 rpm). En serin, en gürültülü.	最大：兩個風扇全速（約5800 / 6100 rpm）。最涼、最吵。
+Manuel: CPU ve GPU fanını sürgülerle sabit bir hıza ayarla.	手動：用滑塊將CPU和GPU風扇設為固定轉速。
+CPU fanının sabit hızı (yüzde ve rpm).	CPU風扇固定轉速（百分比和rpm）。
+GPU fanının sabit hızı (yüzde ve rpm).	GPU風扇固定轉速（百分比和rpm）。
+Her nokta bir sıcaklıkta fanın yüzde kaç döneceğini belirler. Sarı çizgi şu anki sıcaklık.	每個點決定風扇在該溫度下的轉速百分比。黃線是當前溫度。
+Temel: cTGP ve Dynamic Boost kapalı (~80 W). Daha serin ve sessiz, daha az FPS.	基礎：cTGP和Dynamic Boost關閉（約80 W）。更涼更安靜，FPS更低。
+Dynamic Boost: CPU boştayken gücünü GPU'ya aktarır (~90 W).	Dynamic Boost：CPU空閑時把功率轉給GPU（約90 W）。
+Maksimum: cTGP + Dynamic Boost açık, RTX 4070 120 W'a kadar çeker. En çok FPS.	最大：cTGP + Dynamic Boost開啟，RTX 4070最高120 W。FPS最高。
+MSI Afterburner'ı stoka döndürür, kapatır ve açılışta başlamasını engeller (OC çakışmasın).	將MSI Afterburner恢復預設、關閉并移出啟動項（避免超頻沖突）。
+Ana renk: Sabit, Nefes, Kalp Atışı ve Flaş efektleri bu rengi kullanır.	主色：常亮、呼吸、心跳和閃爍效果使用此顏色。
+İkinci renk: İki Renk efekti ana renk ile bu renk arasında geçiş yapar.	第二顏色：雙色效果在主色和此顏色之間切換。
+Klavye ışığının parlaklığı.	鍵盤燈亮度。
+Hareketli efektlerin hızı.	動態效果的速度。
+" planını elle kullanmak istersen Akıllı Modu kapatıp bu planı seçebilirim. 	"計劃，我可以關閉智慧模式并選擇此計劃。 
+İstediğin zaman alttaki anahtardan AI'yi tekrar açabilirsin.	隨時可以用下方的開關重新開啟AI。
+ (sabit)	 （固定）
+, CPU sınırı uygulanamadı (SMU 	，無法應用CPU限制（SMU 
+CPU güç sınırı güncellendi	CPU功率限制已更新
+CPU güç sınırı kaldırıldı (HP varsayılanı)	CPU功率限制已移除（HP預設）
+uygulanamadı	無法應用
+NEXUS · 	NEXUS · 
+NEXUS · Windows varsayılanı	NEXUS · Windows預設
+ W (adaptörde)	 W（接電源）
+ (pilde)	 （用電池）
+GPU watt ayarı yalnız NVIDIA ekran kartlarında · bu kartta sürücü kendi yönetir	GPU功率設定僅適用于NVIDIA顯卡 · 此顯卡由驅動程式自行管理
+Intel işlemcide watt sınırı yok · Windows güç planı kullanılıyor	Intel處理器沒有功率限制 · 正在使用Windows電源計劃
+Bu Ryzen ailesinde watt sınırı desteklenmiyor · Windows güç planı kullanılıyor	此Ryzen系列不支持功率限制 · 正在使用Windows電源計劃
+PawnIO sürücüsü kurulu değil · kurulum dosyasını yeniden çalıştırın	未安裝PawnIO驅動程式 · 請重新運行安裝程序
+CPU güç sınırı kullanılamıyor	CPU功率限制不可用
+Intel · ölçülemiyor	Intel · 無法測量
+CPU güç sınırı (watt)	CPU功率限制（瓦）
+ · tam destek	 · 完全支持
+ · deneysel destek	 · 實驗性支持
+CPU sıcaklık / güç ölçümü	CPU溫度 / 功耗測量
+yalnız sıcaklık (	僅溫度（
+bu sistemde okunamıyor	此系統無法讀取
+yalnız Ryzen 7040 / 8040 (Phoenix, Hawk Point)	僅限Ryzen 7040 / 8040（Phoenix、Hawk Point）
+Ekran kartı ölçümü	顯卡測量
+NVIDIA · sıcaklık, güç, saat, bellek	NVIDIA · 溫度、功耗、頻率、顯示記憶體
+kullanım + bellek (Windows sayaçları)	占用 + 顯示記憶體（Windows計數器）
+okunamıyor	無法讀取
+yalnız NVIDIA ekran kartlarında	僅限NVIDIA顯卡
+Fan kontrolü + termal mod	風扇控制 + 散熱模式
+HP BIOS · bu modelde kısmi olabilir	HP BIOS · 此型號可能僅部分支持
+GPU güç modu (cTGP / Dynamic Boost)	GPU功率模式（cTGP / Dynamic Boost）
+HP OMEN / Victus + NVIDIA gerekli	需要HP OMEN / Victus + NVIDIA
+Klavye ışığı (4 bölge RGB)	鍵盤燈光（4區RGB）
+Pil özellikleri	電池功能
+pil + şarj sınırı (HP)	電池 + 充電限制（HP）
+pil modu (şarj sınırı yok)	電池模式（無充電限制）
+pil yok (masaüstü)	無電池（桌上型電腦）
+Güç planı, AI, oyun modu, ağ, temizlik	電源計劃、AI、游戲模式、網路、清理
+tüm bilgisayarlarda	所有電腦
+● tam   ◐ kısmi / yedek yol   ○ bu cihazda yok (kilitli, sistemi etkilemez)	● 完全   ◐ 部分 / 替代方式   ○ 此設備不可用（已鎖定，不影響系統）
+Klavye Işığı	鍵盤燈光
+açık	開
+kapalı	關
+Performans	性能
+Maksimum	最大
+GÜNLÜK KULLANIM	日常使用
+AKTİF	已啟用
+performans	性能
+varsayılan	預設
+temel	基礎
+GPU SICAKLIK	GPU溫度
+BIOS yok	無BIOS
+normal	正常
+SICAK	過熱
+AKILLI MOD (AI)	智慧模式（AI）
+CPU FANI	CPU風扇
+GPU FANI	GPU風扇
+Otomatik	自動
+Manuel	手動
+okunamadı	無法讀取
+Stok	預設
+Güvenli	安全
+NVAPI yok	無NVAPI
+CPU Sıcaklık	CPU溫度
+Kapalı	關閉
+CPU GÜÇ	CPU功耗
+SOĞUTUCU ŞART	需要散熱器
+ÖNERİLEN	推薦
+Açık mod	淺色模式
+BAĞLANTI	連接
+Derin boşta	深度空閑
+En çok FPS	最高FPS
+AI YÖNETİYOR	AI管理中
+DENGELİ	平衡

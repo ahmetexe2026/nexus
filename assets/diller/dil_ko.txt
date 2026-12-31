@@ -1,0 +1,950 @@
+Bir mod seç: Windows güç planı + HP BIOS termal modu + GPU gücü birlikte ayarlanır.	모드를 선택하세요: Windows 전원 계획, HP BIOS 열 모드, GPU 전력이 함께 설정됩니다.
+Telemetri oyun açıkken durur — FPS'e dokunmaz	게임 중에는 원격 측정이 멈춥니다 — FPS에 영향 없음
+FAN MODU	팬 모드
+Açılışta uygula	시작 시 적용
+Sürgülerdeki çekirdek / bellek ofsetini GPU'ya uygular.	슬라이더의 코어 / 메모리 오프셋을 GPU에 적용합니다.
+OC'yi kaldırır, GPU fabrika saatlerine döner.	OC를 해제하고 GPU를 공장 클럭으로 되돌립니다.
+Açıksa OC her Windows açılışında ve uykudan dönüşte otomatik uygulanır.	켜면 Windows 시작 시와 절전 해제 후 OC를 자동으로 다시 적용합니다.
+GPU çekirdek saatine eklenen MHz. Yükseldikçe FPS artar, fazlası çökme yapar.	GPU 코어 클럭에 더해지는 MHz. 높을수록 FPS가 오르지만 너무 높으면 충돌합니다.
+Ekran kartı belleğine eklenen MHz. Yüksek çözünürlükte FPS'e yardım eder.	비디오 메모리에 더해지는 MHz. 고해상도에서 FPS에 도움이 됩니다.
+Sese göre yanar	소리에 맞춰 빛남
+Ekranla aynı renk	화면과 같은 색상
+Akışkan renkler	흐르는 색상
+Renk + nefes	색+호흡
+Parıltı	반짝임
+Yeşil ↔ mor	초록 ↔ 보라
+Camgöbeği / pembe	청록 / 분홍
+Söner / yanar	서서히 꺼짐 / 켜짐
+Tuk-tuk nabız	두근거리는 맥박
+Hızlı çakma	빠른 깜박임
+Gökkuşağı	무지개
+Yeni renk geçişi	새로운 색상 전환
+Titreyen alev	일렁이는 불꽃
+Akan kızıl	흐르는 진홍
+Sıcak titreşim	따뜻한 깜박임
+Turuncu → mor	주황 → 보라
+Mavi dalgalar	파란 물결
+Şimşek çakar	번개 번쩍임
+Yeşil kod	초록 코드
+Kırmızı / mavi	빨강 / 파랑
+Yüke göre nabız	부하에 맞춘 맥박
+Yeşil → kırmızı	초록 → 빨강
+Işık kapalı	조명 끔
+RENK	색상
+Bilgisayarın tüm FPS'i etkileyen ayarları. Tek tıkla uygulanır, hepsi geri alınabilir.	FPS에 영향을 주는 PC 설정입니다. 한 번 클릭으로 적용되며 모두 되돌릴 수 있습니다.
+Başlangıç Uygulamaları	시작 앱
+Windows açılışında çalışan programlar. Kapatılanlar RAM ve CPU'yu oyuna bırakır.	Windows 시작 시 실행되는 프로그램입니다. 끄면 RAM과 CPU를 게임에 남겨 둡니다.
+Otomasyon, OMEN tuşu ve başlangıç seçenekleri.	자동화, OMEN 키, 시작 옵션.
+Pil sağlığı ölçülüyor…	배터리 상태 측정 중…
+HP Adaptive Battery Extender	HP Adaptive Battery Extender
+Bu oyunlar açılınca NEXUS Maksimum moda geçer (Akıllı Mod tam ekran oyunları ayrıca kendisi de tanır).	이 게임들이 실행되면 NEXUS가 최대 모드로 전환합니다(스마트 모드는 전체 화면 게임도 스스로 인식합니다).
+Bilgisayardan oyunun .exe dosyasını seç; oyun listeye eklenir.	컴퓨터에서 게임의 .exe 파일을 선택합니다. 게임이 목록에 추가됩니다.
+Listede seçili oyunu kaldırır.	목록에서 선택한 게임을 제거합니다.
+Watt'ı sabitle, mod planına bırak ya da AI yönetsin. Watt düştükçe sistem serinler ve pil uzar.	와트를 고정하거나, 모드 계획에 맡기거나, AI가 관리하게 하세요. 와트가 낮을수록 시스템이 시원하고 배터리가 오래갑니다.
+Her mod kendi watt'ını kullanır. İstediğin an buna dönebilirsin.	각 모드가 고유 와트를 사용합니다. 언제든 이것으로 돌아올 수 있습니다.
+Aşağıda seçtiğin watt'ta sabitler; mod değişse de aynı kalır.	다음은 선택한 와트수에 대한 상수입니다. 모드가 바뀌어도 그대로 유지됩니다.
+Akıllı Mod açılır; boşta çok az, yoğun işte ve oyunda çok watt verir, ısınınca kendisi düşürür. GPU gücünü de yönetir.	스마트 모드가 켜집니다. 유휴 상태에서는 매우 적은 전력량을 제공하지만 강렬한 작업이나 게임 중에는 많은 전력량을 제공하며, 예열되면 스스로 감소합니다. 또한 GPU 전력도 관리합니다.
+Çubuğa tıkla / sürükle. Beyaz noktalı çizgi = şu an çekilen watt.	막대를 클릭/드래그하세요. 흰색 점선 = 현재 와트가 그려집니다.
+Mod / AI belirler	모드 / AI가 결정
+Eko · saat sınırı	에코 · 클럭 제한
+Serin · saat sınırı	시원함 · 클럭 제한
+Temel (TGP)	기본(TGP)
+Dynamic Boost	다이나믹 부스트
+cTGP + Dynamic Boost · en çok FPS	cTGP + Dynamic Boost · 최고 FPS
+Sabit CPU ve GPU watt'ını kaldırır, her mod kendi planına döner.	고정된 CPU와 GPU 와트를 해제하고 각 모드를 원래 계획으로 되돌립니다.
+Tıkla: bu oyunun profilini değiştir (Varsayılan → eSpor → AAA → … )	클릭: 이 게임의 프로필 변경(기본 → e스포츠 → AAA → … )
+Oyuna ve seçtiğin uygulamalara ağ önceliği verir, arka planda internet yiyen uygulamaları sınırlar.	게임과 선택한 앱에 네트워크 우선순위를 주고, 백그라운드에서 인터넷을 많이 쓰는 앱을 제한합니다.
+Gereksiz dosyaları bul ve sil. Belgelerine, fotoğraflarına ve oyunlarına dokunmaz.	불필요한 파일을 찾아서 삭제하세요. 그의 문서, 사진 및 게임에는 영향을 미치지 않습니다.
+Koyu ve açık mod için ayrı tema seç. Başlıktaki ay / güneş düğmesi ikisi arasında yumuşak geçiş yapar.	어두운 모드와 밝은 모드에 대해 별도의 테마를 선택하십시오. 헤드셋의 달/태양 버튼은 둘 사이를 원활하게 전환합니다.
+SADE TEMALAR  ·  tek renk, düz	심플 테마  ·  단색, 플랫
+İpucu: koyu bir tema seçince koyu modun teması o olur, açık tema seçince açık modunki. Ay / güneş düğmesi ikisini hatırlar.	팁: 다크 테마를 고르면 다크 모드의 테마가 되고, 라이트 테마를 고르면 라이트 모드의 테마가 됩니다. 달 / 해 버튼이 둘 다 기억합니다.
+Sessiz: turbo kapalı, GPU temel güçte, fanlar sessiz. Pilde en uzun süre ve en serin.	조용함: 터보 꺼짐, GPU 기본 전력, 팬 조용함. 가장 길고 가장 멋진 배터리.
+Dengeli: akıllı boost + Dynamic Boost. Günlük kullanım ve hafif oyunlar.	균형: 스마트 부스트 + 다이나믹 부스트. 일상적인 사용 및 가벼운 게임.
+Maksimum: her şey tavanda, CPU sürekli uyanık, fanlar MAX. Adaptör takılıyken en çok FPS.	최대: 모든 것이 천장에 있고, CPU는 계속 깨어 있으며, 팬은 MAX입니다. 어댑터가 연결된 경우 최대 FPS.
+Otomatik: fanları HP BIOS kendi eğrisiyle yönetir (fabrika).	자동: HP BIOS 자체 곡선으로 팬을 관리합니다(공장).
+Manuel: CPU ve GPU fanını sürgülerle sabit bir hıza ayarla.	수동: 슬라이더로 CPU와 GPU 팬을 고정 속도로 설정합니다.
+Akıllı Eğri: sıcaklığa göre fan hızı; noktaları yukarı / aşağı sürükle.	스마트 곡선: 온도에 따른 팬 속도; 포인트를 위/아래로 드래그하세요.
+CPU fanının sabit hızı (yüzde ve rpm).	CPU 팬 고정 속도(퍼센트와 rpm).
+GPU fanının sabit hızı (yüzde ve rpm).	GPU 팬 고정 속도(퍼센트와 rpm).
+Her nokta bir sıcaklıkta fanın yüzde kaç döneceğini belirler. Sarı çizgi şu anki sıcaklık.	각 점은 그 온도에서 팬이 몇 퍼센트로 돌지 정합니다. 노란 선은 현재 온도입니다.
+MSI Afterburner'ı stoka döndürür, kapatır ve açılışta başlamasını engeller (OC çakışmasın).	MSI Afterburner를 기본값으로 되돌리고 닫은 뒤 시작 프로그램에서 제거합니다(OC 충돌 방지).
+Ana renk: Sabit, Nefes, Kalp Atışı ve Flaş efektleri bu rengi kullanır.	주 색상: 고정, 숨쉬기, 심장박동, 플래시 효과가 이 색을 사용합니다.
+İkinci renk: İki Renk efekti ana renk ile bu renk arasında geçiş yapar.	보조 색상: 2색 효과가 주 색상과 이 색 사이를 오갑니다.
+Klavye ışığının parlaklığı.	키보드 조명 밝기.
+Hareketli efektlerin hızı.	움직이는 효과의 속도.
+Akıllı Mod: oyunu, yükü, sıcaklığı ve pili izleyip modu, GPU gücünü, OC'yi ve fanları kendisi ayarlar.	스마트 모드: 게임, 부하, 온도 및 배터리를 모니터링하고 모드, GPU 전력, OC 및 팬을 조정합니다.
+Koyu / açık mod (her mod kendi seçtiğin temayı kullanır)	다크 / 라이트 모드(각 모드가 고른 테마를 기억)
+İndirme / yükleme hızı ve gecikme. Tıkla: İnternet Boost	다운로드 / 업로드 속도와 지연. 클릭: 인터넷 부스트
+Kontrol Paneli	대시보드
+CANLI DURUM	실시간 상태
+Fan & Soğutma	팬 및 냉각
+GPU & Overclock	GPU 및 오버클럭
+Klavye ışığı	키보드 조명
+Optimizasyon	최적화
+Ayarlar	설정
+CPU & GPU Güç	CPU 및 GPU 전력
+Sessiz	저소음
+Dengeli	균형
+PERFORMANS	성능
+maksimum	최대
+GPU gücünü AI yönetiyor · NEXUS × AI menüsünden değiştir	AI가 GPU 전력 관리 NEXUS × AI 메뉴에서 변경
+Oyun & Performans	게임 및 성능
+İnternet Boost	인터넷 부스트
+Alan Boşaltma	공간 확보
+Temalar	테마
+KOYU TEMALAR	다크 테마
+AÇIK TEMALAR	라이트 테마
+Paneli aç	패널 열기
+Fanlar: Maksimum	팬: 최대
+Fanlar: Otomatik	팬: 자동
+Çıkış	종료
+PERFORMANS MERKEZİ	성능 센터
+Donanım bağlanıyor…	하드웨어 연결 중…
+HP BIOS · Ryzen SMU · NVIDIA	HP BIOS · Ryzen SMU · NVIDIA
+Profiller yükleniyor…	프로필 불러오는 중…
+Hazır	준비됨
+Uyarı kapalı.	알림 꺼짐.
+Başlangıç	시작 프로그램
+CPU Güç	CPU 전력
+AKTİF MOD	활성 모드
+Windows varsayılanı	Windows 기본값
+Fan: otomatik  ·  Oyun alg.: kapalı	팬: 자동 게임 감지: 꺼짐
+Yönetici yetkisi aktif	관리자 권한 활성
+Oyun yok	게임 없음
+AI KİLİTLİ	AI 잠김
+PİL · SERİN · SESSİZ	배터리 · 저온 · 저소음
+Günlük kullanım	일상 사용
+OYUN · İÇERİK	게임 · 창작
+ADAPTÖR TAKILI OLMALI	충전기 필요
+Her şey tavanda: GPU tam güç, CPU uyanık, fanlar MAX (ayarlanabilir).	모든 것을 최대로: GPU 최대 전력, CPU 항상 활성, 팬 MAX(조정 가능).
+HP BIOS bağlı	HP BIOS 연결됨
+UYGULANIYOR	적용 중
+CPU KULLANIM	CPU 사용률
+--	--
+CPU SICAKLIK	CPU 온도
+AI yönetiyor · cTGP kapalı · DB kapalı	AI는 DB를 끄고 cTGP를 관리합니다.
+Afterburner yüklü değil, çakışma yok.	Afterburner가 설치되어 있지 않아 충돌이 없습니다.
+CPU FREKANS	CPU 클럭
+BELLEK	메모리
+GPU KULLANIM	GPU 사용률
+GPU Sıcaklık	GPU 온도
+GPU GÜÇ	GPU 전력
+GPU SAAT	GPU 클럭
+FANLAR	팬
+Akıllı Mod (AI)	스마트 모드(AI)
+önerilen	권장
+· rapor için tıkla	· 클릭하여 보고서 보기
+Başlatılıyor…	시작 중…
+DURUM	상태
+Dengeli modu uygulanıyor…	밸런스 모드가 적용되었습니다…
+OMEN tuşu: aç / gizle  ·  kapatınca tepside çalışır	OMEN 키: 표시 / 숨기기  ·  닫아도 트레이에서 계속 실행
+°C	℃
+GHz	GHz
+Normal	보통
+MHz	MHz
+RPM	RPM
+AI SEÇTİ	AI 선택
+Yapay zekâ çekirdeği sistemi yönetiyor	AI 코어가 시스템을 관리 중
+AÇIK	켜짐
+Akıllı plan	스마트 계획
+CPU güç yönetimi	CPU 전력 관리
+GPU güç yönetimi	GPU 전력 관리
+Isı koruması	열 보호
+Uygulama öğrenme	앱 학습
+derin boşta	깊은 유휴
+Arka plan verimi	배경 수율
+Bellek temizliği	메모리 정리
+Pil koruması	배터리 보호
+Oyunda GPU OC	게임 내 GPU OC
+Oyunda ağ önceliği	게임 중 네트워크 우선
+Verimli	효율적인
+Pil ve sessizlik	배터리와 침묵
+Oyuncu	배우
+EN ÇOK FPS	최고 FPS
+Tam Otomatik	완전 자동
+Her şey AI'de	모두 AI에게
+AI Raporu	AI 보고서
+Çekirdeğe tıkla: AI'yi kapat. Kapanınca tüm AI özellikleri devre dışı kalır, sistem planına döner.	코어 클릭: AI 끄기. 끄면 모든 AI 기능이 비활성화되고 시스템이 원래 계획으로 돌아갑니다.
+Yüke, oyuna, pile ve ısıya göre Sessiz / Dengeli / Performans / Maksimum arasında geçer.	부하, 게임, 배터리, 열에 따라 저소음 / 균형 / 성능 / 최대를 전환합니다.
+Akıllı plan — Yüke, oyuna, pile ve ısıya göre Sessiz / Dengeli / Performans / Maksimum arasında geçer.	스마트 계획 — 부하, 게임, 배터리 및 온도에 따라 조용함 / 균형 잡힌 / 성능 / 최대 간을 전환합니다.
+Derin boştayken klavye ışığını kısar.	깊은 유휴 상태에서 키보드 조명을 어둡게 합니다.
+Klavye ışığı — Derin boştayken klavye ışığını kısar.	키보드 표시등 — 유휴 상태일 때 키보드 표시등을 어둡게 합니다.
+Ön planda olmayan uygulamalar Windows verimlilik modunda çalışır; indirmelere dokunmaz.	포그라운드에 있지 않은 응용 프로그램은 Windows 생산성 모드에서 실행됩니다. 다운로드에는 영향을 주지 않습니다.
+Arka plan verimi — Ön planda olmayan uygulamalar Windows verimlilik modunda çalışır; indirmelere dokunmaz.	백그라운드 생산성 - 포그라운드에 있지 않은 응용 프로그램은 Windows 생산성 모드에서 실행됩니다. 다운로드에는 영향을 주지 않습니다.
+Oyun algılanınca (adaptörde) güvenli GPU hız aşırtması açar.	게임이 감지되면(충전기 연결 시) 안전한 GPU 오버클럭을 켭니다.
+Oyunda GPU OC — Oyun algılanınca (adaptörde) güvenli GPU hız aşırtması açar.	게임 내 GPU OC — 게임이 감지되면(어댑터에서) 안전한 GPU 오버클러킹을 활성화합니다.
+Oyun açılınca İnternet Boost'u otomatik açar, oyuna öncelik verir.	게임을 실행하면 인터넷 부스트를 자동으로 켜고 게임을 우선합니다.
+Oyunda ağ önceliği — Oyun açılınca İnternet Boost'u otomatik açar, oyuna öncelik verir.	게임 내 네트워크 우선 순위 — 게임이 시작되면 Internet Boost가 자동으로 켜지고 게임에 우선 순위를 부여합니다.
+Tamam	확인
+eSpor	e스포츠
+MAKS FPS · DÜŞÜK GECİKME	최고 FPS · 저지연
+AI yönetiyor	AI 관리 중
+AAA / Sinematik	AAA / 시네마틱
+GÖRSEL KALİTE · DENGELİ ISI	화질 우선 · 균형 잡힌 발열
+Serin & Sessiz	시원하고 조용하게
+DÜŞÜK FAN · DÜŞÜK ISI	낮은 팬 · 낮은 열
+Pil Oyunu	배터리 게임
+PİLDE UZUN OYUN	배터리로 장시간 게임하기
+Yayıncı	스트리머
+OYUN + YAYIN / DISCORD	게임 + 방송 / DISCORD
+AI Otomatik	AI 자동
+AKILLI MOD KARAR VERİR	스마트 모드가 결정
+Akıllı Mod oyunu, darboğazı ve ısıyı izleyip watt, mod, OC ve fanları kendisi ayarlar.	스마트 모드는 게임, 병목 현상 및 온도를 모니터링하고 전력량, 모드, OC 및 팬을 조정합니다.
+VARSAYILAN	기본값
+Oyun açılınca profili otomatik uygula	게임 실행 시 프로필 자동 적용
+Oyun algılanınca profil uygulanır, kapanınca her şey eski haline döner. Pilde "Pil Oyunu" kullanılır.	게임이 감지되면 프로필이 적용되고, 끝나면 모든 것이 원래대로 돌아갑니다. 배터리에서는 "배터리 게임"을 사용합니다.
+OYUNLAR · OYUNA ÖZEL PROFİL	게임 · 게임 특별 프로필
+Oyun ekle…	게임 추가…
+Varsayılan (AI Otomatik)	기본값(AI 자동)
+eldenring	노인
+SON OYUN OTURUMU	최근 게임 세션
+Yapay zekâ çekirdeği uykuda · başlatmak için çekirdeğe tıkla	AI 코어 절전 중 · 코어를 클릭해 시작
+KAPALI	꺼짐
+Çekirdeğe tıkla: AI'yi başlat.	코어 클릭: AI 시작.
+Akıllı plan — Yüke, oyuna, pile ve ısıya göre Sessiz / Dengeli / Performans / Maksimum arasında geçer.  (önce çekirdeği aç)	스마트 계획 — 부하, 게임, 배터리 및 온도에 따라 조용함 / 균형 잡힌 / 성능 / 최대 간을 전환합니다.  (먼저 커널의 압축을 푼다)
+aktif	사용 중
+Kapalı — modu sen seçiyorsun	꺼짐 — 모드를 직접 선택
+İzleniyor… (birkaç saniye içinde karar verir)	관찰 중…(몇 초 안에 결정)
+Akıllı Mod açık: mod ve fanlar otomatik yönetilecek	스마트 모드 켜짐: 모드와 팬이 자동으로 관리됩니다
+Akıllı Mod kapalı	스마트 모드 꺼짐
+HP BIOS fan kontrolü hazır	HP BIOS 팬 제어 준비됨
+CPU fanı	CPU 팬
+GPU fanı	GPU 팬
+otomatik	자동
+BIOS eğrisi · fanlar durmaz	BIOS 곡선 · 팬이 멈추지 않음
+manuel	수동
+CPU / GPU fanını sabit hıza al	CPU / GPU 팬 고정 속도
+Akıllı Eğri	스마트 곡선
+Sıcaklığa göre senin eğrin	온도에 따른 나만의 곡선
+NVAPI hazır · OC yapılabilir	NVAPI 준비됨 · OC 가능
+GPU GÜÇ LİMİTİ (TGP)	GPU 전력 제한(TGP)
+Temel	기본
+cTGP kapalı · DB kapalı	cTGP 끔 · DB 끔
+cTGP kapalı · DB açık	cTGP 끔 · DB 켬
+cTGP açık · DB açık	cTGP 켬 · DB 켬
+Önce "Güvenli" ile başla, oyunda çökme/artefakt yoksa artır. Ofsetler yeniden başlatınca sıfırlanır; "açılışta uygula" açıksa uygulama tekrar uygular.	"안전"부터 시작해 게임에서 충돌이나 아티팩트가 없으면 올리세요. 오프셋은 재부팅 시 초기화되며, "시작 시 적용"이 켜져 있으면 앱이 다시 적용합니다.
+Çekirdek saati	코어 클럭
+Bellek saati	메모리 클럭
+STOK	기본
+GÜVENLİ	안전
+Agresif	공격적
+Uygula	적용
+Sıfırla	초기화
+MSI AFTERBURNER ÇAKIŞMASI	MSI AFTERBURNER 충돌
+Ölçülüyor…	측정 중…
+ÇALIŞMA ŞEKLİ	작동 방식
+Plana göre	계획대로
+Her mod kendi watt'ı	모드마다 고유 와트
+Sabit watt	고정 와트
+Seçtiğin watt tüm modlarda	선택한 와트를 모든 모드에 적용
+AI yönetsin	AI에 맡기기
+Yüke ve ısıya göre, en verimli	부하와 열에 따라 가장 효율적으로
+Soğutucu şart	쿨러 필수
+EKO · SERİN	에코 · 시원함
+Zorla tam hız (sabit watt seçiliyken)	강제 최고 속도(고정 와트 선택 시)
+CPU yavaşlamaz, GPU saatleri en yükseğe kilitlenir. Watt bir TAVANDIR: çekilen güç yüke bağlıdır.	CPU는 느려지지 않고 GPU 클럭은 최고로 고정됩니다. 와트는 상한입니다: 실제 소비 전력은 부하에 따라 다릅니다.
+Plana dön	계획으로 돌아가기
+GÖRÜNÜM MODU	보기 모드
+Koyu mod	다크 모드
+Mor Gece	보랏빛 밤
+açık mod	라이트 모드
+Gül	장미
+Siyah	블랙
+Siyah Beyaz	흑백
+Neon Mavi	네온 블루
+Zümrüt	에메랄드
+Gün Batımı	노을
+Sakura Gece	사쿠라 나이트
+Okyanus	바다
+Altın	골드
+Bordo	부르고뉴
+Siber	사이버
+Toksik	유독한
+Buz	얼음
+Gece Yarısı	자정
+Galaksi	은하계
+Lav	용암
+Orman	숲
+Grafit	흑연
+Kahve	커피
+Gece Mavisi	미드나잇 블루
+Kraliyet	왕실의
+Kızıl Gezegen	붉은 행성
+Turkuaz	청록색
+Gül Kurusu	더스티 로즈
+Neon Şehir	네온 시티
+Kutup Gecesi	폴라 나이트
+Kar Gecesi	눈이 내리는 밤
+Uzay	공간
+Sentetik	합성
+Kehribar	호박색
+Mürdüm	자두
+Çelik	강철
+Okyanus Gecesi	오션 나이트
+Beyaz	화이트
+Kar	눈
+Pembe	핑크색
+Lavanta	라벤더
+Bebek Mavisi	베이비 블루
+Nane	민트
+Şeftali	복숭아
+Limon	레몬
+Kum	모래
+Gökyüzü	하늘
+Leylak	라일락
+Mercan	산호
+Pamuk Şeker	솜사탕
+Yenile	새로 고침
+OneDrive	원드라이브
+oyunda gereksiz	게임에 불필요
+Discord	불화
+Steam	증기
+gerekli	필요
+Kiraz Çiçeği	벚꽃
+Bahar	봄
+Bulut	구름
+Çöl Güneşi	사막의 태양
+Bokeh	보케
+Buzul	빙하
+Pastel Mor	파스텔 퍼플
+Pastel Yeşil	파스텔 그린
+Turuncu Sorbe	오렌지 셔벗
+Deniz Köpüğü	바다 거품
+Vanilya	바닐라
+Pudra	가루
+Krem	크림
+Mor	보라색
+Mavi	블루
+Kırmızı	레드
+Yeşil	그린
+Turuncu	오렌지
+Fuşya	푸크시아
+Lacivert	진한 파란색
+Gri	그레이
+Açık Mor	라이트 퍼플
+Açık Mavi	라이트 블루
+Açık Yeşil	라이트 그린
+Açık Pembe	라이트 핑크
+Windows açılışında başlat	Windows 시작 시 실행
+Oturum açılınca tepside, yönetici olarak sessizce başlar (pilde de). OMEN tuşu için gerekli.	로그인하면 트레이에서 관리자 권한으로 조용히 시작됩니다(배터리에서도). OMEN 키에 필요합니다.
+OMEN tuşu bu uygulamayı açsın	OMEN 키로 이 앱 열기
+Klavyedeki OMEN tuşu paneli açar / gizler. OMEN Gaming Hub'ı kaldırırsan yalnızca bu uygulama açılır.	키보드의 OMEN 키로 패널을 표시 / 숨깁니다. OMEN Gaming Hub를 제거하면 이 앱만 열립니다.
+Oyun açılınca otomatik MAKSİMUM	게임 실행 시 자동으로 최대
+Listeden bir oyun algılanınca (adaptör takılıysa) Maksimum moda geçer, oyun kapanınca önceki moda döner.	목록의 게임이 감지되면(충전기 연결 시) 최대 모드로 전환하고 게임이 끝나면 이전 모드로 돌아갑니다.
+Maksimum modunda fanlar MAX	최대 모드에서 팬 MAX
+Maksimum moddayken fanlar tam hızda döner (en serin, en stabil boost). Kapalıysa Fan sayfasındaki mod kullanılır.	최대 모드에서는 팬이 최고 속도로 돕니다(가장 시원하고 부스트가 가장 안정적). 끄면 팬 페이지의 모드를 사용합니다.
+Oyunda OMEN Light Studio'yu duraklat	게임 중 OMEN Light Studio 일시 중지
+Oyun açılınca klavye ışığı uygulaması durur (klavye son rengini korur, takılma yapmaz); oyun kapanınca efektler geri gelir.	게임을 실행하면 키보드 조명 앱이 멈춥니다(키보드는 마지막 색을 유지, 끊김 없음). 게임이 끝나면 효과가 돌아옵니다.
+DİL	언어
+NEXUS Performans Merkezi	NEXUS 성능 센터
+Oyunda: 	게임 중: 
+Oyun algılama: 	게임 감지: 
+Fan: 	팬: 
+  ·  Oyun alg.: 	  ·  게임 감지: 
+, CPU sınırı yok (PawnIO)	, CPU 제한 없음(PawnIO)
+Boost kapalı · GPU temel	부스트 끔 · GPU 기본
+ modu uygulanıyor…	 모드 적용 중…
+ modu uygulandı	 모드 적용됨
+  ·  BIOS 	  ·  BIOS 
+, GPU 	, GPU 
+  ·  Uyarı: pilde çalışıyorsun	  ·  주의: 배터리로 실행 중
+Hata: 	오류: 
+Performans modu uygulandı  ·  BIOS performans, GPU maksimum	성능 모드 적용됨  ·  BIOS 성능, GPU 최대
+ iş parçacığı	 스레드
+taban 	기본 
+en hızlı çekirdek · ort. 	가장 빠른 코어 · 평균 
+Uykuda	절전 중
+pil tasarrufu	배터리 절약
+NVML yok	NVML 없음
+BIOS YOK	BIOS 없음
+ılık	약간 뜨거움
+sıcak	뜨거움
+bellek 	메모리 
+Adaptör  ·  %	충전기  ·  %
+Pilde  ·  %	배터리  ·  %
+İzleniyor: 	관찰 중: 
+ (bu panel)	 (이 패널)
+Oyun: 	게임: 
+ (tam ekran)	 (전체 화면)
+ → Maksimum	 → 최대
+ → Performans	 → 성능
+Pilde oyun: 	배터리로 게임: 
+Pilde yoğun iş → Dengeli	배터리에서 고부하 → 균형
+Pilde → Sessiz (pil tasarrufu)	배터리 → 저소음(절약)
+ → Sessiz (pil koruma)	 → 저소음(배터리 보호)
+Pil %	배터리 %
+Öğrenilen: 	학습됨: 
+Yoğun iş (CPU %	고부하(CPU %
+Boşta → Dengeli	유휴 → 균형
+  ·  ısı koruması: fanlar MAX	  ·  열 보호: 팬 MAX
+GPU maks. güç	GPU 최대 전력
+GPU Dynamic Boost	GPU Dynamic Boost
+GPU temel güç	GPU 기본 전력
+AI öğrendi: 	AI 학습: 
+ (bu uygulamaya dönünce otomatik)	 (이 앱으로 돌아오면 자동 적용)
+AI yönetiyor · 	AI 관리 중 · 
+Ön plandaki uygulamayı, tam ekranı, CPU/GPU yükünü, sıcaklığı ve pili izler; modu ve fanları kendisi seçer. Elle seçtiğin modu uygulamaya göre öğrenir.	전면 앱, 전체 화면, CPU/GPU 부하, 온도, 배터리를 관찰하여 모드와 팬을 스스로 선택합니다. 앱별로 직접 고른 모드를 학습합니다.
+maks ~	최대 ~
+HP BIOS erişimi yok	HP BIOS에 접근할 수 없음
+BIOS kontrol ediliyor…	BIOS 확인 중…
+HP BIOS fan kontrolü kullanılamıyor	HP BIOS 팬 제어를 사용할 수 없음
+eğri	곡선
+uykuda (pil tasarrufu)	절전 중(배터리 절약)
+GPU uykuda	GPU 절전 중
+Fanlar BIOS otomatik kontrolünde (durma engelli)	팬이 BIOS 자동 제어 중(정지 방지)
+MANUEL HIZ	수동 속도
+İkisini eşitle	둘 다 맞추기
+Fanlar HP BIOS'un kendi eğrisiyle çalışır (fabrika davranışı).\n\n	팬은 HP BIOS 자체 곡선으로 동작합니다(공장 기본 동작).\n\n
+"Akıllı Eğri" veya "Maksimum" kullan; GPU daha uzun süre yüksek boost'ta kalır = daha stabil FPS.	"스마트 곡선" 또는 "최대"를 사용하세요. GPU가 높은 부스트를 더 오래 유지 = FPS가 더 안정적.
+Uzun oyun oturumlarında GPU/CPU'nun ısıdan dolayı hız düşürmesini (throttling) en aza indirir.\n	장시간 게임에서 GPU/CPU의 발열로 인한 속도 저하(스로틀링)를 최소화합니다.\n
+Uygulama kapanınca fanlar otomatik olarak BIOS kontrolüne geri döner.	앱을 닫으면 팬은 자동으로 BIOS 제어로 돌아갑니다.
+Maksimum mod aktif → fanlar şu an MAX (Ayarlar'dan değiştirilebilir)	최대 모드 활성 → 팬이 지금 MAX(설정에서 변경 가능)
+Fanlar BIOS otomatik kontrolünde	팬이 BIOS 자동 제어 중
+Fanlar MAKSİMUM	팬 최대
+ (pilde: manuel tam hız)	 (배터리: 수동 최대 속도)
+Hedef: CPU 	목표: CPU 
+Şu an: 	현재: 
+OKUNAMADI	읽을 수 없음
+Şu an: çekirdek 	현재: 코어 
+ · bellek 	 · 메모리 
+NVAPI kontrol ediliyor…	NVAPI 확인 중…
+NVAPI okunamadı	NVAPI를 읽을 수 없음
+NVAPI YOK	NVAPI 없음
+Devre dışı bırak	비활성화
+Afterburner ÇALIŞIYOR	Afterburner 실행 중
+Afterburner kapalı	Afterburner 닫힘
+, Windows açılışında başlıyor	, Windows와 함께 시작
+. Açılışta GPU'ya 	. 시작 시 GPU에 
+ OC uyguluyor.	 OC를 적용합니다.
+ Kendi eğrisi bu uygulamanın OC'sinin üstüne eklenir; ikisini aynı anda kullanma.	 그 곡선이 이 앱의 OC 위에 더해집니다. 동시에 사용하지 마세요.
+Afterburner stoka döndürülüp kapatılacak ve Windows açılışında başlamayacak. OC artık bu uygulamadan yapılacak. Devam?	Afterburner를 기본값으로 되돌리고 닫으며 Windows 시작 시 실행되지 않게 합니다. 이제 OC는 이 앱에서 합니다. 계속할까요?
+Afterburner devre dışı bırakıldı	Afterburner 비활성화됨
+OC uygulandı: çekirdek 	OC 적용됨: 코어 
+ / bellek 	 / 메모리 
+OC uygulanamadı: 	OC를 적용할 수 없음: 
+GPU güç limiti güncellendi (sonraki mod seçimine kadar geçerli)	GPU 전력 제한이 업데이트됨(다음 모드 선택까지 유효)
+GPU güç limiti ayarlanamadı (kod 	GPU 전력 제한을 설정할 수 없음(코드 
+ÖNİZLEME  ·  Victus tek bölge RGB (tüm klavye aynı renkte yanar)	미리보기  ·  Victus 단일 영역 RGB(키보드 전체가 같은 색)
+Sabit	고정
+Nefes	숨쉬기
+Kalp Atışı	심장박동
+Flaş	플래시
+İki Renk	2색
+Renk Döngüsü	색상 순환
+Ateş	불꽃
+Mum	촛불
+Polis	경찰
+Özel renk…	사용자 지정 색상…
+OMEN teması	OMEN 테마
+Parlaklık	밝기
+Efekt hızı	효과 속도
+yavaş	느림
+orta	보통
+hızlı	빠름
+Oyunda efekti durdur	게임 중 효과 중지
+Oyun algılanınca efekt yazmayı bırakır, klavye sabit renkte kalır. Takılmayı önler, açık kalması önerilir.	게임이 감지되면 효과 쓰기를 멈추고 키보드는 고정 색으로 유지됩니다. 끊김을 막아 주므로 켜 두는 것을 권장합니다.
+OMEN LIGHT STUDIO	OMEN LIGHT STUDIO
+Light Studio'yu kaldır	Light Studio 제거
+Şu an klavyeyi Light Studio yönetiyor. Bir efekt veya renk seçince bu uygulama devralır.	현재 키보드는 Light Studio가 관리합니다. 효과나 색상을 고르면 이 앱이 넘겨받습니다.
+Yüklü. Bu uygulama klavyeyi yönettiği için Light Studio durduruldu; kaldırırsan açılışta tekrar başlamaz.	설치됨. 이 앱이 키보드를 관리하므로 Light Studio는 중지되었습니다. 제거하면 시작 시 다시 실행되지 않습니다.
+OMEN Light Studio kaldırılacak; klavye ışığı artık bu uygulamadan yönetilecek (efektler dahil). Microsoft Store'dan tekrar kurulabilir. Devam edilsin mi?	OMEN Light Studio를 제거합니다. 키보드 조명(효과 포함)은 이제 이 앱에서 관리합니다. Microsoft Store에서 다시 설치할 수 있습니다. 계속할까요?
+OMEN Light Studio kaldırıldı, klavye ışığı bu uygulamada	OMEN Light Studio 제거됨, 키보드 조명은 이 앱에서 관리
+Klavye ışığına erişilemiyor (HP BIOS)	키보드 조명에 접근할 수 없음(HP BIOS)
+Klavye ışığı: HP BIOS erişimi yok	키보드 조명: HP BIOS에 접근할 수 없음
+KONTROL…	확인 중…
+ÇALIŞIYOR	실행 중
+Uygulandı: 	적용됨: 
+Başarısız: 	실패: 
+HATA	오류
+OMEN Gaming Hub'ı kaldır (bu uygulama yerine geçer)	OMEN Gaming Hub 제거(이 앱이 대신합니다)
+OGH, arka plan servisi ve oyun içi katmanı (OMEN Overlay) FPS yer, aynı BIOS'u kullandığı için fan ayarlarıyla çakışır. Uygulama, servis ve görevler kaldırılır.	OGH, 백그라운드 서비스, 게임 내 오버레이(OMEN Overlay)는 FPS를 소모하고 같은 BIOS를 사용해 팬 설정과 충돌합니다. 앱, 서비스, 작업이 제거됩니다.
+OMEN Gaming Hub kaldırılacak; HP Omen HSA servisi devre dışı kalacak ve OMEN Overlay görevleri silinecek.\n\nFan, performans modu, GPU gücü ve OMEN tuşu bu uygulamadan yönetilecek. İstersen Microsoft Store'dan tekrar kurabilirsin.\n\nDevam edilsin mi?	OMEN Gaming Hub를 제거합니다. HP Omen HSA 서비스가 비활성화되고 OMEN Overlay 작업이 삭제됩니다.\n\n팬, 성능 모드, GPU 전력, OMEN 키는 이 앱에서 관리합니다. Microsoft Store에서 다시 설치할 수 있습니다.\n\n계속할까요?
+YÜKLÜ	설치됨
+SERVİS AÇIK	서비스 실행 중
+Kaldır	제거
+KALDIRILDI	제거됨
+Geri yükle	복원
+NVIDIA App / Denetim Masası genel profili: güç yönetimi maksimum performans, düşük gecikme açık, doku filtreleme yüksek performans, V-Sync kapalı, FPS sınırı yok, gölgelendirici önbelleği sınırsız.	NVIDIA 앱 / 제어판 전역 프로필: 전원 관리 최대 성능, 저지연 켬, 텍스처 필터링 고성능, 수직 동기화 끔, FPS 제한 없음, 셰이더 캐시 무제한.
+OPTİMUM 	최적 
+ AYARLI	 설정됨
+Varsayılana dön	기본값으로 복원
+Ekran yenileme hızı	화면 주사율
+ Hz · EN YÜKSEK	 Hz · 최고
+ Hz yap	 Hz로 설정
+GPU modu: Discrete (MUX)	GPU 모드: 외장(MUX)
+GPU modu değiştirilecek. Değişiklik yeniden başlattıktan sonra geçerli olur. Devam edilsin mi?	GPU 모드가 변경됩니다. 재시작 후 적용됩니다. 계속할까요?
+DESTEKLENMİYOR	지원 안 됨
+Hibrite dön	하이브리드로 되돌리기
+Discrete yap	외장으로 전환
+HİBRİT	하이브리드
+ÖNERİLİR	권장
+Geri al	되돌리기
+Xbox arka plan kaydını kapat (Game DVR)	Xbox 백그라운드 녹화 끄기(Game DVR)
+Oyun sırasında sürekli arka planda video kaydını kapatır. FPS ve kare süresi tutarlılığını artırır.	게임 중 상시 백그라운드 녹화를 끕니다. FPS와 프레임 타임 안정성이 좋아집니다.
+Geri aç	다시 켜기
+Kapat	끄기
+Aç	켜기
+Windows Oyun Modu	Windows 게임 모드
+Oyun açıkken arka plan güncellemelerini ve bildirimleri kısar. Açık kalması önerilir.	게임 중 백그라운드 업데이트와 알림을 줄입니다. 켜 두는 것을 권장합니다.
+Donanım hızlandırmalı GPU zamanlama (HAGS)	하드웨어 가속 GPU 예약(HAGS)
+Kare gecikmesini azaltır, DLSS Frame Generation için gerekli. Yeniden başlatma gerekir.	프레임 지연을 줄이며 DLSS 프레임 생성에 필요합니다. 재시작이 필요합니다.
+Bellek Bütünlüğü (VBS / HVCI)	메모리 무결성(VBS / HVCI)
+Ayarı aç	설정 열기
+MSI Afterburner açılış OC'si	MSI Afterburner 시작 시 OC
+Afterburner Windows açılışında GPU'ya OC uyguluyorsa bu uygulamanın OC'siyle çakışır. GPU sayfasından devre dışı bırakabilirsin.	Afterburner가 Windows 시작 시 GPU에 OC를 적용하면 이 앱의 OC와 충돌합니다. GPU 페이지에서 비활성화할 수 있습니다.
+YÜKLÜ DEĞİL	설치되지 않음
+Stoka döndür	기본값으로
+GPU saat kilidini sıfırla	GPU 클럭 고정 해제
+ARAÇ	도구
+Eski VictusMiniControl kalıntılarını temizle	이전 VictusMiniControl 잔여물 정리
+Eski başlangıç görevini ve eski güç planlarını siler, Dengeli planın bozulmuş değerlerini düzeltir.	이전 시작 작업과 전원 계획을 삭제하고 균형 계획의 손상된 값을 바로잡습니다.
+BULUNDU	발견됨
+Temizle	정리
+TEMİZ	깨끗함
+Windows güç planlarını fabrikaya döndür	Windows 전원 계획 초기화
+Tüm güç planlarını Windows varsayılanına sıfırlar. Bir mod seçince uygulama planlarını yeniden oluşturur.	모든 전원 계획을 Windows 기본값으로 되돌립니다. 모드를 선택하면 앱이 계획을 다시 만듭니다.
+Tüm Windows güç planları fabrika ayarlarına dönecek. Devam edilsin mi?	모든 Windows 전원 계획이 공장 설정으로 돌아갑니다. 계속할까요?
+Fabrikaya dön	초기화
+ açılışta başlayacak	 이(가) 시작 시 실행됩니다
+ artık açılışta başlamayacak	 이(가) 더 이상 시작 시 실행되지 않습니다
+ARAYÜZ TEMASI	인터페이스 테마
+DİL / LANGUAGE	언어 / LANGUAGE
+Ghost Kırmızı	고스트 레드
+Sakura	벚꽃
+Yüke ve sıcaklığa göre otomatik	부하와 온도에 따라 자동
+WATT SEÇ	와트 선택
+MOD PLANI	모드 계획
+Rastgele	무작위
+Kuzey Işığı	오로라
+Neon	네온
+Fırtına	폭풍
+Matrix	매트릭스
+CPU Yükü	CPU 부하
+ortalama 	평균 
+sabit 	고정 
+ · maks 	 · 최대 
+sınır 	제한 
+Yalnızca Akıllı Mod açıkken çalışır. Kullanmak için önce Kontrol Paneli'nden Akıllı Modu aç.	스마트 모드가 켜져 있을 때만 작동합니다. 먼저 대시보드에서 스마트 모드를 켜세요.
+Akıllı Mod şu an direksiyonda	지금은 스마트 모드가 운전 중입니다
+Akıllı Modu kapat ve seç	스마트 모드를 끄고 선택
+Tam ekran	전체 화면
+Pencere	창
+Evet	예
+Hayır	아니요
+Vazgeç	취소
+Sistem	시스템
+Ağ	네트워크
+Kontroller	제어
+Açılış animasyonu	시작 애니메이션
+Animasyon sesleri	애니메이션 효과음
+Kapanış animasyonu	종료 애니메이션
+Açılış ve kapanış animasyonlarına eşlik eden sinematik sesler (darbeler, yıldırım, kül). Kapalıysa animasyonlar sessiz oynar.	시작·종료 애니메이션에 곁들인 영화 같은 효과음(충격, 번개, 재). 끄면 애니메이션이 소리 없이 재생됩니다.
+Açılış sesi	시작 효과음
+Animasyona eşlik eden sinematik ses (darbeler, yıldırım, akor). Kapalıysa animasyon sessiz oynar.	애니메이션에 곁들인 영화 같은 효과음(충격, 번개, 화음). 끄면 애니메이션이 소리 없이 재생됩니다.
+AI KAPALI	AI 꺼짐
+AI: arka plan uygulamalarını verimli çalıştır	AI: 백그라운드 앱을 효율적으로 실행
+Ön planda olmayan uygulamalar Windows Verimlilik moduna (EcoQoS) alınır. İndirme / disk işi yapanlara, oyunlara ve sisteme dokunulmaz.	전면에 없는 앱을 Windows 효율 모드(EcoQoS)로 전환합니다. 다운로드 / 디스크 작업 중인 앱, 게임, 시스템은 건드리지 않습니다.
+BOOST MODU	부스트 모드
+Özelleştir	사용자 지정
+Öncelik	우선
+Sınırla	제한
+İNDİRME	다운로드
+YÜKLEME	업로드
+GECİKME	지연
+SİNYAL	신호
+Bağlantı	연결
+TEMİZLENEBİLECEKLER	정리 가능 항목
+Seçilenleri temizle	선택 항목 정리
+Yeniden tara	다시 검사
+Windows Disk Temizleme	Windows 디스크 정리
+EFEKTLER  ·  ilk satır en iyileri	효과  ·  첫 줄이 가장 좋은 효과
+Müzik	음악
+Ekran Rengi	화면 색상
+Plazma	플라즈마
+Gökkuşağı Nefes	무지개 숨쉬기
+Yıldızlar	별
+EKRAN BELLEĞİ	비디오 메모리
+CPU GÜCÜ (WATT)	CPU 전력(와트)
+EKRAN KARTI HIZ AŞIRTMA	그래픽카드 오버클럭
+HIZLI İŞLEMLER	빠른 작업
+Serin ve sessiz	시원하고 조용하게
+Oyun ve iş	게임과 작업
+En yüksek güç	최고 전력
+OTURUM İSTATİSTİKLERİ	세션 통계
+EN ÇOK BELLEK KULLANANLAR	메모리 사용량 상위
+SİSTEM DURUMU	시스템 상태
+SÜRÜCÜLER	드라이브
+Belleği boşalt	메모리 비우기
+BAĞLANTI AYRINTILARI	연결 세부 정보
+Akıllı Modu aç	스마트 모드 켜기
+Akıllı Modu kapat	스마트 모드 끄기
+Klavye ışığı aç / kapa	키보드 조명 켜기 / 끄기
+Oyun sırasında GPU OC	게임 중 GPU OC
+Oyun algılanınca GPU sayfasındaki OC değerleri uygulanır, oyun kapanınca stoka döner.	게임이 감지되면 GPU 페이지의 OC 값이 적용되고 게임이 끝나면 기본으로 돌아갑니다.
+Adaptör çıkınca otomatik SESSİZ	충전기를 빼면 자동으로 저소음
+Pile geçince Sessiz moda, adaptör takılınca önceki moda döner.	배터리로 바뀌면 저소음 모드로, 충전기를 연결하면 이전 모드로 돌아갑니다.
+Canlı telemetri	실시간 원격 측정
+Panel açıkken CPU/GPU/fan değerlerini gösterir. Oyun sırasında ve pencere gizliyken zaten durur.	패널이 열려 있을 때 CPU/GPU/팬 값을 표시합니다. 게임 중이거나 창이 숨겨지면 자동으로 멈춥니다.
+Windows açılışında başlatma etkin	Windows 시작 시 실행 켜짐
+Windows açılışında başlatma kapatıldı	Windows 시작 시 실행 꺼짐
+Başlangıç görevi ayarlanamadı	시작 작업을 설정할 수 없음
+PİL SAĞLIĞI	배터리 상태
+Pil sağlığı: %	배터리 상태: %
+ (fabrika kapasitesine göre)	 (공장 용량 대비)
+Pil sağlığı okunamadı	배터리 상태를 읽을 수 없음
+AKTİF (sınırlıyor)	활성(제한 중)
+beklemede	대기 중
+BIOS ayarı okunamadı.	BIOS 설정을 읽을 수 없습니다.
+ (yeniden başlatınca kesinleşir)	 (재시작 후 확정)
+açıldı	켜짐
+kapatıldı	꺼짐
+BIOS ayarı değiştirilemedi (kod 	BIOS 설정을 변경할 수 없음(코드 
+Şarj uyarısı: pil bu seviyeye gelince haber ver	충전 알림: 배터리가 이 수준에 도달하면 알림
+Pilde çalışıyor (%	배터리로 실행 중(%
+ — uyarı seviyesi (%	 — 알림 수준(%
+) aşıldı: adaptörü çıkarabilirsin.	) 초과: 충전기를 빼도 됩니다.
+Şarj oluyor: %	충전 중: %
+'e gelince haber verilecek.	에 도달하면 알려 드립니다.
+Pil sağlığı için adaptörü çıkarabilirsin (uyarı seviyesi %	배터리 건강을 위해 충전기를 빼도 됩니다(알림 수준 %
+OYUN LİSTESİ  (exe adları, virgülle ayır)	게임 목록(exe 이름, 쉼표로 구분)
+Oyun listesi kaydedildi	게임 목록 저장됨
+MAKSİMUM FPS İÇİN İPUÇLARI	최고 FPS를 위한 팁
+•  En yüksek FPS: adaptör takılı + Maksimum mod + GPU gücü Maksimum + ekran en yüksek Hz.\n	•  최고 FPS: 충전기 연결 + 최대 모드 + GPU 전력 최대 + 화면 최고 Hz.\n
+Uygulama tepside çalışmaya devam ediyor. OMEN tuşu ile tekrar açabilirsin.	앱이 트레이에서 계속 실행됩니다. OMEN 키로 다시 열 수 있습니다.
+ algılandı → MAKSİMUM	 감지됨 → 최대
+Oyun analizi	게임 분석
+GPU darboğazı (GPU tam yükte: daha fazla FPS için GPU OC / ayarları düşür)	GPU 병목(GPU 최대 부하: FPS를 높이려면 GPU OC / 설정 낮추기)
+CPU darboğazı (tek çekirdek dolu: GPU OC FPS'i artırmaz, CPU gücü / oyun ayarları önemli)	CPU 병목(단일 코어 포화: GPU OC로는 FPS가 오르지 않으며 CPU 전력 / 게임 설정이 중요)
+Darboğaz yok gibi (FPS sınırı, V-Sync veya oyun motoru sınırı olabilir)	병목이 없는 것 같습니다(FPS 제한, 수직 동기화 또는 엔진 한계일 수 있음)
+: ort. GPU %	: 평균 GPU %
+, en yoğun çekirdek %	, 가장 바쁜 코어 %
+, CPU %	, CPU %
+ | CPU ort. 	 | CPU 평균 
+ — ISIDAN KISILIYOR (sürenin %	 — 열로 인한 속도 저하(시간의 %
+Güç planı etkinleştirilemedi (kod 	전원 계획을 활성화할 수 없음(코드 
+OYUN LİSTESİ	게임 목록
+Seçileni kaldır	선택 항목 제거
+Oyunun .exe dosyasını seç	게임의 .exe 파일 선택
+Oyun (*.exe)	게임(*.exe)
+Önce listeden bir oyun seç	먼저 목록에서 게임을 선택하세요
+Bu değişiklik bilgisayar yeniden başlatılınca geçerli olur. Açık işlerini kaydet.	이 변경은 PC를 재시작한 후 적용됩니다. 열려 있는 작업을 저장하세요.
+Şimdi yeniden başlat	지금 재시작
+Daha sonra	나중에
+Bilgisayar yeniden başlatılıyor…	PC를 재시작하는 중…
+Değişiklik bir sonraki yeniden başlatmada geçerli olacak	변경 사항은 다음 재시작 시 적용됩니다
+PawnIO yok	PawnIO 없음
+OMEN ile ilgili her şeyi kaldır (NEXUS yerine geçer)	OMEN 관련 모두 제거(NEXUS가 대신합니다)
+OMEN Gaming Hub, OMEN Light Studio, HP Omen HSA servisi ve OMEN Overlay / Install Monitor görevlerini kaldırır. Fan, mod, GPU, klavye ışığı ve OMEN tuşu NEXUS'ta.	OMEN Gaming Hub, OMEN Light Studio, HP Omen HSA 서비스, OMEN Overlay / Install Monitor 작업을 제거합니다. 팬, 모드, GPU, 키보드 조명, OMEN 키는 NEXUS가 관리합니다.
+OMEN Gaming Hub, OMEN Light Studio, HP Omen servisi ve OMEN görevleri kaldırılacak.\n\nBunların hepsini NEXUS yönetir (fan, performans modu, GPU gücü, klavye ışığı, OMEN tuşu). Microsoft Store'dan tekrar kurulabilir.\n\nDevam edilsin mi?	OMEN Gaming Hub, OMEN Light Studio, HP Omen 서비스, OMEN 작업이 제거됩니다.\n\n이 모든 것을 NEXUS가 관리합니다(팬, 성능 모드, GPU 전력, 키보드 조명, OMEN 키). Microsoft Store에서 다시 설치할 수 있습니다.\n\n계속할까요?
+ BİLEŞEN BULUNDU	 개의 구성 요소 발견
+Hepsini kaldır	모두 제거
+Otomatik bellek temizleme (oyunlar için)	자동 메모리 정리(게임용)
+Oyun açılınca ve oyun sırasında boş RAM azalınca Windows'un bekleme belleğini boşaltır; uzun oyunlarda takılmayı ve RAM dolmasını azaltır.	게임을 실행할 때와 게임 중 여유 RAM이 줄어들 때 Windows 대기 메모리를 비웁니다. 장시간 게임의 끊김과 RAM 부족을 줄입니다.
+Şu an: cTGP kapalı · DB kapalı	현재 : cTGP 폐쇄 · DB 폐쇄
+Turbo kapalı, CPU en fazla 15 W, GPU temel güçte. Pil ömrü, serinlik, düşük fan sesi.	터보 끔, CPU 최대 15 W, GPU 기본 전력. 배터리 수명, 낮은 온도, 조용한 팬.
+CPU en fazla 20 W, akıllı boost + Dynamic Boost. Tarayıcı, ofis, video, hafif oyun.	CPU 최대 20 W, 스마트 부스트 + Dynamic Boost. 브라우저, 오피스, 동영상, 가벼운 게임.
+CPU en fazla 30 W, HP performans termal modu, GPU tam güç (cTGP + Dynamic Boost).	CPU 최대 30 W, HP 성능 열 모드, GPU 최대 전력(cTGP + Dynamic Boost).
+CPU 15 W · Boost kapalı · GPU temel	CPU 15 W · 부스트 끔 · GPU 기본
+CPU 20 W · EPP 50 · DB açık	CPU 20 W · EPP 50 · DB 켬
+CPU 30 W · BIOS perf · GPU maks	CPU 30 W · BIOS 성능 · GPU 최대
+Boost · EPP 40 · DB açık	부스트 · EPP 40 · DB 켬
+BIOS perf · GPU maks · EPP 15	BIOS 성능 · GPU 최대 · EPP 15
+EPP 0 · Min %100 · Fan MAX	EPP 0 · 최소 100% · 팬 MAX
+HP BIOS üzerinden doğrudan fan kontrolü. Ayarlar 60 sn'de bir tazelenir (BIOS 120 sn'de geri alır).	HP BIOS를 통한 직접 팬 제어. 설정은 60초마다 갱신됩니다(BIOS가 120초 후 되돌림).
+Fanlar HP BIOS'un kendi eğrisiyle çalışır. HP'nin eğrisi düşük sıcaklıkta fanları tamamen durduruyor; NEXUS bunu engeller: fanlar durursa en düşük kademede (~1800 / 2100 rpm) döndürür, 65°C üstünde kontrolü tekrar BIOS'a bırakır.\n\n	팬은 HP BIOS 자체 곡선으로 동작합니다. HP 곡선은 낮은 온도에서 팬을 완전히 멈추지만 NEXUS가 이를 막습니다: 팬이 멈추면 최저 단계(~1800 / 2100 rpm)로 돌리고, 65°C 이상에서는 다시 BIOS에 제어를 넘깁니다.\n\n
+Tüm fanlar tam hız ~5500 rpm	모든 팬 최대 속도 ~5500 rpm
+İpucu: Performans/Maksimum modda BIOS zaten daha agresif soğutur. Oyunda sıcaklık 85°C üstüne çıkıyorsa 	팁: 성능/최대 모드에서는 BIOS가 이미 더 강하게 냉각합니다. 게임 중 85°C를 넘으면 
+Tüm fanlar tam hızda (yaklaşık 5500 rpm). En serin ve en gürültülü ayar.\n\n	모든 팬 최대 속도(약 5500 rpm). 가장 시원하고 가장 시끄러운 설정입니다.\n\n
+RTX 4070 güç limiti (HP BIOS) ve saat ofsetleri (NVIDIA NVAPI). Afterburner gerekmez.	RTX 4070 전력 제한(HP BIOS)과 클럭 오프셋(NVIDIA NVAPI). Afterburner가 필요 없습니다.
+cTGP = HP'nin özel güç sınırı, Dynamic Boost = CPU'dan GPU'ya güç aktarımı. İkisi açıkken RTX 4070 en yüksek watt'ı çeker = en çok FPS. Modlar bunu otomatik ayarlar, burada elle değiştirebilirsin.	cTGP = HP 전용 전력 상한, Dynamic Boost = CPU에서 GPU로 전력 이동. 둘 다 켜면 RTX 4070이 가장 많은 와트를 사용 = 가장 높은 FPS. 모드가 자동으로 설정하며 여기서 직접 바꿀 수도 있습니다.
+OVERCLOCK (P0 SAAT OFSETİ)	오버클럭(P0 클럭 오프셋)
+Victus 16 tek bölge RGB, doğrudan HP BIOS üzerinden. Oyunda efekt durur, takılma olmaz.	Victus 16 단일 영역 RGB, HP BIOS로 직접 제어. 게임 중 효과가 멈춰 끊김이 없습니다.
+Renk 1	색상 1
+Renk 1 ↔ Renk 2	색상 1 ↔ 색상 2
+Renk 1  (ana)	색상 1  (기본)
+Renk 2  (İki Renk efekti)	색상 2  (2색 효과)
+NVIDIA genel 3D ayarları (en yüksek FPS)	NVIDIA 전역 3D 설정(최고 FPS)
+Oyunda en yüksek Hz (240), pilde / günlük kullanımda 60 Hz pil ömrünü uzatır. Tek tıkla ikisi arasında geçiş yapar.	게임에서는 최고 Hz(240), 배터리 / 일상 사용에서는 60 Hz로 배터리를 오래 씁니다. 한 번 클릭으로 전환합니다.
+60 Hz yap	60 Hz로 설정
+Ekranı doğrudan RTX 4070'e bağlar; Radeon üzerinden kopyalama olmaz, CS2 gibi oyunlarda FPS artar ve gecikme düşer. Pil ömrü kısalır. Yeniden başlatma gerekir.	화면을 RTX 4070에 직접 연결합니다. Radeon을 거친 복사가 없어 CS2 같은 게임에서 FPS가 오르고 지연이 줄어듭니다. 배터리 시간이 줄어듭니다. 재시작이 필요합니다.
+CS2 → RTX 4070 (yüksek performanslı GPU)	CS2 → RTX 4070(고성능 GPU)
+Windows Grafik ayarında cs2.exe'yi NVIDIA GPU'ya sabitler; dahili Radeon'da çalışıp FPS düşmesini önler.	Windows 그래픽 설정에서 cs2.exe를 NVIDIA GPU에 고정해 내장 Radeon에서 실행되어 FPS가 떨어지는 것을 막습니다.
+CS2 BULUNAMADI	CS2를 찾을 수 없음
+CS2 için Windows güç kısıtlamasını kapat	CS2의 Windows 전력 제한 끄기
+CS2'nin EcoQoS ile yavaşlatılmasını engeller (powercfg /powerthrottling).	EcoQoS로 CS2가 느려지는 것을 막습니다(powercfg /powerthrottling).
+Fare ivmesi (CS2 nişan tutarlılığı)	마우스 가속(CS2 조준 일관성)
+"İşaretçi hassasiyetini artır" kapalıyken fare hareketi 1:1 olur; nişan kas hafızası tutarlı kalır.	"포인터 정확도 향상"을 끄면 마우스 움직임이 1:1이 되어 조준 감각이 일정하게 유지됩니다.
+Açıkken oyunlarda %5-10 FPS kaybı olabilir. Bir güvenlik özelliğidir: kapatıp kapatmamak senin kararın. Windows Güvenliği'nde açılır.	켜져 있으면 게임에서 FPS가 5~10% 줄 수 있습니다. 보안 기능이므로 끌지 여부는 직접 결정하세요. Windows 보안에서 열립니다.
+nvidia-smi ile konmuş saat kilitlerini kaldırır; RTX 4070 tekrar serbest boost yapar.	nvidia-smi로 설정한 클럭 고정을 해제합니다. RTX 4070이 다시 자유롭게 부스트합니다.
+CPU watt sınırı (Sessiz 15 W · Dengeli 20 W · Performans 30 W)	CPU 와트 제한(저소음 15 W · 균형 20 W · 성능 30 W)
+Sessiz 15 · Dengeli 20 · Performans 30 W	저소음 15 · 균형 20 · 성능 30 W
+AI: pilde ekranı 60 Hz yap	AI: 배터리에서 화면 60 Hz
+Pencereyi kapatınca yıldırım düşer, pencere yanıp kül olarak savrulur (yaklaşık 2 sn).	창을 닫으면 번개가 내리치고 창이 불타 재가 되어 흩날립니다(약 2초).
+Uygulama açılırken 7 saniyelik NEXUS giriş animasyonu (tıkla / tuşa bas: geç). Tepside başlarken gösterilmez.	앱을 열 때 7초 NEXUS 인트로(클릭 / 키: 건너뛰기). 트레이에서 시작할 때는 표시되지 않습니다.
+Akıllı Mod açıkken pile geçince (oyun yoksa) ekranı 60 Hz'e alır, adaptör takılınca en yüksek Hz'e döner. Pil ömrünü belirgin uzatır.	스마트 모드가 켜진 상태에서 배터리로 바뀌면(게임 없을 때) 화면을 60 Hz로, 충전기를 연결하면 최고 Hz로 되돌립니다. 배터리 시간이 크게 늘어납니다.
+Shift+F2 / Esc ile kapat	Shift+F2 / Esc로 닫기
+Ekran 60 / en yüksek Hz	화면 60 / 최고 Hz
+Ryzen SMU üzerinden işlemcinin çekebileceği gücü ve sıcaklığı (75 / 85 / 90°C) sınırlar; HP geri alırsa 3 sn'de bir yeniden uygular. Maksimum modda sınır yoktur.	Ryzen SMU로 프로세서의 전력과 온도(75 / 85 / 90°C)를 제한합니다. HP가 되돌리면 3초마다 다시 적용합니다. 최대 모드에서는 제한이 없습니다.
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar (BIOS ayarı).	충전기를 오래 연결해 두면 HP가 스스로 충전을 ~80%로 제한합니다(BIOS 설정).
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar · durum: 	충전기를 오래 연결해 두면 HP가 스스로 충전을 ~80%로 제한합니다 · 상태: 
+•  Pilde FPS 30'a kilitleniyorsa: NVIDIA Uygulaması → Grafik → "Pil Güçlendirme / Battery Boost" KAPALI olmalı.\n	•  배터리에서 FPS가 30으로 고정되면: NVIDIA 앱 → 그래픽 → "배터리 부스트 / Battery Boost"를 꺼야 합니다.\n
+•  CS2 başlatma seçenekleri (Steam → CS2 → Özellikler):  -novid +fps_max 0\n	•  CS2 실행 옵션(Steam → CS2 → 속성):  -novid +fps_max 0\n
+•  NVIDIA Denetim Masası → 3D ayarları → Güç yönetimi: "Maksimum performansı tercih et", Düşük gecikme: Açık.	•  NVIDIA 제어판 → 3D 설정 → 전원 관리 모드: "최대 성능 선호", 저지연 모드: 켬.
+'inde ≥95°C): soğutma / termal macun	동안 ≥95°C): 냉각 / 서멀 그리스 점검
+Stok 0/0 · Güvenli +100/+500 · Performans +150/+800 · Agresif +200/+1000 MHz (çekirdek / bellek) — butonlar hemen uygular	기본 0/0 · 안전 +100/+500 · 성능 +150/+800 · 공격적 +200/+1000 MHz(코어 / 메모리) — 버튼을 누르면 즉시 적용
+  (önce çekirdeği aç)	  (먼저 코어를 켜세요)
+Oyunda darboğaza göre 80 / 95 / 120 W, ısınınca bir kademe düşer.	게임에서 병목에 따라 80 / 95 / 120 W, 뜨거워지면 한 단계 낮춥니다.
+2 dakika dokunulmazsa en düşük güce iner, dokununca geri döner.	2분 동안 조작이 없으면 최저 전력으로 낮추고, 조작하면 돌아옵니다.
+Pile geçince (oyun yoksa) ekranı 60 Hz yapar, adaptörde en yüksek Hz.	배터리로 바뀌면(게임 없을 때) 화면 60 Hz, 충전기에서는 최고 Hz.
+ açıldı	 켜짐
+ kapatıldı	 꺼짐
+Hazır ayar: 	프리셋: 
+yük sıçraması	부하 급증
+öğrenilmiş: 	학습됨: 
+güç sınırına takıldı	전력 제한 도달
+tek çekirdek tepkisi	단일 코어 반응
+2 dk dokunulmadı → derin boşta (CPU 	2분간 조작 없음 → 깊은 유휴(CPU 
+, klavye ışığı kısıldı	, 키보드 조명 어둡게
+Geri döndün → normal güç	돌아오셨네요 → 일반 전력
+ → tasarruf: CPU en fazla 15 W	 → 절약: CPU 최대 15 W
+ doldu → bekleme belleği boşaltıldı	 가득 참 → 대기 메모리 비움
+Sıcaklık hızla artıyor (	온도가 빠르게 상승 중(
+çok düşük (≤12 W)	매우 낮음(≤12 W)
+düşük (13-20 W)	낮음(13-20 W)
+ · derin boşta	 · 깊은 유휴
+Zamanın dağılımı: 	시간 분포: 
+Bağlantı yok	연결 없음
+Beklemede (öncelik verilecek uygulama yok)	대기 중(우선할 앱 없음)
+Aktif · 	활성 · 
+ öncelikli, 	 개 우선, 
+ sınırlı uygulama	 개 앱 제한
+Geçici dosyalar	임시 파일
+Kullanıcı ve Windows Temp klasörleri	사용자 및 Windows Temp 폴더
+Windows Update önbelleği	Windows 업데이트 캐시
+Kurulmuş güncellemelerin indirilen dosyaları	설치된 업데이트의 다운로드 파일
+Teslim İyileştirme önbelleği	배달 최적화 캐시
+Windows'un diğer PC'lerle paylaştığı güncelleme parçaları	Windows가 다른 PC와 공유하는 업데이트 조각
+Geri Dönüşüm Kutusu	휴지통
+Tüm sürücülerdeki silinmiş dosyalar	모든 드라이브의 삭제된 파일
+Hata raporları ve döküm dosyaları	오류 보고서 및 덤프 파일
+WER raporları, mavi ekran dökümleri, LiveKernelReports	WER 보고서, 블루스크린 덤프, LiveKernelReports
+Tarayıcı önbellekleri	브라우저 캐시
+Chrome, Edge, Brave, Opera GX (geçmiş / şifreler silinmez)	Chrome, Edge, Brave, Opera GX(기록 / 비밀번호는 삭제되지 않음)
+Küçük resim önbelleği	썸네일 캐시
+Gezgin küçük resimleri (yeniden oluşturulur)	탐색기 썸네일(다시 생성됨)
+Gölgelendirici önbelleği	셰이더 캐시
+En yeni 2 yedek kalır	최신 백업 2개가 유지됩니다
+ açık: kapatınca temizlenir	 실행 중: 닫으면 정리됩니다
+Şafak	새벽
+Lila Bahçe	라일락 정원
+Altın Kum	황금 모래
+ boş / 	 여유 / 
+, tam hız kilidi	, 최고 속도 고정
+GPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'GPU güç yönetimi'ni kapatın.	지금은 AI가 GPU 전력을 관리합니다 · NEXUS × AI 메뉴에서 'GPU 전력 관리'를 끄세요.
+ teması · 	 테마 · 
+ tema · koyu ve açık mod için ayrı seç. Başlıktaki ay / güneş düğmesi ikisi arasında geçiş yapar.	 개 테마 · 다크와 라이트 모드를 따로 고릅니다. 제목 표시줄의 달 / 해 버튼으로 전환합니다.
+ANİME · JAPON	애니메 · 일본
+Performans mod, CPU 45 W, GPU OC +100/+500, akıllı fan eğrisi, oyun önceliği yüksek, ağ önceliği.	성능 모드, CPU 45 W, GPU OC +100/+500, 스마트 팬 곡선, 게임 높은 우선순위, 네트워크 우선.
+Dengeli mod, CPU 20 W, ekran 60 Hz, OC yok. Pilde oyun algılanınca otomatik seçilir.	균형 모드, CPU 20 W, 화면 60 Hz, OC 없음. 배터리에서 게임이 감지되면 자동 선택됩니다.
+Performans mod, CPU 45 W (kodlama için pay), GPU OC +100/+500, fan eğrisi, OBS ve Discord'a ağ önceliği.	성능 모드, CPU 45 W(인코딩 여유), GPU OC +100/+500, 팬 곡선, OBS와 Discord 네트워크 우선.
+Oyun açılınca mod, watt, OC, fan, öncelik ve ağ birlikte ayarlanır.  Oyun içi panel: Shift+F2	게임을 실행하면 모드, 와트, OC, 팬, 우선순위, 네트워크가 함께 설정됩니다.  게임 내 패널: Shift+F2
+AI kapalı · NEXUS × AI menüsünden AI'yi açın.	AI 꺼짐 · NEXUS × AI 메뉴에서 AI를 켜세요.
+Varsayılan oyun modu: 	기본 게임 모드: 
+Varsayılan (	기본(
+Henüz kayıtlı oyun oturumu yok. Bir oyun oynayınca sıcaklık / watt / frekans özeti burada görünür.	아직 저장된 게임 세션이 없습니다. 게임을 하면 온도 / 와트 / 클럭 요약이 여기에 표시됩니다.
+Oyun modu: 	게임 모드: 
+Ağ trafiğine dokunulmaz	네트워크 트래픽을 건드리지 않음
+Oyunda oyuna öncelik verir	게임 중에는 게임 우선
+Seçtiğin uygulamalar, her zaman	선택한 앱, 항상
+ÇALIŞAN UYGULAMALAR · ÖNCELİK / SINIR	실행 중인 앱 · 우선 / 제한
+çalışmıyor	실행 안 됨
+ · kanal 	 · 채널 
+ · ort. 	 · 평균 
+Durum: 	상태: 
+ · oyun bekleniyor	 · 게임 대기 중
+taranıyor…	검사 중…
+Seçili: 	선택됨: 
+ boşaltılabilir	 확보 가능
+Seçilen 	선택한 
+ kategori temizlenecek. Silinen dosyalar geri alınamaz (kişisel dosyalara dokunulmaz). Devam edilsin mi?	 개 범주를 정리합니다. 삭제한 파일은 복구할 수 없습니다(개인 파일은 건드리지 않음). 계속할까요?
+Temizleniyor…	정리 중…
+ boşaltıldı	 확보됨
+Alan boşaltma: 	공간 확보: 
+Boşaltıldı	확보됨
+Boost kapalı	부스트 끔
+Trafiğe dokunma	트래픽 건드리지 않기
+Oyuna öncelik	게임 우선
+Boost özel	사용자 지정 부스트
+Seçtiğin uygulamalar	선택한 앱
+en hızlı çekirdek	가장 빠른 코어
+CPU sıcaklık (°C)	CPU 온도(°C)
+CPU güç (W)	CPU 전력(W)
+GPU sıcaklık (°C)	GPU 온도(°C)
+GPU güç (W)	GPU 전력(W)
+Süre · mod · oyun	시간 · 모드 · 게임
+adaptörde	충전기 연결 시
+ Hz (en fazla 	 Hz(최대 
+Akıllı Mod	스마트 모드
+ · CPU 	 · CPU 
+CPU sınırı	CPU 제한
+ · adaptörde	 · 충전기 연결 시
+ · pilde	 · 배터리 사용 시
+Açık kalma	가동 시간
+İşlem sayısı	프로세스 수
+Adaptör	어댑터
+Bağlantı hızı	연결 속도
+Radyo / kanal	무선 / 채널
+Gecikme (1.1.1.1)	지연(1.1.1.1)
+ ms · ort 	 ms · 평균 
+Paket kaybı	패킷 손실
+Toplam indirilen / yüklenen	총 다운로드 / 업로드
+(yok)	(없음)
+NVAPI kullanılamıyor	NVAPI를 사용할 수 없음
+P-state okunamadı (	P-state를 읽을 수 없음(
+P0 bulunamadı	P0을 찾을 수 없음
+Düzenlenebilir saat yok	편집 가능한 클럭 없음
+NVAPI hata kodu 	NVAPI 오류 코드 
+Güç yönetimi: maksimum performans	전원 관리: 최대 성능
+Düşük gecikme: açık	저지연: 켬
+Doku filtreleme: yüksek performans	텍스처 필터링: 고성능
+Dikey eşitleme: kapalı	수직 동기화: 끔
+Kare hızı sınırı: kapalı	프레임 속도 제한: 끔
+Gölgelendirici önbelleği: sınırsız	셰이더 캐시: 무제한
+DRS oturumu açılamadı	DRS 세션을 열 수 없음
+DRS ayarları yüklenemedi	DRS 설정을 불러올 수 없음
+Genel profil bulunamadı	전역 프로필을 찾을 수 없음
+Kaydedilemedi (	저장할 수 없음(
+ ayarlanamadı (	 을(를) 설정할 수 없음(
+Intel işlemci: AMD güç sınırı yok	Intel 프로세서: AMD 전력 제한 없음
+Bu Ryzen ailesi desteklenmiyor (	이 Ryzen 제품군은 지원되지 않음(
+İşlemci tanınamadı	프로세서를 인식할 수 없음
+PawnIO sürücüsü açılamadı (	PawnIO 드라이버를 열 수 없음(
+Modül yüklenemedi (	모듈을 불러올 수 없음(
+ başarısız (	 실패(
+Otomatik: fan durması engellendi · CPU 	자동: 팬 정지 방지 · CPU 
+AI kapalı — açmak ve ayarlamak için tıkla	AI 꺼짐 — 클릭하여 켜고 설정
+ · sıcaklık sınırı 	 · 온도 제한 
+CPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'CPU güç yönetimi'ni kapatın.	지금은 AI가 CPU 전력을 관리합니다 · NEXUS × AI 메뉴에서 'CPU 전력 관리'를 끄세요.
+Eko / serin (saat sınırı)	에코 / 시원함(클럭 제한)
+Temel güç (TGP)	기본 전력(TGP)
+Sabit: 	고정: 
+Plana göre (seçmek için çubuğa tıkla): 	계획대로(막대를 클릭해 선택): 
+Seçili (uygulamak için bırak / tıkla): 	선택됨(놓거나 클릭하면 적용): 
+  ·  sıcaklık sınırı 	  ·  온도 제한 
+  ·  soğutucu / stand önerilir	  ·  쿨러 / 받침대 권장
+Plan: 	계획: 
+Plan kullanılıyor.	계획을 사용 중입니다.
+Şu an SABİT watt kullanılıyor, plan beklemede.	지금은 고정 와트를 사용 중이며 계획은 대기 중입니다.
+AI yönetiyor (CPU + GPU) · değiştirmek için NEXUS × AI menüsü.	AI 관리 중(CPU + GPU) · 변경은 NEXUS × AI 메뉴에서.
+GPU gücünü AI yönetiyor	GPU 전력은 AI가 관리 중
+ · NEXUS × AI menüsünden değiştir	 · NEXUS × AI 메뉴에서 변경
+ W · sınır 	 W · 제한 
+Fabrika saatleri: OC yok (0 / 0). Sorun yaşarsan buna dön.	공장 클럭: OC 없음(0 / 0). 문제가 생기면 이것으로 되돌리세요.
+Güvenli OC: çekirdek +100, bellek +500 MHz. Neredeyse her RTX 4070'te sorunsuz, ilk deneme için.	안전 OC: 코어 +100, 메모리 +500 MHz. 거의 모든 RTX 4070에서 안정적이라 첫 시도에 적합합니다.
+Performans OC: çekirdek +150, bellek +800 MHz. Güvenli'de sorun yoksa bunu dene.	성능 OC: 코어 +150, 메모리 +800 MHz. 안전이 안정적이면 시도하세요.
+AI bir hatayla karşılaştı, devam ediyor (	AI에 오류가 발생했지만 계속 실행 중입니다(
+°C → güç 	°C → 전력 
+ W kısıldı	 W로 제한
+  ·  CPU 	  ·  CPU 
+ ısı	 열
+ · GPU 	 · GPU 
+ arka plan uygulaması verimli modda	 개 백그라운드 앱이 효율 모드
+pilde yoğun	배터리에서 고부하
+orta yük	중간 부하
+boşta	유휴
+GPU darboğazı	GPU 병목
+CPU darboğazı	CPU 병목
+yoğun iş	고부하
+ → Dengeli	 → 균형
+Pilde · 	배터리 · 
+hafif iş	가벼운 작업
+ → Sessiz	 → 저소음
+ · ısı yüksek → Performans	 · 고온 → 성능
+) → Performans	) → 성능
+Uzun süre boşta → Sessiz	오랫동안 유휴 → 저소음
+) → Dengeli	) → 균형
+Oyun profili: 	게임 프로필: 
+Plan → 	계획 → 
+maks. güç	최대 전력
+temel güç	기본 전력
+Donanım uyumluluğu	하드웨어 호환성
+Performans: HP performans modu, GPU tam güç (120 W), agresif CPU boost. Çoğu oyun için.	성능: HP 성능 모드, GPU 최대 전력(120 W), 공격적인 CPU 부스트. 대부분의 게임에 적합합니다.
+Maksimum: iki fan da tam hız (~5800 / 6100 rpm). En serin, en gürültülü.	최대: 두 팬 모두 최고 속도(~5800 / 6100 rpm). 가장 시원하고 가장 시끄럽습니다.
+Temel: cTGP ve Dynamic Boost kapalı (~80 W). Daha serin ve sessiz, daha az FPS.	기본: cTGP와 Dynamic Boost 끔(~80 W). 더 시원하고 조용하지만 FPS가 낮습니다.
+Dynamic Boost: CPU boştayken gücünü GPU'ya aktarır (~90 W).	Dynamic Boost: CPU가 유휴일 때 전력을 GPU로 넘깁니다(~90 W).
+Maksimum: cTGP + Dynamic Boost açık, RTX 4070 120 W'a kadar çeker. En çok FPS.	최대: cTGP + Dynamic Boost 켬, RTX 4070이 최대 120 W까지 사용. 최고 FPS.
+" planını elle kullanmak istersen Akıllı Modu kapatıp bu planı seçebilirim. 	" 계획을 직접 쓰고 싶다면 스마트 모드를 끄고 이 계획을 선택할 수 있습니다. 
+İstediğin zaman alttaki anahtardan AI'yi tekrar açabilirsin.	아래 스위치로 언제든 AI를 다시 켤 수 있습니다.
+ (sabit)	 (고정)
+, CPU sınırı uygulanamadı (SMU 	, CPU 제한을 적용할 수 없음(SMU 
+CPU güç sınırı güncellendi	CPU 전력 제한 업데이트됨
+CPU güç sınırı kaldırıldı (HP varsayılanı)	CPU 전력 제한 해제됨(HP 기본값)
+uygulanamadı	적용할 수 없음
+NEXUS · 	NEXUS · 
+NEXUS · Windows varsayılanı	NEXUS · Windows 기본값
+ W (adaptörde)	 W(충전기 연결 시)
+ (pilde)	 (배터리)
+GPU watt ayarı yalnız NVIDIA ekran kartlarında · bu kartta sürücü kendi yönetir	GPU 와트 설정은 NVIDIA 그래픽카드 전용 · 이 카드는 드라이버가 직접 관리합니다
+Intel işlemcide watt sınırı yok · Windows güç planı kullanılıyor	Intel 프로세서에는 와트 제한이 없습니다 · Windows 전원 계획 사용 중
+Bu Ryzen ailesinde watt sınırı desteklenmiyor · Windows güç planı kullanılıyor	이 Ryzen 제품군은 와트 제한을 지원하지 않습니다 · Windows 전원 계획 사용 중
+PawnIO sürücüsü kurulu değil · kurulum dosyasını yeniden çalıştırın	PawnIO 드라이버가 설치되지 않음 · 설치 프로그램을 다시 실행하세요
+CPU güç sınırı kullanılamıyor	CPU 전력 제한을 사용할 수 없음
+Intel · ölçülemiyor	Intel · 측정 불가
+CPU güç sınırı (watt)	CPU 전력 제한(와트)
+ · tam destek	 · 완전 지원
+ · deneysel destek	 · 실험적 지원
+CPU sıcaklık / güç ölçümü	CPU 온도 / 전력 측정
+yalnız sıcaklık (	온도만(
+bu sistemde okunamıyor	이 시스템에서는 읽을 수 없음
+yalnız Ryzen 7040 / 8040 (Phoenix, Hawk Point)	Ryzen 7040 / 8040 전용(Phoenix, Hawk Point)
+Ekran kartı ölçümü	그래픽카드 측정
+NVIDIA · sıcaklık, güç, saat, bellek	NVIDIA · 온도, 전력, 클럭, 메모리
+kullanım + bellek (Windows sayaçları)	사용률 + 메모리(Windows 카운터)
+okunamıyor	읽을 수 없음
+yalnız NVIDIA ekran kartlarında	NVIDIA 그래픽카드 전용
+Fan kontrolü + termal mod	팬 제어 + 열 모드
+HP BIOS · bu modelde kısmi olabilir	HP BIOS · 이 모델에서는 일부만 지원될 수 있음
+GPU güç modu (cTGP / Dynamic Boost)	GPU 전력 모드(cTGP / Dynamic Boost)
+HP OMEN / Victus + NVIDIA gerekli	HP OMEN / Victus + NVIDIA 필요
+Klavye ışığı (4 bölge RGB)	키보드 조명(4영역 RGB)
+Pil özellikleri	배터리 기능
+pil + şarj sınırı (HP)	배터리 + 충전 제한(HP)
+pil modu (şarj sınırı yok)	배터리 모드(충전 제한 없음)
+pil yok (masaüstü)	배터리 없음(데스크톱)
+Güç planı, AI, oyun modu, ağ, temizlik	전원 계획, AI, 게임 모드, 네트워크, 정리
+tüm bilgisayarlarda	모든 PC
+● tam   ◐ kısmi / yedek yol   ○ bu cihazda yok (kilitli, sistemi etkilemez)	● 완전   ◐ 부분 / 대체 방식   ○ 이 장치에서 사용 불가(잠김, 시스템에 영향 없음)
+Klavye Işığı	키보드 조명
+açık	켜짐
+kapalı	꺼짐
+Performans	성능
+Maksimum	최대
+GÜNLÜK KULLANIM	일상 사용
+AKTİF	활성
+performans	성능
+varsayılan	기본
+temel	기본
+GPU SICAKLIK	GPU 온도
+BIOS yok	BIOS 없음
+normal	정상
+SICAK	뜨거움
+AKILLI MOD (AI)	스마트 모드(AI)
+CPU FANI	CPU 팬
+GPU FANI	GPU 팬
+Otomatik	자동
+Manuel	수동
+okunamadı	읽을 수 없음
+Stok	기본
+Güvenli	안전
+NVAPI yok	NVAPI 없음
+CPU Sıcaklık	CPU 온도
+Kapalı	끔
+CPU GÜÇ	CPU 전력
+SOĞUTUCU ŞART	쿨러 필수
+ÖNERİLEN	권장
+Açık mod	라이트 모드
+BAĞLANTI	연결
+Derin boşta	깊은 유휴
+En çok FPS	최고 FPS
+AI YÖNETİYOR	AI 관리 중
+DENGELİ	균형

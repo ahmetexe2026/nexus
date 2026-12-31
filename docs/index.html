@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXUS Performans Merkezi</title>
+<meta name="description" content="HP OMEN ve Victus dizüstü bilgisayarlar için fan, güç, AI ve tema kontrol merkezi.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#08090d; --bg2:#0d0f15; --card:#141720; --card2:#1a1e2a; --line:#262b3a;
+  --text:#eceff6; --sub:#9aa1b5; --dim:#636a80;
+  --acc:#a855ff; --acc2:#ff5fa2; --ok:#29d98b;
+  --glow:0 0 60px rgba(168,85,255,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* yildiz arka plani */
+.stars{position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(1200px 700px at 70% -10%,rgba(168,85,255,.18),transparent 60%),
+  radial-gradient(900px 600px at -10% 30%,rgba(255,95,162,.10),transparent 60%),var(--bg)}
+.stars:after{content:"";position:absolute;inset:0;background-image:
+  radial-gradient(1px 1px at 20% 30%,#fff8,transparent),radial-gradient(1px 1px at 80% 10%,#fff6,transparent),
+  radial-gradient(1px 1px at 60% 70%,#fff5,transparent),radial-gradient(1px 1px at 35% 85%,#fff7,transparent),
+  radial-gradient(1.5px 1.5px at 90% 60%,#fff6,transparent),radial-gradient(1px 1px at 10% 65%,#fff5,transparent);
+  background-size:600px 600px;opacity:.7}
+
+/* ust menu */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(8,9,13,.72);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;height:66px;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Orbitron,sans-serif;font-weight:900;letter-spacing:4px;font-size:20px}
+.brand img{width:36px;height:36px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(168,85,255,.7))}
+.brand span{color:var(--acc)}
+nav ul{display:flex;gap:22px;list-style:none;margin-left:auto;font-size:14px;color:var(--sub)}
+nav ul a:hover{color:var(--text)}
+.lang{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:13px;color:var(--sub);background:transparent;cursor:pointer}
+.lang:hover{color:var(--text);border-color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:12px;font-weight:700;font-size:15px;transition:.2s;cursor:pointer;border:0}
+.btn.pri{background:linear-gradient(135deg,var(--acc),#7c3aed);color:#fff;box-shadow:var(--glow)}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 0 80px rgba(168,85,255,.55)}
+.btn.sec{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.03)}
+.btn.sec:hover{border-color:var(--acc)}
+.btn.sm{padding:9px 16px;font-size:13px}
+
+/* giris */
+.hero{padding:90px 0 60px;text-align:center}
+.hero .logo{width:150px;margin:0 auto 18px;filter:drop-shadow(0 0 40px rgba(168,85,255,.6));animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.hero h1{font-family:Orbitron,sans-serif;font-size:clamp(44px,8vw,92px);letter-spacing:10px;line-height:1.05;background:linear-gradient(180deg,#fff,#c9a6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 span{background:linear-gradient(180deg,var(--acc2),var(--acc));-webkit-background-clip:text;background-clip:text}
+.hero .tag{letter-spacing:6px;color:var(--acc);font-weight:600;font-size:13px;margin:8px 0 22px}
+.hero p.lead{max-width:680px;margin:0 auto 32px;color:var(--sub);font-size:18px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.meta{margin-top:18px;color:var(--dim);font-size:13px}
+.video{margin:56px auto 0;max-width:980px;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 120px rgba(0,0,0,.6),var(--glow)}
+.video video{width:100%;display:block}
+
+/* bolumler */
+section{padding:80px 0}
+.sh{text-align:center;margin-bottom:46px}
+.sh small{color:var(--acc);letter-spacing:4px;font-weight:700;font-size:12px}
+.sh h2{font-size:clamp(28px,4vw,40px);margin-top:6px}
+.sh p{color:var(--sub);max-width:640px;margin:10px auto 0}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:16px;padding:24px;transition:.25s}
+.card:hover{border-color:rgba(168,85,255,.55);transform:translateY(-3px);box-shadow:0 10px 40px rgba(168,85,255,.12)}
+.card .ic{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(168,85,255,.14);margin-bottom:14px}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p{color:var(--sub);font-size:14px}
+
+/* ekran goruntuleri */
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.tabs button{background:var(--card);border:1px solid var(--line);color:var(--sub);padding:8px 16px;border-radius:999px;font:600 13px Inter;cursor:pointer}
+.tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);max-width:1000px;margin:0 auto;box-shadow:0 20px 80px rgba(0,0,0,.5)}
+.shot img{width:100%;cursor:zoom-in}
+
+/* kurulum adimlari */
+.steps{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));counter-reset:s}
+.step{position:relative;padding:22px 20px 20px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:18px;width:28px;height:28px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-weight:800;font-size:13px}
+.step h4{margin:4px 0 4px}
+.step p{color:var(--sub);font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-top:40px}
+.split img{border-radius:14px;border:1px solid var(--line)}
+
+/* gereksinimler + sss */
+.req{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.req div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.req b{display:block;font-size:13px;color:var(--acc);letter-spacing:1px}
+.req span{color:var(--sub);font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:600;list-style:none}
+details summary:after{content:"+";float:right;color:var(--acc);font-weight:800}
+details[open] summary:after{content:"–"}
+details p{color:var(--sub);margin-top:10px;font-size:14px}
+
+/* indirme kutusu */
+.dl{text-align:center;background:linear-gradient(135deg,rgba(168,85,255,.18),rgba(255,95,162,.08));border:1px solid rgba(168,85,255,.4);border-radius:22px;padding:56px 24px}
+.dl h2{font-size:clamp(28px,4vw,42px)}
+.dl p{color:var(--sub);margin:8px 0 26px}
+.hash{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:var(--dim);margin-top:16px;word-break:break-all}
+
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--dim);font-size:13px;text-align:center}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:99;cursor:zoom-out;padding:24px}
+.lb img{max-height:92vh;border-radius:10px}
+.lb.on{display:grid}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+/* hakkinda + gelistirme rozeti */
+.beta{display:inline-flex;align-items:center;gap:8px;margin:0 auto 22px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,190,70,.45);background:rgba(255,190,70,.08);color:#ffcf6e;font-size:13px;font-weight:600}
+.beta i{width:8px;height:8px;border-radius:50%;background:#ffcf6e;box-shadow:0 0 10px #ffcf6e;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}
+.about .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.about h3{font-size:18px;margin-bottom:10px}
+.about p{color:var(--sub);font-size:15px;margin-bottom:12px}
+.spec{width:100%;border-collapse:collapse;font-size:14px}
+.spec td{padding:10px 4px;border-bottom:1px solid var(--line)}
+.spec td:first-child{color:var(--acc);font-weight:700;font-size:12px;letter-spacing:1px;width:38%}
+.spec tr:last-child td{border-bottom:0}
+.dev{margin-top:18px;border:1px solid rgba(255,190,70,.4);background:rgba(255,190,70,.06);border-radius:12px;padding:14px 16px;color:#f3d9a4;font-size:14px}
+.road{list-style:none;margin-top:6px}
+.road li{color:var(--sub);font-size:14px;padding:6px 0 6px 26px;position:relative}
+.road li:before{content:"";position:absolute;left:4px;top:12px;width:10px;height:10px;border-radius:50%;border:2px solid var(--acc)}
+.road li.ok:before{background:var(--ok);border-color:var(--ok)}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+@media(max-width:820px){nav ul{display:none}.split{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/logo.png" alt="">NE<span>X</span>US</a>
+    <ul>
+      <li><a href="#ozellikler" data-tr="Özellikler" data-en="Features">Özellikler</a></li>
+      <li><a href="#yenilikler" data-tr="Yenilikler" data-en="What&#x27;s new">Yenilikler</a></li>
+      <li><a href="#goruntuler" data-tr="Ekran görüntüleri" data-en="Screenshots">Ekran görüntüleri</a></li>
+      <li><a href="#kurulum" data-tr="Kurulum" data-en="Install">Kurulum</a></li>
+      <li><a href="#hakkinda" data-tr="Hakkında" data-en="About">Hakkında</a></li>
+      <li><a href="#teknik" data-tr="Teknik" data-en="Tech">Teknik</a></li>
+      <li><a href="#sss" data-tr="SSS" data-en="FAQ">SSS</a></li>
+    </ul>
+    <button class="lang" id="lang">EN</button>
+    <a class="btn pri sm" href="https://github.com/ahmetexe2026/nexus/releases/latest/download/NEXUS_Kurulum.exe" data-tr="İndir" data-en="Download">İndir</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="img/logo.png" alt="NEXUS">
+    <h1>NE<span>X</span>US</h1>
+    <div class="tag" data-tr="PERFORMANS MERKEZİ" data-en="PERFORMANCE CENTER">PERFORMANS MERKEZİ</div>
+    <div class="beta"><i></i><span data-tr="Test edilen: HP Victus 16-s0xxx · 112 HP Victus / OMEN modelinde deneysel" data-en="Tested on HP Victus 16-s0xxx · experimental on 112 HP Victus / OMEN boards">Test edilen: HP Victus 16-s0xxx · 112 HP Victus / OMEN modelinde deneysel</span></div>
+    <p class="lead" data-tr="HP OMEN ve Victus dizüstü bilgisayarlar için tek uygulama: fanlar, güç modları, Ryzen watt sınırları, yapay zekâ, pil kalkanı ve 159 tema."
+       data-en="One app for HP OMEN and Victus laptops: fans, power modes, Ryzen wattage limits, AI, a battery shield and 159 themes.">HP OMEN ve Victus dizüstü bilgisayarlar için tek uygulama: fanlar, güç modları, Ryzen watt sınırları, yapay zekâ, pil kalkanı ve 159 tema.</p>
+    <div class="cta">
+      <a class="btn pri" href="https://github.com/ahmetexe2026/nexus/releases/latest/download/NEXUS_Kurulum.exe">⬇ <span data-tr="Ücretsiz indir · Windows" data-en="Free download · Windows">Ücretsiz indir · Windows</span></a>
+      <a class="btn sec" href="#ozellikler" data-tr="Neler yapıyor?" data-en="What does it do?">Neler yapıyor?</a>
+    </div>
+    <div class="meta" data-tr="Sürüm 1.0.0 (30.12.2026) · 31 MB · Windows 10 / 11 (64 bit) · 22 kurulum dili" data-en="Version 1.0.0 (2026-12-30) · 31 MB · Windows 10 / 11 (64-bit) · 22 setup languages">Sürüm 1.0.0 (30.12.2026) · 31 MB · Windows 10 / 11 (64 bit) · 22 kurulum dili</div>
+    <div class="video reveal"><video id="vid" src="img/tanitim.mp4" poster="img/poster.jpg" controls playsinline preload="metadata"></video></div>
+  </div>
+</header>
+
+<section id="ozellikler">
+  <div class="wrap">
+    <div class="sh reveal"><small data-tr="ÖZELLİKLER" data-en="FEATURES">ÖZELLİKLER</small><h2 data-tr="Laptopunun her ayarı, tek yerde" data-en="Every setting of your laptop, in one place">Laptopunun her ayarı, tek yerde</h2></div>
+    <div class="grid">
+      <div class="card reveal"><div class="ic">⚡</div><h3 data-tr="4 güç modu" data-en="4 power modes">4 güç modu</h3><p data-tr="Sessiz, Dengeli, Performans, Maksimum. Windows güç planı, HP BIOS termal modu ve GPU gücü birlikte ayarlanır; plan değişince parlaklık sabit kalır." data-en="Quiet, Balanced, Performance, Maximum. Windows power plan, HP BIOS thermal mode and GPU power change together; brightness stays put.">Sessiz, Dengeli, Performans, Maksimum. Windows güç planı, HP BIOS termal modu ve GPU gücü birlikte ayarlanır; plan değişince parlaklık sabit kalır.</p></div>
+      <div class="card reveal"><div class="ic">🧠</div><h3>NEXUS × AI</h3><p data-tr="Yüke, oyuna, sıcaklığa ve pile bakıp modu, watt'ı ve fanları kendisi seçer; hangi uygulamada hangi modu sevdiğini öğrenir." data-en="Watches load, games, temperature and battery to pick the mode, wattage and fans itself — and learns your favourite mode per app.">Yüke, oyuna, sıcaklığa ve pile bakıp modu, watt'ı ve fanları kendisi seçer; hangi uygulamada hangi modu sevdiğini öğrenir.</p></div>
+      <div class="card reveal"><div class="ic">🛡️</div><h3>NEXUS × AEGIS</h3><p data-tr="Pil kalkanı: kendi güç planı, 60 Hz, pilde 10 W / 55°C sınırı, fanlar Sessiz'de kilitli, arka plan uygulamalarını yavaşlatma, Wallpaper Engine'i duraklatma — indirmelere dokunmadan." data-en="Battery shield: its own power plan, 60 Hz, a 10 W / 55°C cap on battery, fans locked to Quiet, throttled background apps, paused Wallpaper Engine — downloads untouched.">Pil kalkanı: kendi güç planı, 60 Hz, pilde 10 W / 55°C sınırı, fanlar Sessiz'de kilitli, arka plan uygulamalarını yavaşlatma, Wallpaper Engine'i duraklatma — indirmelere dokunmadan.</p></div>
+      <div class="card reveal"><div class="ic">🌀</div><h3 data-tr="Fan kontrolü" data-en="Fan control">Fan kontrolü</h3><p data-tr="Otomatik, Sessiz (en fazla 2500 rpm), Maksimum, Manuel, Akıllı Eğri ve AI. Serinken en düşük hıza iner. CPU 92°C ya da GPU 85°C olursa Manuel, Eğri ve Sessiz modda da fanlar tam hıza çıkar." data-en="Auto, Quiet (max 2500 rpm), Max, Manual, Smart Curve and AI. Drops to the lowest speed when cool. At 92°C CPU or 85°C GPU the fans go to full speed even in Manual, Curve and Quiet.">Otomatik, Sessiz (en fazla 2500 rpm), Maksimum, Manuel, Akıllı Eğri ve AI. Serinken en düşük hıza iner. CPU 92°C ya da GPU 85°C olursa Manuel, Eğri ve Sessiz modda da fanlar tam hıza çıkar.</p></div>
+      <div class="card reveal"><div class="ic">🎮</div><h3 data-tr="Oyun modu & Shift+F2" data-en="Game mode & Shift+F2">Oyun modu & Shift+F2</h3><p data-tr="Oyun açılınca Maksimum, NVIDIA GPU ve ağ önceliği. Shift+F2 ile oyunun üstünde sürüklenebilir panel: FPS, sıcaklık, fan, ping — tam ekran oyunlarda da görünür." data-en="Maximum mode, NVIDIA GPU and network priority when a game starts. Shift+F2 opens a draggable in-game panel: FPS, temps, fans, ping — even in fullscreen games.">Oyun açılınca Maksimum, NVIDIA GPU ve ağ önceliği. Shift+F2 ile oyunun üstünde sürüklenebilir panel: FPS, sıcaklık, fan, ping — tam ekran oyunlarda da görünür.</p></div>
+      <div class="card reveal"><div class="ic">🎯</div><h3 data-tr="NEXUS × FALCON" data-en="NEXUS × FALCON">NEXUS × FALCON</h3><p data-tr="Akıcılık modu, kare süresi takibi, ekran nişangâhı, cm/360 hesaplayıcı ve antrenman merkezi: sekme, flick, takip, reaksiyon ve fare Hz testi." data-en="Smoothness mode, frame-time tracking, on-screen crosshair, cm/360 calculator and a training centre: recoil, flick, tracking, reaction and mouse Hz tests.">Akıcılık modu, kare süresi takibi, ekran nişangâhı, cm/360 hesaplayıcı ve antrenman merkezi: sekme, flick, takip, reaksiyon ve fare Hz testi.</p></div>
+      <div class="card reveal"><div class="ic">📊</div><h3 data-tr="Oyun karnesi" data-en="Game report">Oyun karnesi</h3><p data-tr="Her oyun oturumunun FPS, sıcaklık ve kullanım değerlerini kaydeder; FPS&#x27;i neyin sınırladığını ve önceki oturuma göre farkı gösterir." data-en="Records FPS, temperatures and usage for every session; shows what limits your FPS and the change since the last one.">Her oyun oturumunun FPS, sıcaklık ve kullanım değerlerini kaydeder; FPS&#x27;i neyin sınırladığını ve önceki oturuma göre farkı gösterir.</p></div>
+      <div class="card reveal"><div class="ic">🚀</div><h3 data-tr="GPU overclock" data-en="GPU overclock">GPU overclock</h3><p data-tr="NVIDIA çekirdek ve bellek hız aşırtma; AI açıkken yüke ve sıcaklığa göre kendisi ayarlar. Beklenmedik kapanmadan sonra sen onaylayana kadar uygulanmaz." data-en="NVIDIA core and memory overclocking; with AI on it adapts to load and temperature. After an unexpected shutdown it stays off until you approve it.">NVIDIA çekirdek ve bellek hız aşırtma; AI açıkken yüke ve sıcaklığa göre kendisi ayarlar. Beklenmedik kapanmadan sonra sen onaylayana kadar uygulanmaz.</p></div>
+      <div class="card reveal"><div class="ic">🧹</div><h3 data-tr="Alan boşaltma" data-en="Disk cleanup">Alan boşaltma</h3><p data-tr="Neyin nereden silineceğini tek tek gösterir; istediğini korursun. Temp içindeki proje dosyalarına (.blend, .aep, .psd…) dokunmaz." data-en="Shows exactly what is deleted and from where; keep whatever you want. Project files in Temp (.blend, .aep, .psd…) are left alone.">Neyin nereden silineceğini tek tek gösterir; istediğini korursun. Temp içindeki proje dosyalarına (.blend, .aep, .psd…) dokunmaz.</p></div>
+      <div class="card reveal"><div class="ic">🌐</div><h3 data-tr="İnternet Boost" data-en="Internet Boost">İnternet Boost</h3><p data-tr="Seçtiğin programa öncelik verir, diğerlerinin yükleme hızını sınırlar." data-en="Prioritises the app you pick and limits the upload speed of others.">Seçtiğin programa öncelik verir, diğerlerinin yükleme hızını sınırlar.</p></div>
+      <div class="card reveal"><div class="ic">💡</div><h3 data-tr="Klavye ışığı" data-en="Keyboard light">Klavye ışığı</h3><p data-tr="RGB renk ve efektler; HP BIOS üzerinden, ek program gerekmez." data-en="RGB colours and effects through the HP BIOS, no extra software.">RGB renk ve efektler; HP BIOS üzerinden, ek program gerekmez.</p></div>
+      <div class="card reveal"><div class="ic">↩️</div><h3 data-tr="Her şeyi geri al" data-en="Undo everything">Her şeyi geri al</h3><p data-tr="İlk kurulumda sistem ayarlarının yedeğini alır. Tek düğmeyle ya da programı kaldırınca NEXUS’un yaptığı değişiklikler geri alınır; senin sonradan değiştirdiklerine dokunulmaz." data-en="Backs up your system settings on first install. One button, or uninstalling, undoes the changes NEXUS made; settings you changed yourself afterwards are left alone.">İlk kurulumda sistem ayarlarının yedeğini alır. Tek düğmeyle ya da programı kaldırınca NEXUS’un yaptığı değişiklikler geri alınır; senin sonradan değiştirdiklerine dokunulmaz.</p></div>
+      <div class="card reveal"><div class="ic">🎨</div><h3 data-tr="159 tema" data-en="159 themes">159 tema</h3><p data-tr="50 anime karakteri, 30 Cyberpunk Edgerunners, 13 Mor Anime, ejderha ve Japon temaları; yarı saydam kartlar." data-en="50 anime characters, 30 Cyberpunk Edgerunners, 13 Purple Anime, dragon and Japanese themes; translucent cards.">50 anime karakteri, 30 Cyberpunk Edgerunners, 13 Mor Anime, ejderha ve Japon temaları; yarı saydam kartlar.</p></div>
+      <div class="card reveal"><div class="ic">🌍</div><h3 data-tr="19 dil" data-en="19 languages">19 dil</h3><p data-tr="Türkçe, English, Deutsch, 日本語, العربية, Español ve dahası; Ayarlar'dan tek tıkla." data-en="Turkish, English, German, Japanese, Arabic, Spanish and more — one click in Settings.">Türkçe, English, Deutsch, 日本語, العربية, Español ve dahası; Ayarlar'dan tek tıkla.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="yenilikler">
+  <div class="wrap" style="max-width:860px">
+    <div class="sh reveal"><small data-tr="YENİLİKLER" data-en="WHAT&#x27;S NEW">YENİLİKLER</small><h2 data-tr="Aralık 2026 güncellemesi" data-en="December 2026 update">Aralık 2026 güncellemesi</h2></div>
+    <div class="about" style="display:block"><div class="box reveal"><ul class="road">
+      <li class="ok" data-tr="Bir düğmenin sonucu artık her sayfada bildirim olarak görünür; eskiden yalnızca Kontrol Paneli'nde yazıyordu." data-en="The result of a button now shows as a notice on every page; it used to appear only on the Dashboard.">Bir düğmenin sonucu artık her sayfada bildirim olarak görünür; eskiden yalnızca Kontrol Paneli'nde yazıyordu.</li>
+      <li class="ok" data-tr="AI'ye öğretme: AI açıkken bir mod seçince, o modu yalnızca kullandığın uygulama için öğretebilirsin." data-en="Teach the AI: pick a mode while the AI is on and you can teach it for just the app you are using.">AI'ye öğretme: AI açıkken bir mod seçince, o modu yalnızca kullandığın uygulama için öğretebilirsin.</li>
+      <li class="ok" data-tr="Minecraft Java sürümü oyun olarak algılanıyor; açık duran başlatıcı artık oyun sayılmıyor." data-en="Minecraft Java Edition is detected as a game; an open launcher no longer counts as one.">Minecraft Java sürümü oyun olarak algılanıyor; açık duran başlatıcı artık oyun sayılmıyor.</li>
+      <li class="ok" data-tr="Bilgisayar ani kapansa da ayarlar kaybolmaz: dosya bozulursa bir önceki hâli yüklenir." data-en="Settings survive a sudden shutdown: if the file gets damaged, the previous copy is loaded.">Bilgisayar ani kapansa da ayarlar kaybolmaz: dosya bozulursa bir önceki hâli yüklenir.</li>
+      <li class="ok" data-tr="Başlangıç sayfası, başlangıç klasöründeki programları da gösteriyor." data-en="The Startup page now lists programs in the Startup folder too.">Başlangıç sayfası, başlangıç klasöründeki programları da gösteriyor.</li>
+      <li class="ok" data-tr="İngilizce arayüzde eksik kalan 500'den fazla metin çevrildi." data-en="More than 500 missing English texts were translated.">İngilizce arayüzde eksik kalan 500'den fazla metin çevrildi.</li>
+      <li class="ok" data-tr="Sistem yedeği ve “Her şeyi geri al”: güç planları, GPU, fare, ağ ve Windows ayarları ilk hâline döner. Program kaldırılınca da aynısı yapılır." data-en="System backup and “Undo everything”: power plans, GPU, mouse, network and Windows settings go back to how they were. Uninstalling does the same.">Sistem yedeği ve “Her şeyi geri al”: güç planları, GPU, fare, ağ ve Windows ayarları ilk hâline döner. Program kaldırılınca da aynısı yapılır.</li>
+      <li class="ok" data-tr="AI açıkken NEXUS’un kendi işlemci kullanımı yaklaşık 10 kat azaldı (test laptopunda %1,5’ten %0,16’ya)." data-en="With AI on, NEXUS itself uses about 10 times less CPU (from 1.5% to 0.16% on the test laptop).">AI açıkken NEXUS’un kendi işlemci kullanımı yaklaşık 10 kat azaldı (test laptopunda %1,5’ten %0,16’ya).</li>
+      <li class="ok" data-tr="Oyun taraması, listeden daha önce kaldırdığın oyunları da geri ekleyebiliyor." data-en="The game scan can bring back games you removed from the list earlier.">Oyun taraması, listeden daha önce kaldırdığın oyunları da geri ekleyebiliyor.</li>
+      <li class="ok" data-tr="112 Victus ve OMEN anakartı için deneysel destek: fan, mod ve klavye komutları modele göre seçilir." data-en="Experimental support for 112 Victus and OMEN boards: fan, mode and keyboard commands are picked per model.">112 Victus ve OMEN anakartı için deneysel destek: fan, mod ve klavye komutları modele göre seçilir.</li>
+      <li class="ok" data-tr="Arka planda alınan render&#x27;lar artık yavaşlatılmıyor." data-en="Renders running in the background are no longer slowed down.">Arka planda alınan render&#x27;lar artık yavaşlatılmıyor.</li>
+      <li class="ok" data-tr="Fan testi ve rapor düğmesi: fanları üç hızda dener, sonucu masaüstüne yazar." data-en="Fan test &amp; report button: tries the fans at three speeds and saves the result to the desktop.">Fan testi ve rapor düğmesi: fanları üç hızda dener, sonucu masaüstüne yazar.</li>
+      <li class="ok" data-tr="Otomatik fan modunda ısınırken fanın kısa süre durması ve Intel modellerde yanlış sıcaklık okunması düzeltildi." data-en="Fixed the fan stopping briefly while heating up in Auto mode, and the wrong temperature sensor on Intel models.">Otomatik fan modunda ısınırken fanın kısa süre durması ve Intel modellerde yanlış sıcaklık okunması düzeltildi.</li>
+      <li class="ok" data-tr="Ani kapanmanın nedeni ayırt ediliyor: güç düğmesi, mavi ekran ya da güç kesilmesi." data-en="Unexpected shutdowns are told apart: power button, blue screen or power loss.">Ani kapanmanın nedeni ayırt ediliyor: güç düğmesi, mavi ekran ya da güç kesilmesi.</li>
+      <li class="ok" data-tr="AI, sen GPU sayfasında seçmedikçe hız aşırtma yapmaz." data-en="The AI never overclocks unless you picked an overclock on the GPU page.">AI, sen GPU sayfasında seçmedikçe hız aşırtma yapmaz.</li>
+      <li class="ok" data-tr="Enerji Tasarrufu uyarısı: Windows CPU&#x27;yu yavaşlatıyorsa NEXUS haber verir. Test laptopunda tam yükte 2,5 yerine 4,7 GHz ölçüldü." data-en="Energy Saver warning: NEXUS tells you when Windows is slowing the CPU. On the test laptop full load went from 2.5 to 4.7 GHz.">Enerji Tasarrufu uyarısı: Windows CPU&#x27;yu yavaşlatıyorsa NEXUS haber verir. Test laptopunda tam yükte 2,5 yerine 4,7 GHz ölçüldü.</li>
+      <li class="ok" data-tr="Oyun karnesi ve temizlikte ayrıntı ekranı eklendi." data-en="Added the game report and a details view for cleanup.">Oyun karnesi ve temizlikte ayrıntı ekranı eklendi.</li>
+      <li class="ok" data-tr="Fan ısı koruması: elle düşük hız seçilse bile sıcakta tam hıza çıkar." data-en="Fan heat protection: full speed when hot, even with a low manual setting.">Fan ısı koruması: elle düşük hız seçilse bile sıcakta tam hıza çıkar.</li>
+      <li class="ok" data-tr="Beklenmedik kapanma koruması ve çökme kaydı eklendi; çökmede fanlar güvenli hızda bırakılır." data-en="Added unexpected-shutdown protection and a crash log; fans are left at a safe speed after a crash.">Beklenmedik kapanma koruması ve çökme kaydı eklendi; çökmede fanlar güvenli hızda bırakılır.</li>
+      <li class="ok" data-tr="Çıkışta ve kaldırırken güç planı, GPU ve fan ayarları geri alınır." data-en="Power plan, GPU and fan settings are restored on exit and uninstall.">Çıkışta ve kaldırırken güç planı, GPU ve fan ayarları geri alınır.</li>
+      <li class="ok" data-tr="Mod ve adaptör değişiminde CPU&#x27;nun düşük hızda takılması, arayüz donmaları ve yanıt vermeyen komutlar için düzeltmeler." data-en="Fixes for the CPU getting stuck at low speed after mode or adapter changes, UI freezes and hanging commands.">Mod ve adaptör değişiminde CPU&#x27;nun düşük hızda takılması, arayüz donmaları ve yanıt vermeyen komutlar için düzeltmeler.</li>
+      <li class="ok" data-tr="GHOST adı her yerde NEXUS oldu; eski ayarlar taşınır." data-en="GHOST is now NEXUS everywhere; old settings are migrated.">GHOST adı her yerde NEXUS oldu; eski ayarlar taşınır.</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<section id="goruntuler">
+  <div class="wrap">
+    <div class="sh reveal"><small data-tr="EKRAN GÖRÜNTÜLERİ" data-en="SCREENSHOTS">EKRAN GÖRÜNTÜLERİ</small><h2 data-tr="Canlı arayüzden" data-en="Straight from the live app">Canlı arayüzden</h2></div>
+    <div class="tabs" id="tabs">
+      <button class="on" data-img="panel" data-tr="Kontrol Paneli" data-en="Dashboard">Kontrol Paneli</button>
+      <button data-img="ai">NEXUS × AI</button>
+      <button data-img="aegis">AEGIS</button>
+      <button data-img="fan" data-tr="Fanlar" data-en="Fans">Fanlar</button>
+      <button data-img="tema" data-tr="Temalar" data-en="Themes">Temalar</button>
+      <button data-img="dil" data-tr="Diller" data-en="Languages">Diller</button>
+      <button data-img="acilis" data-tr="Açılış" data-en="Splash">Açılış</button>
+    </div>
+    <div class="shot reveal"><img id="shot" src="img/panel.jpg" alt="NEXUS"></div>
+  </div>
+</section>
+
+<section id="kurulum">
+  <div class="wrap">
+    <div class="sh reveal"><small data-tr="KURULUM" data-en="INSTALL">KURULUM</small><h2 data-tr="1 dakikada hazır" data-en="Ready in a minute">1 dakikada hazır</h2><p data-tr="Tek dosya, 22 dil. Kurulum bilgisayarını tanır ve her seçeneği açıklar." data-en="One file, 22 languages. Setup recognises your PC and explains every option.">Tek dosya, 22 dil. Kurulum bilgisayarını tanır ve her seçeneği açıklar.</p></div>
+    <div class="steps">
+      <div class="step reveal"><h4 data-tr="İndir ve çalıştır" data-en="Download & run">İndir ve çalıştır</h4><p data-tr="NEXUS_Kurulum.exe'yi aç, dilini seç." data-en="Open NEXUS_Kurulum.exe and pick your language.">NEXUS_Kurulum.exe'yi aç, dilini seç.</p></div>
+      <div class="step reveal"><h4 data-tr="Donanım kontrolü" data-en="Hardware check">Donanım kontrolü</h4><p data-tr="İşlemci, model ve GPU'ya göre neyin çalışacağını gösterir." data-en="Shows what will work based on your CPU, model and GPU.">İşlemci, model ve GPU'ya göre neyin çalışacağını gösterir.</p></div>
+      <div class="step reveal"><h4 data-tr="Seç" data-en="Choose">Seç</h4><p data-tr="PawnIO sürücüsü, dil paketleri, tema görselleri, Windows ile başlat, OMEN tuşu." data-en="PawnIO driver, language packs, theme images, start with Windows, OMEN key.">PawnIO sürücüsü, dil paketleri, tema görselleri, Windows ile başlat, OMEN tuşu.</p></div>
+      <div class="step reveal"><h4 data-tr="Başlat" data-en="Launch">Başlat</h4><p data-tr="C:\Program Files\NEXUS'a kurulur; eski sürüm ayarlarınla birlikte taşınır." data-en="Installs to C:\Program Files\NEXUS; older versions are migrated with your settings.">C:\Program Files\NEXUS'a kurulur; eski sürüm ayarlarınla birlikte taşınır.</p></div>
+    </div>
+    <div class="split">
+      <img class="reveal" src="img/kurulum.jpg" alt="Kurulum">
+      <img class="reveal" src="img/bilesen.jpg" alt="Bileşenler">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sh reveal"><small data-tr="GEREKSİNİMLER" data-en="REQUIREMENTS">GEREKSİNİMLER</small><h2 data-tr="Neyle çalışır?" data-en="What does it run on?">Neyle çalışır?</h2></div>
+    <div class="req reveal">
+      <div><b>WINDOWS</b><span data-tr="Windows 10 / 11, 64 bit, yönetici izni" data-en="Windows 10 / 11, 64-bit, admin rights">Windows 10 / 11, 64 bit, yönetici izni</span></div>
+      <div><b data-tr="DİZÜSTÜ" data-en="LAPTOP">DİZÜSTÜ</b><span data-tr="HP OMEN / Victus (fan, termal mod, klavye ışığı için)" data-en="HP OMEN / Victus (for fans, thermal mode, keyboard light)">HP OMEN / Victus (fan, termal mod, klavye ışığı için)</span></div>
+      <div><b data-tr="İŞLEMCİ" data-en="CPU">İŞLEMCİ</b><span data-tr="Watt sınırları: AMD Ryzen 7040 / 8040 (Phoenix, Hawk Point)" data-en="Wattage limits: AMD Ryzen 7040 / 8040 (Phoenix, Hawk Point)">Watt sınırları: AMD Ryzen 7040 / 8040 (Phoenix, Hawk Point)</span></div>
+      <div><b>GPU</b><span data-tr="NVIDIA RTX (güç ve OC için); diğer GPU'larda temel özellikler" data-en="NVIDIA RTX (for power and OC); basic features on other GPUs">NVIDIA RTX (güç ve OC için); diğer GPU'larda temel özellikler</span></div>
+      <div><b data-tr="BELLEK / DİSK" data-en="MEMORY / DISK">BELLEK / DİSK</b><span data-tr="Tepside ~85 MB RAM, %0,2 CPU · 35 MB disk" data-en="In the tray ~85 MB RAM, 0.2% CPU · 35 MB disk">Tepside ~85 MB RAM, %0,2 CPU · 35 MB disk</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="hakkinda">
+  <div class="wrap">
+    <div class="sh reveal"><small data-tr="HAKKINDA" data-en="ABOUT">HAKKINDA</small><h2 data-tr="Tek bir laptop için, sıfırdan" data-en="Built from scratch, for one laptop">Tek bir laptop için, sıfırdan</h2></div>
+    <div class="about">
+      <div class="box reveal">
+        <h3 data-tr="NEXUS nasıl doğdu?" data-en="How NEXUS started">NEXUS nasıl doğdu?</h3>
+        <p data-tr="NEXUS, OMEN Gaming Hub'ın yavaşlığından ve eksiklerinden sıkılıp tek bir HP Victus 16 üzerinde geliştirildi. Her özellik bu laptopun BIOS'u, işlemcisi ve ekran kartı üzerinde tek tek denendi: fan devirleri, termal modlar, Ryzen watt sınırları, GPU gücü ve pil davranışı gerçek ölçümlerle ayarlandı."
+           data-en="NEXUS grew out of frustration with OMEN Gaming Hub and was developed on a single HP Victus 16. Every feature was tested on this laptop's BIOS, CPU and GPU: fan speeds, thermal modes, Ryzen wattage limits, GPU power and battery behaviour were tuned with real measurements.">NEXUS, OMEN Gaming Hub'ın yavaşlığından ve eksiklerinden sıkılıp tek bir HP Victus 16 üzerinde geliştirildi. Her özellik bu laptopun BIOS'u, işlemcisi ve ekran kartı üzerinde tek tek denendi: fan devirleri, termal modlar, Ryzen watt sınırları, GPU gücü ve pil davranışı gerçek ölçümlerle ayarlandı.</p>
+        <div class="dev" data-tr="⚠ Geliştirme aşamasında: NEXUS şu an yalnızca aşağıdaki modelde tam olarak test edildi ve çalışıyor. Diğer HP OMEN / Victus modellerine ve farklı BIOS sürümlerine uyarlama sürüyor; başka bir modelde bazı özellikler kapalı ya da kısıtlı olabilir. Diğer Victus ve OMEN modellerinde fan ve mod desteği deneyseldir; Fan sayfasındaki &quot;Fan testi ve rapor&quot; düğmesi neyin çalıştığını gösterir. HP dışındaki laptoplarda fan ve GPU gücü yönetilmez; hız aşırtmayı kullanma."
+             data-en="⚠ In development: NEXUS is currently fully tested and working only on the model below. Support for other HP OMEN / Victus models and BIOS versions is in progress; on another model some features may be disabled or limited. On other Victus and OMEN models fan and mode support is experimental; the &quot;Fan test &amp; report&quot; button on the Fans page shows what works. On non-HP laptops fans and GPU power are not controlled; do not overclock there.">⚠ Geliştirme aşamasında: NEXUS şu an yalnızca aşağıdaki modelde tam olarak test edildi ve çalışıyor. Diğer HP OMEN / Victus modellerine ve farklı BIOS sürümlerine uyarlama sürüyor; başka bir modelde bazı özellikler kapalı ya da kısıtlı olabilir. Diğer Victus ve OMEN modellerinde fan ve mod desteği deneyseldir; Fan sayfasındaki &quot;Fan testi ve rapor&quot; düğmesi neyin çalıştığını gösterir. HP dışındaki laptoplarda fan ve GPU gücü yönetilmez; hız aşırtmayı kullanma.</div>
+        <h3 style="margin-top:22px" data-tr="Yol haritası" data-en="Roadmap">Yol haritası</h3>
+        <ul class="road">
+          <li class="ok" data-tr="HP Victus 16-s0xxx (Ryzen 7 7840HS + RTX 4070) — tam destek" data-en="HP Victus 16-s0xxx (Ryzen 7 7840HS + RTX 4070) — full support">HP Victus 16-s0xxx (Ryzen 7 7840HS + RTX 4070) — tam destek</li>
+          <li data-tr="Diğer HP Victus 15 / 16 modelleri (AMD ve Intel) — deneysel destek eklendi, gerçek cihazlarda deneniyor" data-en="Other HP Victus 15 / 16 models (AMD and Intel) — experimental support added, being tested on real devices">Diğer HP Victus 15 / 16 modelleri (AMD ve Intel) — deneysel destek eklendi, gerçek cihazlarda deneniyor</li>
+          <li data-tr="HP OMEN modelleri — deneysel destek eklendi, gerçek cihazlarda deneniyor" data-en="HP OMEN models — experimental support added, being tested on real devices">HP OMEN modelleri — deneysel destek eklendi, gerçek cihazlarda deneniyor</li>
+          <li data-tr="Farklı BIOS sürümleri için otomatik uyum — planlanıyor" data-en="Automatic compatibility for other BIOS versions — planned">Farklı BIOS sürümleri için otomatik uyum — planlanıyor</li>
+        </ul>
+      </div>
+      <div class="box reveal">
+        <h3 data-tr="Test edilen laptop" data-en="Test laptop">Test edilen laptop</h3>
+        <table class="spec">
+          <tr><td>MODEL</td><td>HP Victus 16-s0xxx (Victus by HP Gaming Laptop 16)</td></tr>
+          <tr><td data-tr="ANAKART" data-en="BOARD">ANAKART</td><td>HP 8BD4</td></tr>
+          <tr><td>BIOS</td><td>Insyde F.31 <span style="color:var(--dim)" data-tr="(20.11.2025)" data-en="(2025-11-20)">(20.11.2025)</span></td></tr>
+          <tr><td data-tr="İŞLEMCİ" data-en="CPU">İŞLEMCİ</td><td>AMD Ryzen 7 7840HS (Phoenix, 8 çekirdek / 16 iş parçacığı)</td></tr>
+          <tr><td data-tr="EKRAN KARTI" data-en="GPU">EKRAN KARTI</td><td>NVIDIA GeForce RTX 4070 Laptop · AMD Radeon 780M</td></tr>
+          <tr><td data-tr="BELLEK" data-en="MEMORY">BELLEK</td><td>32 GB DDR5-5600</td></tr>
+          <tr><td>WINDOWS</td><td>Windows 11 Pro</td></tr>
+          <tr><td data-tr="ARAYÜZLER" data-en="INTERFACES">ARAYÜZLER</td><td data-tr="HP BIOS WMI (fan, termal mod, klavye ışığı) · Ryzen SMU (PawnIO) · NVIDIA NVML" data-en="HP BIOS WMI (fans, thermal mode, keyboard light) · Ryzen SMU (PawnIO) · NVIDIA NVML">HP BIOS WMI (fan, termal mod, klavye ışığı) · Ryzen SMU (PawnIO) · NVIDIA NVML</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="teknik">
+  <div class="wrap">
+    <div class="sh reveal"><small data-tr="TEKNİK" data-en="TECH">TEKNİK</small><h2 data-tr="NEXUS neyle yazıldı?" data-en="What is NEXUS built with?">NEXUS neyle yazıldı?</h2></div>
+    <div class="about">
+      <div class="box reveal">
+        <h3 data-tr="Künye" data-en="At a glance">Künye</h3>
+        <table class="spec">
+          <tr><td data-tr="DİL" data-en="LANGUAGE">DİL</td><td data-tr="C# · .NET Framework 4.8 (64 bit)" data-en="C# · .NET Framework 4.8 (64-bit)">C# · .NET Framework 4.8 (64 bit)</td></tr>
+          <tr><td data-tr="ARAYÜZ" data-en="INTERFACE">ARAYÜZ</td><td data-tr="Windows Forms; düğmeler, göstergeler ve grafikler hazır tema yerine kodla çiziliyor" data-en="Windows Forms; buttons, gauges and charts are drawn in code instead of using a ready-made theme">Windows Forms; düğmeler, göstergeler ve grafikler hazır tema yerine kodla çiziliyor</td></tr>
+          <tr><td data-tr="KOD" data-en="CODE">KOD</td><td data-tr="Yaklaşık 45.000 satır, 133 dosya" data-en="About 45,000 lines in 133 files">Yaklaşık 45.000 satır, 133 dosya</td></tr>
+          <tr><td data-tr="KURULUM" data-en="INSTALLER">KURULUM</td><td data-tr="Inno Setup 6 (Pascal Script), 22 dil" data-en="Inno Setup 6 (Pascal Script), 22 languages">Inno Setup 6 (Pascal Script), 22 dil</td></tr>
+          <tr><td data-tr="BU SİTE" data-en="THIS SITE">BU SİTE</td><td data-tr="HTML, CSS ve JavaScript; hazır site altyapısı yok" data-en="HTML, CSS and JavaScript; no site framework">HTML, CSS ve JavaScript; hazır site altyapısı yok</td></tr>
+          <tr><td data-tr="BOYUT" data-en="SIZE">BOYUT</td><td data-tr="31 MB indirme, 35 MB disk" data-en="31 MB download, 35 MB on disk">31 MB indirme, 35 MB disk</td></tr>
+          <tr><td data-tr="TEŞEKKÜR" data-en="CREDITS">TEŞEKKÜR</td><td data-tr="PawnIO sürücüsü · Linux hp-wmi sürücüsü ve OmenCore (MIT) model bilgileri" data-en="PawnIO driver · model data from the Linux hp-wmi driver and OmenCore (MIT)">PawnIO sürücüsü · Linux hp-wmi sürücüsü ve OmenCore (MIT) model bilgileri</td></tr>
+        </table>
+      </div>
+      <div class="box reveal">
+        <h3 data-tr="Nasıl çalışıyor?" data-en="How does it work?">Nasıl çalışıyor?</h3>
+        <p><b data-tr="Fan ve modlar: " data-en="Fans and modes: " style="color:var(--text)">Fan ve modlar: </b><span data-tr="HP’nin kendi BIOS arayüzüne (WMI) komut gönderir. Anakart kodunu okuyup o modelin anladığı komutu seçer." data-en="Sends commands to HP’s own BIOS interface (WMI). It reads the board code and picks the command that model understands.">HP’nin kendi BIOS arayüzüne (WMI) komut gönderir. Anakart kodunu okuyup o modelin anladığı komutu seçer.</span></p>
+        <p><b data-tr="İşlemci gücü: " data-en="CPU power: " style="color:var(--text)">İşlemci gücü: </b><span data-tr="Ryzen’in güç denetleyicisiyle (SMU) PawnIO sürücüsü üzerinden konuşur." data-en="Talks to the Ryzen power controller (SMU) through the PawnIO driver.">Ryzen’in güç denetleyicisiyle (SMU) PawnIO sürücüsü üzerinden konuşur.</span></p>
+        <p><b data-tr="Ekran kartı: " data-en="Graphics card: " style="color:var(--text)">Ekran kartı: </b><span data-tr="NVIDIA’nın NVAPI ve NVML arayüzlerini kullanır; MSI Afterburner gerekmez." data-en="Uses NVIDIA’s NVAPI and NVML; MSI Afterburner is not needed.">NVIDIA’nın NVAPI ve NVML arayüzlerini kullanır; MSI Afterburner gerekmez.</span></p>
+        <p><b data-tr="Yapay zekâ: " data-en="AI: " style="color:var(--text)">Yapay zekâ: </b><span data-tr="İnternetteki bir yapay zekâ servisi değildir. Yük, sıcaklık ve oyuna bakan, uygulama alışkanlıklarını öğrenen kurallar bilgisayarında çalışır." data-en="It is not an online AI service. Rules that watch load, temperature and games and learn your app habits run on your PC.">İnternetteki bir yapay zekâ servisi değildir. Yük, sıcaklık ve oyuna bakan, uygulama alışkanlıklarını öğrenen kurallar bilgisayarında çalışır.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="sss">
+  <div class="wrap" style="max-width:860px">
+    <div class="sh reveal"><small data-tr="SIK SORULANLAR" data-en="FAQ">SIK SORULANLAR</small><h2 data-tr="Merak edilenler" data-en="Questions">Merak edilenler</h2></div>
+    <details class="reveal"><summary data-tr="Windows 'bilinmeyen yayımcı' uyarısı veriyor, güvenli mi?" data-en="Windows warns about an unknown publisher — is it safe?">Windows 'bilinmeyen yayımcı' uyarısı veriyor, güvenli mi?</summary><p data-tr="Kurulum dosyası dijital olarak imzalı değil, bu yüzden SmartScreen uyarır. 'Ek bilgi' > 'Yine de çalıştır' ile devam edebilirsin. Dosyanın SHA-256 özeti aşağıdaki indirme kutusunda." data-en="The installer isn't code-signed, so SmartScreen warns. Choose 'More info' > 'Run anyway'. The file's SHA-256 is listed in the download box below.">Kurulum dosyası dijital olarak imzalı değil, bu yüzden SmartScreen uyarır. 'Ek bilgi' > 'Yine de çalıştır' ile devam edebilirsin. Dosyanın SHA-256 özeti aşağıdaki indirme kutusunda.</p></details>
+    <details class="reveal"><summary data-tr="BIOS'a ya da işlemciye zarar verir mi?" data-en="Can it harm the BIOS or CPU?">BIOS'a ya da işlemciye zarar verir mi?</summary><p data-tr="NEXUS, HP'nin kendi BIOS arayüzünü ve AMD'nin sıcaklık sınırını kullanır: en fazla 100°C, Maksimum dışındaki modlarda watt sınırlıdır; Maksimum modu bu sınırı HP varsayılanının üstüne çıkarır ve yalnızca test edilen laptopa göre ayarlandı. Ayarlar yeniden başlatınca ya da 'fabrikaya dön' ile geri alınır." data-en="NEXUS uses HP's own BIOS interface and AMD's temperature limit: max 100°C, and wattage is capped in every mode except Maximum, which raises the limit above the HP default and is tuned only for the test laptop. Settings revert on reboot or via 'factory reset'.">NEXUS, HP'nin kendi BIOS arayüzünü ve AMD'nin sıcaklık sınırını kullanır: en fazla 100°C, Maksimum dışındaki modlarda watt sınırlıdır; Maksimum modu bu sınırı HP varsayılanının üstüne çıkarır ve yalnızca test edilen laptopa göre ayarlandı. Ayarlar yeniden başlatınca ya da 'fabrikaya dön' ile geri alınır.</p></details>
+    <details class="reveal"><summary data-tr="OMEN Gaming Hub ile birlikte çalışır mı?" data-en="Does it work alongside OMEN Gaming Hub?">OMEN Gaming Hub ile birlikte çalışır mı?</summary><p data-tr="Çalışır, ama ikisi aynı fanları yönetmeye çalışır. NEXUS fan, mod, GPU, klavye ışığı ve OMEN tuşunu tek başına karşılar; Optimizasyon sayfasından OMEN bileşenlerini kaldırabilirsin." data-en="Yes, but both will try to control the same fans. NEXUS covers fans, modes, GPU, keyboard light and the OMEN key on its own; you can remove OMEN components from the Optimization page.">Çalışır, ama ikisi aynı fanları yönetmeye çalışır. NEXUS fan, mod, GPU, klavye ışığı ve OMEN tuşunu tek başına karşılar; Optimizasyon sayfasından OMEN bileşenlerini kaldırabilirsin.</p></details>
+    <details class="reveal"><summary data-tr="NEXUS hangi dille yazıldı?" data-en="What language is NEXUS written in?">NEXUS hangi dille yazıldı?</summary><p data-tr="C# ile, .NET Framework 4.8 üzerinde. Kurulum programı Inno Setup, bu site düz HTML, CSS ve JavaScript. Ayrıntılar yukarıdaki Teknik bölümünde." data-en="In C# on .NET Framework 4.8. The installer uses Inno Setup and this site is plain HTML, CSS and JavaScript. See the Tech section above.">C# ile, .NET Framework 4.8 üzerinde. Kurulum programı Inno Setup, bu site düz HTML, CSS ve JavaScript. Ayrıntılar yukarıdaki Teknik bölümünde.</p></details>
+    <details class="reveal"><summary data-tr="Bilgisayarımdaki ayarları bozar mı, geri alabilir miyim?" data-en="Will it mess up my settings? Can I undo it?">Bilgisayarımdaki ayarları bozar mı, geri alabilir miyim?</summary><p data-tr="İlk kurulumda şu anki ayarların yedeklenir. Ayarlar sayfasındaki “Her şeyi geri al” düğmesi NEXUS’un değiştirdiği her şeyi ilk hâline döndürür. Silinen geçici dosyalar ve kaldırılan OMEN uygulamaları geri gelmez." data-en="Your current settings are backed up on first install. “Undo everything” on the Settings page puts back everything NEXUS changed. Deleted temporary files and removed OMEN apps do not come back.">İlk kurulumda şu anki ayarların yedeklenir. Ayarlar sayfasındaki “Her şeyi geri al” düğmesi NEXUS’un değiştirdiği her şeyi ilk hâline döndürür. Silinen geçici dosyalar ve kaldırılan OMEN uygulamaları geri gelmez.</p></details>
+    <details class="reveal"><summary data-tr="Kaldırınca geride bir şey kalır mı?" data-en="Does uninstalling leave anything behind?">Kaldırınca geride bir şey kalır mı?</summary><p data-tr="Önce sistem ayarların geri yüklenir, sonra güç planları, başlangıç görevi ve program dosyaları silinir. NEXUS ayarların ve oyun geçmişin (%APPDATA%\NEXUS) silinsin mi diye sorulur. PawnIO sürücüsünü NEXUS kurduysa o da kaldırılır." data-en="Your system settings are restored first, then the power plans, startup task and program files are removed. You are asked whether to delete your NEXUS settings and game history (%APPDATA%\NEXUS). The PawnIO driver is removed too if NEXUS installed it.">Önce sistem ayarların geri yüklenir, sonra güç planları, başlangıç görevi ve program dosyaları silinir. NEXUS ayarların ve oyun geçmişin (%APPDATA%\NEXUS) silinsin mi diye sorulur. PawnIO sürücüsünü NEXUS kurduysa o da kaldırılır.</p></details>
+    <details class="reveal"><summary data-tr="İnternete veri gönderiyor mu?" data-en="Does it send data over the internet?">İnternete veri gönderiyor mu?</summary><p data-tr="Hesap, reklam ve kullanım takibi yok; ayarların ve oyun kayıtların bilgisayarında kalır. İki bağlantı kurar: ping ölçmek için 1.1.1.1 ve 8.8.8.8 adreslerine, bir de Türkçe ve İngilizce dışında bir dil seçersen çevirisi eksik ekran metinleri için Google Çeviri’ye (listedeki program adları da gidebilir)." data-en="No account, ads or usage tracking; your settings and game records stay on your PC. It makes two kinds of connection: to 1.1.1.1 and 8.8.8.8 to measure ping, and, if you pick a language other than Turkish or English, to Google Translate for screen texts that lack a translation (program names in lists may be included).">Hesap, reklam ve kullanım takibi yok; ayarların ve oyun kayıtların bilgisayarında kalır. İki bağlantı kurar: ping ölçmek için 1.1.1.1 ve 8.8.8.8 adreslerine, bir de Türkçe ve İngilizce dışında bir dil seçersen çevirisi eksik ekran metinleri için Google Çeviri’ye (listedeki program adları da gidebilir).</p></details>
+    <details class="reveal"><summary data-tr="Oyunlarda ban riski var mı?" data-en="Can it get me banned in games?">Oyunlarda ban riski var mı?</summary><p data-tr="NEXUS oyunun dosyalarına ve belleğine dokunmaz, tuş ya da fare makrosu yoktur; FPS’i Windows’un kendi ölçümünden okur. Yine de hile korumalarının nasıl davranacağını kimse garanti edemez. Sorun yaşarsan oyundan önce NEXUS’u kapat." data-en="NEXUS does not touch game files or memory and has no key or mouse macros; it reads FPS from Windows’ own measurements. Still, nobody can guarantee how an anti-cheat behaves. If you run into trouble, close NEXUS before playing.">NEXUS oyunun dosyalarına ve belleğine dokunmaz, tuş ya da fare makrosu yoktur; FPS’i Windows’un kendi ölçümünden okur. Yine de hile korumalarının nasıl davranacağını kimse garanti edemez. Sorun yaşarsan oyundan önce NEXUS’u kapat.</p></details>
+    <details class="reveal"><summary data-tr="HP olmayan laptopta çalışır mı?" data-en="Does it work on non-HP laptops?">HP olmayan laptopta çalışır mı?</summary><p data-tr="Güç planları, temizlik, oyun modu, ağ ve ölçümler çalışır. Fan, klavye ışığı ve GPU güç modu yalnızca HP Victus ve OMEN’de vardır. Mac ve Linux desteklenmez." data-en="Power plans, cleanup, game mode, network and monitoring work. Fans, keyboard light and GPU power mode exist only on HP Victus and OMEN. Mac and Linux are not supported.">Güç planları, temizlik, oyun modu, ağ ve ölçümler çalışır. Fan, klavye ışığı ve GPU güç modu yalnızca HP Victus ve OMEN’de vardır. Mac ve Linux desteklenmez.</p></details>
+    <details class="reveal"><summary data-tr="Kendini günceller mi?" data-en="Does it update itself?">Kendini günceller mi?</summary><p data-tr="Hayır. Yeni sürümü buradan indirip üstüne kurarsın; ayarların korunur." data-en="No. Download the new version here and install it over the old one; your settings are kept.">Hayır. Yeni sürümü buradan indirip üstüne kurarsın; ayarların korunur.</p></details>
+    <details class="reveal"><summary data-tr="Kaynak kodunu görebilir miyim?" data-en="Can I see the source code?">Kaynak kodunu görebilir miyim?</summary><p data-tr="Evet: github.com/ahmetexe2026/nexus. İnceleyebilir, değiştirebilir ve ücretsiz paylaşabilirsin; satmak ve ticari kullanım yasak. Resmî indirme yalnızca bu sayfada ve GitHub’daki Releases bölümünde." data-en="Yes: github.com/ahmetexe2026/nexus. You may study, change and share it for free; selling it and commercial use are not allowed. The only official downloads are on this page and in the GitHub Releases section.">Evet: github.com/ahmetexe2026/nexus. İnceleyebilir, değiştirebilir ve ücretsiz paylaşabilirsin; satmak ve ticari kullanım yasak. Resmî indirme yalnızca bu sayfada ve GitHub’daki Releases bölümünde.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="dl reveal">
+      <h2 data-tr="NEXUS'u şimdi indir" data-en="Get NEXUS now">NEXUS'u şimdi indir</h2>
+      <p data-tr="Ücretsiz · reklamsız · hesap gerekmez" data-en="Free · no ads · no account">Ücretsiz · reklamsız · hesap gerekmez</p>
+      <a class="btn pri" href="https://github.com/ahmetexe2026/nexus/releases/latest/download/NEXUS_Kurulum.exe">⬇ NEXUS_Kurulum.exe · 31 MB</a>
+      <div class="hash">SHA-256: <span id="sha">—</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><a href="https://github.com/ahmetexe2026/nexus">GitHub</a></p>
+    <p>NEXUS Performans Merkezi · v1.0.0 <span data-tr="(geliştirme sürümü)" data-en="(development build)">(geliştirme sürümü)</span></p>
+    <p data-tr="HP, OMEN, Victus, AMD, Ryzen ve NVIDIA kendi sahiplerinin markalarıdır. NEXUS bu şirketlerle bağlantılı değildir; kullanım kendi sorumluluğundadır." data-en="HP, OMEN, Victus, AMD, Ryzen and NVIDIA are trademarks of their owners. NEXUS is not affiliated with these companies; use at your own risk.">HP, OMEN, Victus, AMD, Ryzen ve NVIDIA kendi sahiplerinin markalarıdır. NEXUS bu şirketlerle bağlantılı değildir; kullanım kendi sorumluluğundadır.</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb"><img id="lbimg" alt=""></div>
+
+<script>
+  // ekran goruntusu sekmeleri
+  var shot = document.getElementById('shot');
+  function shotSrc(n) { return 'img/' + (lang === 'en' ? 'en/' : '') + n + '.jpg'; }
+  document.querySelectorAll('#tabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('#tabs button').forEach(function (x) { x.classList.remove('on'); });
+      b.classList.add('on'); shot.src = shotSrc(b.dataset.img);
+    });
+  });
+  // buyutme
+  var lb = document.getElementById('lb'), lbimg = document.getElementById('lbimg');
+  document.querySelectorAll('.shot img, .split img').forEach(function (i) {
+    i.addEventListener('click', function () { lbimg.src = i.src; lb.classList.add('on'); });
+  });
+  lb.addEventListener('click', function () { lb.classList.remove('on'); });
+  // kaydirinca beliren bolumler
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  // dil (TR / EN), tarayicida hatirlanir
+  var lang = 'tr';
+  try { lang = localStorage.getItem('nexus-lang') || (navigator.language.indexOf('tr') === 0 ? 'tr' : 'en'); } catch (e) { }
+  function setLang(l) {
+    lang = l; document.documentElement.lang = l;
+    document.querySelectorAll('[data-tr]').forEach(function (el) { el.textContent = el.getAttribute('data-' + l); });
+    document.getElementById('lang').textContent = l === 'tr' ? 'EN' : 'TR';
+    // goruntuler ve video da secilen dilde
+    shot.src = shotSrc(document.querySelector('#tabs button.on').dataset.img);
+    var vid = document.getElementById('vid'), vs = l === 'en' ? 'img/promo_en.mp4' : 'img/tanitim.mp4';
+    if (vid.getAttribute('src') !== vs) { vid.poster = l === 'en' ? 'img/en/poster.jpg' : 'img/poster.jpg'; vid.src = vs; }
+    try { localStorage.setItem('nexus-lang', l); } catch (e) { }
+  }
+  document.getElementById('lang').addEventListener('click', function () { setLang(lang === 'tr' ? 'en' : 'tr'); });
+  setLang(lang);
+  document.getElementById('sha').textContent = '52EF17A43E79C8D8B20801DE8266A40E0F464F8954A2D419FE7B7CC4020F0D06';
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+﻿NEXUS-SUORITUSKYKYKESKUS - KÄYTTÖEHDOT
+======================================
+
+Lue huolellisesti ennen asennusta.
+
+1. MITÄ OHJELMA TEKEE
+   NEXUS ohjaa laitteistoasi suoraan:
+   - Kirjoittaa tuulettimien nopeuden, lämpötilatilan, näppäimistön
+     valon ja akkuasetukset HP BIOSin WMI-rajapinnan kautta.
+   - Kirjoittaa tuetuissa mobiileissa AMD Ryzen -suorittimissa
+     tehorajat (watteina) suorittimen SMU:hun PawnIO-ydinohjaimen
+     kautta.
+   - Luo, muuttaa ja ottaa käyttöön Windowsin
+     virrankäyttösuunnitelmia.
+   - Valinnaisesti: NVIDIA-näytönohjainten ylikellotus (OC), verkon
+     priorisointi (QoS), käynnistyssovellukset ja siivoustehtävät.
+
+2. RISKIT
+   Nämä asetukset vaikuttavat BIOS- / laitteistotasolla. Väärät tai
+   äärimmäiset arvot voivat aiheuttaa ylikuumenemista, epävakautta,
+   tietojen menetystä tai laitteistovaurioita. Ohjelmisto
+   toimitetaan "SELLAISENAAN" ilman minkäänlaista nimenomaista tai
+   oletettua takuuta. KÄYTÄT SITÄ TÄYSIN OMALLA VASTUULLASI.
+   Kehittäjä ei ole vastuussa mistään vahingoista.
+
+3. YHTEENSOPIVUUS
+   NEXUS on tarkoitettu vain HP-kannettaville (OMEN / Victus). Muiden
+   valmistajien laitteissa tuuletin- ja näppäimistön valotoiminnot
+   pysyvät poissa käytöstä. Suorittimen tehorajat otetaan käyttöön
+   vain tunnetuissa mobiileissa Ryzen-perheissä.
+
+4. EI SIDONNAISUUKSIA
+   NEXUS on itsenäinen projekti. Se ei ole sidoksissa HP Inc.:iin,
+   OMENiin, AMD:hen tai NVIDIAan, eivätkä ne ole hyväksyneet tai
+   sponsoroineet sitä. Kaikki tavaramerkit kuuluvat omistajilleen.
+
+5. PawnIO
+   PawnIO on erillinen, allekirjoitettu avoimen lähdekoodin ajuri,
+   jonka on kehittänyt namazso ja jolla on oma lisenssinsä. Jos NEXUS
+   asensi ajurin, se poistetaan NEXUSin asennuksen poiston
+   yhteydessä; jos ajuri oli jo asennettuna, asiasta kysytään.
+
+6. ASETUKSET
+   Asetuksesi tallennetaan kansioon %APPDATA%\NEXUS, ja ne säilyvät
+   päivitysten yli.
+
+Valitsemalla "Hyväksyn sopimuksen" vahvistat, että olet lukenut
+nämä ehdot ja hyväksyt riskit.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus

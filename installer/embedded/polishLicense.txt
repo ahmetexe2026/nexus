@@ -1,0 +1,52 @@
+﻿CENTRUM WYDAJNOŚCI NEXUS - WARUNKI KORZYSTANIA
+==============================================
+
+Przeczytaj uważnie przed instalacją.
+
+1. CO ROBI PROGRAM
+   NEXUS bezpośrednio steruje Twoim sprzętem:
+   - Zapisuje prędkość wentylatorów, tryb termiczny, podświetlenie
+     klawiatury i ustawienia baterii przez interfejs WMI HP BIOS.
+   - Na obsługiwanych mobilnych procesorach AMD Ryzen zapisuje
+     limity mocy (w watach) w SMU procesora za pomocą sterownika
+     jądra PawnIO.
+   - Tworzy, zmienia i aktywuje plany zasilania systemu Windows.
+   - Opcjonalnie: podkręcanie (OC) kart NVIDIA, priorytetyzacja
+     sieci (QoS), aplikacje autostartu i zadania czyszczenia.
+
+2. RYZYKO
+   Te ustawienia działają na poziomie BIOS / sprzętu. Błędne lub
+   skrajne wartości mogą spowodować przegrzanie, niestabilność, utratę
+   danych lub uszkodzenie sprzętu. Oprogramowanie jest dostarczane
+   "TAKIE, JAKIE JEST", bez jakichkolwiek gwarancji, wyraźnych ani
+   dorozumianych. KORZYSTASZ Z NIEGO WYŁĄCZNIE NA WŁASNE RYZYKO.
+   Autor nie ponosi odpowiedzialności za jakiekolwiek szkody.
+
+3. ZGODNOŚĆ
+   NEXUS jest przeznaczony wyłącznie dla laptopów HP (OMEN / Victus).
+   Na komputerach innych marek funkcje wentylatorów i podświetlenia
+   klawiatury pozostają wyłączone. Limity mocy CPU są włączane tylko
+   dla znanych rodzin mobilnych procesorów Ryzen.
+
+4. BRAK POWIĄZAŃ
+   NEXUS jest niezależnym projektem. Nie jest powiązany z HP Inc.,
+   OMEN, AMD ani NVIDIA, ani przez nie popierany czy sponsorowany.
+   Wszystkie znaki towarowe należą do ich właścicieli.
+
+5. PawnIO
+   PawnIO to oddzielny, podpisany sterownik open source autorstwa
+   namazso, objęty własną licencją. Jeśli sterownik zainstalował
+   NEXUS, zostanie on usunięty podczas odinstalowywania NEXUS; jeśli
+   był już wcześniej zainstalowany, pojawi się pytanie.
+
+6. USTAWIENIA
+   Twoje ustawienia są przechowywane w %APPDATA%\NEXUS i są
+   zachowywane podczas aktualizacji.
+
+Wybierając "Akceptuję warunki umowy", potwierdzasz, że przeczytałeś
+te warunki i akceptujesz związane z nimi ryzyko.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus

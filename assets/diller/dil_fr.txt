@@ -1,0 +1,859 @@
+Kontrol Paneli	Tableau de bord
+Fan & Soğutma	Ventilateurs et refroidissement
+GPU & Overclock	GPU et overclocking
+Klavye ışığı	Éclairage du clavier
+Optimizasyon	Optimisation
+Başlangıç	Démarrage
+Ayarlar	Paramètres
+PERFORMANS MERKEZİ	CENTRE DE PERFORMANCES
+NEXUS Performans Merkezi	NEXUS Centre de performances
+Başlangıç Uygulamaları	Applications au démarrage
+Bir mod seç: Windows güç planı + HP BIOS termal modu + GPU gücü birlikte ayarlanır.	Choisis un mode : le mode d'alimentation Windows, le mode thermique du BIOS HP et la puissance GPU sont réglés ensemble.
+CANLI DURUM	ÉTAT EN DIRECT
+Telemetri oyun açıkken durur — FPS'e dokunmaz	La télémétrie se met en pause en jeu — aucun impact sur les FPS
+AKTİF MOD	MODE ACTIF
+Yönetici yetkisi aktif	Droits administrateur actifs
+HP BIOS bağlı	BIOS HP connecté
+OMEN tuşu: aç / gizle  ·  kapatınca tepside çalışır	Touche OMEN : afficher / masquer  ·  continue dans la zone de notification une fois fermé
+DURUM	ÉTAT
+Hazır	Prêt
+Oyun yok	Aucun jeu
+Oyunda: 	En jeu : 
+Oyun algılama: 	Détection des jeux : 
+Fan: 	Ventilateur : 
+  ·  Oyun alg.: 	  ·  Dét. jeux : 
+AÇIK	ACTIVÉ
+KAPALI	DÉSACTIVÉ
+Sessiz	Silencieux
+Dengeli	Équilibré
+PERFORMANS	PERFORMANCES
+maksimum	maximum
+PİL · SERİN · SESSİZ	BATTERIE · FRAIS · SILENCE
+Günlük kullanım	Usage quotidien
+OYUN · İÇERİK	JEU · CRÉATION
+ADAPTÖR TAKILI OLMALI	CHARGEUR REQUIS
+Turbo kapalı, CPU en fazla 15 W, GPU temel güçte. Pil ömrü, serinlik, düşük fan sesi.	Turbo désactivé, CPU 15 W max, GPU à puissance de base. Autonomie, fraîcheur, ventilateurs silencieux.
+CPU en fazla 20 W, akıllı boost + Dynamic Boost. Tarayıcı, ofis, video, hafif oyun.	CPU 20 W max, boost intelligent + Dynamic Boost. Navigateur, bureautique, vidéo, jeux légers.
+CPU en fazla 30 W, HP performans termal modu, GPU tam güç (cTGP + Dynamic Boost).	CPU 30 W max, mode thermique performances HP, GPU à pleine puissance (cTGP + Dynamic Boost).
+CPU 15 W · Boost kapalı · GPU temel	CPU 15 W · Boost désactivé · GPU base
+CPU 20 W · EPP 50 · DB açık	CPU 20 W · EPP 50 · DB activé
+CPU 30 W · BIOS perf · GPU maks	CPU 30 W · BIOS perf. · GPU max
+, CPU sınırı yok (PawnIO)	, pas de limite CPU (PawnIO)
+Her şey tavanda: GPU tam güç, CPU uyanık, fanlar MAX (ayarlanabilir).	Tout au maximum : GPU à pleine puissance, CPU toujours éveillé, ventilateurs au MAX (réglable).
+Boost kapalı · GPU temel	Boost désactivé · GPU base
+Boost · EPP 40 · DB açık	Boost · EPP 40 · DB activé
+BIOS perf · GPU maks · EPP 15	BIOS perf. · GPU max · EPP 15
+EPP 0 · Min %100 · Fan MAX	EPP 0 · Min 100 % · Ventilateur MAX
+aktif	actif
+UYGULANIYOR	APPLICATION
+ modu uygulanıyor…	 : application du mode…
+ modu uygulandı	 : mode appliqué
+Windows varsayılanı	Valeurs par défaut de Windows
+  ·  BIOS 	  ·  BIOS 
+VARSAYILAN	PAR DÉFAUT
+, GPU 	, GPU 
+Temel	Base
+  ·  Uyarı: pilde çalışıyorsun	  ·  Attention : sur batterie
+Hata: 	Erreur : 
+Performans modu uygulandı  ·  BIOS performans, GPU maksimum	Mode Performances appliqué  ·  BIOS performances, GPU maximum
+CPU KULLANIM	UTILISATION CPU
+CPU FREKANS	FRÉQUENCE CPU
+BELLEK	MÉMOIRE
+FANLAR	VENTILATEURS
+GPU KULLANIM	UTILISATION GPU
+GPU Sıcaklık	Température GPU
+GPU GÜÇ	PUISSANCE GPU
+GPU SAAT	HORLOGE GPU
+ iş parçacığı	 threads
+taban 	base 
+en hızlı çekirdek · ort. 	cœur le plus rapide · moy. 
+Uykuda	En veille
+pil tasarrufu	économie de batterie
+NVML yok	pas de NVML
+BIOS YOK	PAS DE BIOS
+Normal	Normal
+ılık	tiède
+sıcak	chaud
+bellek 	mémoire 
+Adaptör  ·  %	Secteur  ·  %
+Pilde  ·  %	Batterie  ·  %
+Akıllı Mod (AI)	Mode intelligent (IA)
+Kapalı — modu sen seçiyorsun	Désactivé — tu choisis le mode
+İzleniyor… (birkaç saniye içinde karar verir)	Observation… (décide en quelques secondes)
+İzleniyor: 	Observation : 
+ (bu panel)	 (ce panneau)
+Akıllı Mod açık: mod ve fanlar otomatik yönetilecek	Mode intelligent activé : le mode et les ventilateurs seront gérés automatiquement
+Akıllı Mod kapalı	Mode intelligent désactivé
+Oyun: 	Jeu : 
+ (tam ekran)	 (plein écran)
+ → Maksimum	 → Maximum
+ → Performans	 → Performances
+Pilde oyun: 	Jeu sur batterie : 
+Pilde yoğun iş → Dengeli	Charge lourde sur batterie → Équilibré
+Pilde → Sessiz (pil tasarrufu)	Sur batterie → Silencieux (économie)
+ → Sessiz (pil koruma)	 → Silencieux (protection de la batterie)
+Pil %	Batterie %
+Öğrenilen: 	Appris : 
+Yoğun iş (CPU %	Charge lourde (CPU %
+Boşta → Dengeli	Au repos → Équilibré
+  ·  ısı koruması: fanlar MAX	  ·  protection thermique : ventilateurs MAX
+GPU maks. güç	GPU puissance max
+GPU Dynamic Boost	GPU Dynamic Boost
+GPU temel güç	GPU puissance de base
+AI öğrendi: 	L'IA a appris : 
+ (bu uygulamaya dönünce otomatik)	 (automatique au retour sur cette app)
+AI yönetiyor · 	L'IA gère · 
+Ön plandaki uygulamayı, tam ekranı, CPU/GPU yükünü, sıcaklığı ve pili izler; modu ve fanları kendisi seçer. Elle seçtiğin modu uygulamaya göre öğrenir.	Surveille l'app au premier plan, le plein écran, la charge CPU/GPU, la température et la batterie, et choisit le mode et les ventilateurs. Mémorise par app le mode que tu choisis à la main.
+HP BIOS üzerinden doğrudan fan kontrolü. Ayarlar 60 sn'de bir tazelenir (BIOS 120 sn'de geri alır).	Contrôle direct des ventilateurs via le BIOS HP. Les réglages sont renouvelés toutes les 60 s (le BIOS les annule après 120 s).
+CPU fanı	Ventilateur CPU
+GPU fanı	Ventilateur GPU
+FAN MODU	MODE VENTILATEUR
+maks ~	max ~
+HP BIOS fan kontrolü hazır	Contrôle des ventilateurs du BIOS HP prêt
+HP BIOS erişimi yok	Pas d'accès au BIOS HP
+BIOS kontrol ediliyor…	Vérification du BIOS…
+HP BIOS fan kontrolü kullanılamıyor	Contrôle des ventilateurs du BIOS HP indisponible
+otomatik	automatique
+manuel	manuel
+Akıllı Eğri	Courbe intelligente
+eğri	courbe
+BIOS eğrisi · fanlar durmaz	Courbe du BIOS · les ventilateurs ne s'arrêtent pas
+uykuda (pil tasarrufu)	en veille (économie de batterie)
+GPU uykuda	GPU en veille
+Fanlar HP BIOS'un kendi eğrisiyle çalışır. HP'nin eğrisi düşük sıcaklıkta fanları tamamen durduruyor; NEXUS bunu engeller: fanlar durursa en düşük kademede (~1800 / 2100 rpm) döndürür, 65°C üstünde kontrolü tekrar BIOS'a bırakır.\n\n	Les ventilateurs suivent la courbe du BIOS HP. La courbe HP les arrête complètement à basse température ; NEXUS l'empêche : s'ils s'arrêtent, il les fait tourner au palier le plus bas (~1800 / 2100 tr/min) et au-dessus de 65 °C rend la main au BIOS.\n\n
+Fanlar BIOS otomatik kontrolünde (durma engelli)	Ventilateurs en automatique BIOS (arrêt empêché)
+Tüm fanlar tam hız ~5500 rpm	Tous les ventilateurs à fond ~5500 tr/min
+CPU / GPU fanını sabit hıza al	Fixer la vitesse du ventilateur CPU / GPU
+Sıcaklığa göre senin eğrin	Ta propre courbe selon la température
+MANUEL HIZ	VITESSE MANUELLE
+İkisini eşitle	Égaliser les deux
+Fanlar HP BIOS'un kendi eğrisiyle çalışır (fabrika davranışı).\n\n	Les ventilateurs suivent la courbe du BIOS HP (comportement d'usine).\n\n
+İpucu: Performans/Maksimum modda BIOS zaten daha agresif soğutur. Oyunda sıcaklık 85°C üstüne çıkıyorsa 	Astuce : en Performances/Maximum le BIOS refroidit déjà davantage. Si la température dépasse 85 °C en jeu, 
+"Akıllı Eğri" veya "Maksimum" kullan; GPU daha uzun süre yüksek boost'ta kalır = daha stabil FPS.	utilise « Courbe intelligente » ou « Maximum » ; le GPU garde un boost élevé plus longtemps = FPS plus stables.
+Tüm fanlar tam hızda (yaklaşık 5500 rpm). En serin ve en gürültülü ayar.\n\n	Tous les ventilateurs à fond (environ 5500 tr/min). Le réglage le plus frais et le plus bruyant.\n\n
+Uzun oyun oturumlarında GPU/CPU'nun ısıdan dolayı hız düşürmesini (throttling) en aza indirir.\n	Réduit au minimum la baisse de fréquence due à la chaleur (throttling) du GPU/CPU lors de longues sessions.\n
+Uygulama kapanınca fanlar otomatik olarak BIOS kontrolüne geri döner.	À la fermeture de l'app, les ventilateurs reviennent automatiquement au contrôle du BIOS.
+Maksimum mod aktif → fanlar şu an MAX (Ayarlar'dan değiştirilebilir)	Mode Maximum actif → ventilateurs actuellement au MAX (modifiable dans Paramètres)
+Fanlar BIOS otomatik kontrolünde	Ventilateurs en automatique BIOS
+Fanlar MAKSİMUM	Ventilateurs MAXIMUM
+ (pilde: manuel tam hız)	 (sur batterie : plein régime manuel)
+Hedef: CPU 	Cible : CPU 
+Fanlar: Maksimum	Ventilateurs : Maximum
+Fanlar: Otomatik	Ventilateurs : Automatique
+RTX 4070 güç limiti (HP BIOS) ve saat ofsetleri (NVIDIA NVAPI). Afterburner gerekmez.	Limite de puissance de la RTX 4070 (BIOS HP) et décalages d'horloge (NVIDIA NVAPI). Pas besoin d'Afterburner.
+GPU GÜÇ LİMİTİ (TGP)	LIMITE DE PUISSANCE GPU (TGP)
+cTGP = HP'nin özel güç sınırı, Dynamic Boost = CPU'dan GPU'ya güç aktarımı. İkisi açıkken RTX 4070 en yüksek watt'ı çeker = en çok FPS. Modlar bunu otomatik ayarlar, burada elle değiştirebilirsin.	cTGP = limite de puissance propre à HP, Dynamic Boost = transfert de puissance du CPU vers le GPU. Avec les deux, la RTX 4070 consomme le plus de watts = le plus de FPS. Les modes le règlent seuls ; tu peux le changer ici à la main.
+cTGP kapalı · DB kapalı	cTGP désactivé · DB désactivé
+cTGP kapalı · DB açık	cTGP désactivé · DB activé
+cTGP açık · DB açık	cTGP activé · DB activé
+Şu an: 	Actuellement : 
+OKUNAMADI	ILLISIBLE
+OVERCLOCK (P0 SAAT OFSETİ)	OVERCLOCKING (DÉCALAGE D'HORLOGE P0)
+Önce "Güvenli" ile başla, oyunda çökme/artefakt yoksa artır. Ofsetler yeniden başlatınca sıfırlanır; "açılışta uygula" açıksa uygulama tekrar uygular.	Commence par « Sûr » et augmente s'il n'y a ni plantage ni artefact en jeu. Les décalages sont remis à zéro au redémarrage ; si « Appliquer au démarrage » est activé, l'app les réapplique.
+Çekirdek saati	Horloge du cœur
+Bellek saati	Horloge mémoire
+STOK	ORIGINE
+GÜVENLİ	SÛR
+Agresif	Agressif
+Uygula	Appliquer
+Sıfırla	Réinitialiser
+Açılışta uygula	Appliquer au démarrage
+Şu an: çekirdek 	Actuellement : cœur 
+ · bellek 	 · mémoire 
+NVAPI hazır · OC yapılabilir	NVAPI prêt · overclocking possible
+NVAPI kontrol ediliyor…	Vérification de NVAPI…
+NVAPI okunamadı	NVAPI illisible
+NVAPI YOK	PAS DE NVAPI
+MSI AFTERBURNER ÇAKIŞMASI	CONFLIT AVEC MSI AFTERBURNER
+Devre dışı bırak	Désactiver
+Afterburner yüklü değil, çakışma yok.	Afterburner n'est pas installé, aucun conflit.
+Afterburner ÇALIŞIYOR	Afterburner EN COURS
+Afterburner kapalı	Afterburner fermé
+, Windows açılışında başlıyor	, démarre avec Windows
+. Açılışta GPU'ya 	. Au démarrage, il applique au GPU 
+ OC uyguluyor.	 d'OC.
+ Kendi eğrisi bu uygulamanın OC'sinin üstüne eklenir; ikisini aynı anda kullanma.	 Sa courbe s'ajoute à l'OC de cette app ; n'utilise pas les deux en même temps.
+Afterburner stoka döndürülüp kapatılacak ve Windows açılışında başlamayacak. OC artık bu uygulamadan yapılacak. Devam?	Afterburner sera remis d'origine, fermé et ne démarrera plus avec Windows. L'OC se fera désormais dans cette app. Continuer ?
+Afterburner devre dışı bırakıldı	Afterburner désactivé
+OC uygulandı: çekirdek 	OC appliqué : cœur 
+ / bellek 	 / mémoire 
+OC uygulanamadı: 	Impossible d'appliquer l'OC : 
+GPU güç limiti güncellendi (sonraki mod seçimine kadar geçerli)	Limite de puissance GPU mise à jour (valable jusqu'au prochain choix de mode)
+GPU güç limiti ayarlanamadı (kod 	Impossible de régler la limite de puissance GPU (code 
+Victus 16 tek bölge RGB, doğrudan HP BIOS üzerinden. Oyunda efekt durur, takılma olmaz.	Victus 16 RGB une zone, directement via le BIOS HP. Les effets s'arrêtent en jeu, sans saccades.
+ÖNİZLEME  ·  Victus tek bölge RGB (tüm klavye aynı renkte yanar)	APERÇU  ·  Victus RGB une zone (tout le clavier s'allume de la même couleur)
+Sabit	Fixe
+Renk 1	Couleur 1
+Nefes	Respiration
+Söner / yanar	S'éteint / s'allume
+Kalp Atışı	Battement de cœur
+Tuk-tuk nabız	Double pulsation
+Flaş	Flash
+Hızlı çakma	Clignotement rapide
+İki Renk	Deux couleurs
+Renk 1 ↔ Renk 2	Couleur 1 ↔ Couleur 2
+Renk Döngüsü	Cycle de couleurs
+Gökkuşağı	Arc-en-ciel
+Ateş	Feu
+Titreyen alev	Flamme vacillante
+Mum	Bougie
+Sıcak titreşim	Vacillement chaud
+Okyanus	Océan
+Mavi dalgalar	Vagues bleues
+Polis	Police
+Kırmızı / mavi	Rouge / bleu
+CPU SICAKLIK	TEMP. CPU
+Yeşil → kırmızı	Vert → rouge
+Işık kapalı	Lumière éteinte
+RENK	COULEUR
+Renk 1  (ana)	Couleur 1  (principale)
+Renk 2  (İki Renk efekti)	Couleur 2  (effet Deux couleurs)
+Özel renk…	Couleur personnalisée…
+OMEN teması	Thème OMEN
+Parlaklık	Luminosité
+Efekt hızı	Vitesse de l'effet
+yavaş	lente
+orta	moyenne
+hızlı	rapide
+Oyunda efekti durdur	Arrêter l'effet en jeu
+Oyun algılanınca efekt yazmayı bırakır, klavye sabit renkte kalır. Takılmayı önler, açık kalması önerilir.	Quand un jeu est détecté, les effets ne sont plus écrits et le clavier reste d'une couleur fixe. Évite les saccades ; recommandé.
+OMEN LIGHT STUDIO	OMEN LIGHT STUDIO
+Light Studio'yu kaldır	Supprimer Light Studio
+Şu an klavyeyi Light Studio yönetiyor. Bir efekt veya renk seçince bu uygulama devralır.	Le clavier est actuellement géré par Light Studio. Choisir un effet ou une couleur rend la main à cette app.
+Yüklü. Bu uygulama klavyeyi yönettiği için Light Studio durduruldu; kaldırırsan açılışta tekrar başlamaz.	Installé. Cette app gérant le clavier, Light Studio a été arrêté ; si tu le supprimes, il ne redémarrera plus avec Windows.
+OMEN Light Studio kaldırılacak; klavye ışığı artık bu uygulamadan yönetilecek (efektler dahil). Microsoft Store'dan tekrar kurulabilir. Devam edilsin mi?	OMEN Light Studio va être supprimé ; l'éclairage du clavier (effets compris) sera géré par cette app. Réinstallable depuis le Microsoft Store. Continuer ?
+OMEN Light Studio kaldırıldı, klavye ışığı bu uygulamada	OMEN Light Studio supprimé, éclairage du clavier dans cette app
+Klavye ışığına erişilemiyor (HP BIOS)	Impossible d'accéder à l'éclairage du clavier (BIOS HP)
+Klavye ışığı: HP BIOS erişimi yok	Éclairage du clavier : pas d'accès au BIOS HP
+Bilgisayarın tüm FPS'i etkileyen ayarları. Tek tıkla uygulanır, hepsi geri alınabilir.	Tous les réglages du PC qui influent sur les FPS. Appliqués en un clic, tous réversibles.
+Yenile	Actualiser
+KONTROL…	VÉRIFICATION…
+ÇALIŞIYOR	EN COURS
+Uygulandı: 	Appliqué : 
+Başarısız: 	Échec : 
+HATA	ERREUR
+OMEN Gaming Hub'ı kaldır (bu uygulama yerine geçer)	Supprimer OMEN Gaming Hub (cette app le remplace)
+OGH, arka plan servisi ve oyun içi katmanı (OMEN Overlay) FPS yer, aynı BIOS'u kullandığı için fan ayarlarıyla çakışır. Uygulama, servis ve görevler kaldırılır.	OGH, son service d'arrière-plan et la surcouche en jeu (OMEN Overlay) consomment des FPS et entrent en conflit avec les réglages des ventilateurs car ils utilisent le même BIOS. L'app, le service et les tâches sont supprimés.
+OMEN Gaming Hub kaldırılacak; HP Omen HSA servisi devre dışı kalacak ve OMEN Overlay görevleri silinecek.\n\nFan, performans modu, GPU gücü ve OMEN tuşu bu uygulamadan yönetilecek. İstersen Microsoft Store'dan tekrar kurabilirsin.\n\nDevam edilsin mi?	OMEN Gaming Hub va être supprimé ; le service HP Omen HSA sera désactivé et les tâches OMEN Overlay supprimées.\n\nVentilateurs, mode de performances, puissance GPU et touche OMEN seront gérés par cette app. Tu peux le réinstaller depuis le Microsoft Store.\n\nContinuer ?
+YÜKLÜ	INSTALLÉ
+SERVİS AÇIK	SERVICE ACTIF
+Kaldır	Supprimer
+KALDIRILDI	SUPPRIMÉ
+Geri yükle	Restaurer
+NVIDIA genel 3D ayarları (en yüksek FPS)	Réglages 3D globaux NVIDIA (FPS maximum)
+NVIDIA App / Denetim Masası genel profili: güç yönetimi maksimum performans, düşük gecikme açık, doku filtreleme yüksek performans, V-Sync kapalı, FPS sınırı yok, gölgelendirici önbelleği sınırsız.	Profil global NVIDIA App / Panneau de configuration : gestion de l'alimentation performances maximales, faible latence activée, filtrage des textures hautes performances, V-Sync désactivée, aucune limite de FPS, cache des shaders illimité.
+OPTİMUM 	OPTIMAL 
+ AYARLI	 RÉGLÉ
+Varsayılana dön	Rétablir par défaut
+Ekran yenileme hızı	Fréquence de rafraîchissement
+Oyunda en yüksek Hz (240), pilde / günlük kullanımda 60 Hz pil ömrünü uzatır. Tek tıkla ikisi arasında geçiş yapar.	Fréquence maximale (240 Hz) en jeu, 60 Hz sur batterie / au quotidien pour plus d'autonomie. Bascule entre les deux en un clic.
+ Hz · EN YÜKSEK	 Hz · MAXIMUM
+60 Hz yap	Passer à 60 Hz
+ Hz yap	 Hz : appliquer
+GPU modu: Discrete (MUX)	Mode GPU : dédié (MUX)
+Ekranı doğrudan RTX 4070'e bağlar; Radeon üzerinden kopyalama olmaz, CS2 gibi oyunlarda FPS artar ve gecikme düşer. Pil ömrü kısalır. Yeniden başlatma gerekir.	Relie l'écran directement à la RTX 4070 ; plus de copie via la Radeon, les FPS augmentent et la latence baisse dans des jeux comme CS2. Moins d'autonomie. Redémarrage requis.
+GPU modu değiştirilecek. Değişiklik yeniden başlattıktan sonra geçerli olur. Devam edilsin mi?	Le mode GPU va changer. Le changement prend effet après redémarrage. Continuer ?
+DESTEKLENMİYOR	NON PRIS EN CHARGE
+Hibrite dön	Revenir à l'hybride
+Discrete yap	Passer en dédié
+HİBRİT	HYBRIDE
+CS2 → RTX 4070 (yüksek performanslı GPU)	CS2 → RTX 4070 (GPU hautes performances)
+Windows Grafik ayarında cs2.exe'yi NVIDIA GPU'ya sabitler; dahili Radeon'da çalışıp FPS düşmesini önler.	Fixe cs2.exe sur le GPU NVIDIA dans les paramètres graphiques de Windows ; évite les chutes de FPS sur la Radeon intégrée.
+CS2 BULUNAMADI	CS2 INTROUVABLE
+ÖNERİLİR	RECOMMANDÉ
+Geri al	Annuler
+CS2 için Windows güç kısıtlamasını kapat	Désactiver la limitation d'alimentation Windows pour CS2
+CS2'nin EcoQoS ile yavaşlatılmasını engeller (powercfg /powerthrottling).	Empêche EcoQoS de ralentir CS2 (powercfg /powerthrottling).
+Xbox arka plan kaydını kapat (Game DVR)	Désactiver l'enregistrement en arrière-plan Xbox (Game DVR)
+Oyun sırasında sürekli arka planda video kaydını kapatır. FPS ve kare süresi tutarlılığını artırır.	Coupe l'enregistrement vidéo permanent en arrière-plan en jeu. Améliore les FPS et la régularité des images.
+Geri aç	Réactiver
+Kapat	Désactiver
+Aç	Activer
+Windows Oyun Modu	Mode Jeu de Windows
+Oyun açıkken arka plan güncellemelerini ve bildirimleri kısar. Açık kalması önerilir.	Réduit les mises à jour et notifications en arrière-plan en jeu. Recommandé.
+Donanım hızlandırmalı GPU zamanlama (HAGS)	Planification GPU à accélération matérielle (HAGS)
+Kare gecikmesini azaltır, DLSS Frame Generation için gerekli. Yeniden başlatma gerekir.	Réduit la latence des images ; requis pour DLSS Frame Generation. Redémarrage requis.
+Fare ivmesi (CS2 nişan tutarlılığı)	Accélération de la souris (régularité de visée dans CS2)
+"İşaretçi hassasiyetini artır" kapalıyken fare hareketi 1:1 olur; nişan kas hafızası tutarlı kalır.	Avec « Améliorer la précision du pointeur » désactivé, le mouvement est 1:1 ; la mémoire musculaire de visée reste constante.
+Bellek Bütünlüğü (VBS / HVCI)	Intégrité de la mémoire (VBS / HVCI)
+Açıkken oyunlarda %5-10 FPS kaybı olabilir. Bir güvenlik özelliğidir: kapatıp kapatmamak senin kararın. Windows Güvenliği'nde açılır.	Activée, elle peut coûter 5 à 10 % de FPS. C'est une fonction de sécurité : la désactiver ou non est ton choix. S'ouvre dans Sécurité Windows.
+Ayarı aç	Ouvrir le réglage
+MSI Afterburner açılış OC'si	OC au démarrage de MSI Afterburner
+Afterburner Windows açılışında GPU'ya OC uyguluyorsa bu uygulamanın OC'siyle çakışır. GPU sayfasından devre dışı bırakabilirsin.	Si Afterburner applique un OC au GPU au démarrage de Windows, il entre en conflit avec l'OC de cette app. Désactivable dans la page GPU.
+YÜKLÜ DEĞİL	NON INSTALLÉ
+Stoka döndür	Remettre d'origine
+GPU saat kilidini sıfırla	Supprimer le verrouillage d'horloge GPU
+nvidia-smi ile konmuş saat kilitlerini kaldırır; RTX 4070 tekrar serbest boost yapar.	Supprime les verrous d'horloge posés avec nvidia-smi ; la RTX 4070 boost à nouveau librement.
+ARAÇ	OUTIL
+Eski VictusMiniControl kalıntılarını temizle	Nettoyer les restes de l'ancien VictusMiniControl
+Eski başlangıç görevini ve eski güç planlarını siler, Dengeli planın bozulmuş değerlerini düzeltir.	Supprime l'ancienne tâche de démarrage et les anciens modes d'alimentation, corrige les valeurs abîmées du mode Équilibré.
+BULUNDU	TROUVÉ
+Temizle	Nettoyer
+TEMİZ	PROPRE
+Windows güç planlarını fabrikaya döndür	Rétablir les modes d'alimentation Windows d'usine
+Tüm güç planlarını Windows varsayılanına sıfırlar. Bir mod seçince uygulama planlarını yeniden oluşturur.	Remet tous les modes d'alimentation par défaut. Au choix d'un mode, l'app recrée ses modes.
+Tüm Windows güç planları fabrika ayarlarına dönecek. Devam edilsin mi?	Tous les modes d'alimentation Windows reviendront aux réglages d'usine. Continuer ?
+Fabrikaya dön	Réinitialiser
+Windows açılışında çalışan programlar. Kapatılanlar RAM ve CPU'yu oyuna bırakır.	Programmes lancés au démarrage de Windows. Ceux désactivés laissent RAM et CPU aux jeux.
+gerekli	nécessaire
+oyunda gereksiz	inutile en jeu
+ açılışta başlayacak	 démarrera avec Windows
+ artık açılışta başlamayacak	 ne démarrera plus avec Windows
+Otomasyon, OMEN tuşu ve başlangıç seçenekleri.	Automatisation, touche OMEN et options de démarrage.
+ARAYÜZ TEMASI	THÈME DE L'INTERFACE
+DİL / LANGUAGE	LANGUE / LANGUAGE
+Ghost Kırmızı	Rouge fantôme
+Neon Mavi	Bleu néon
+Mor Gece	Nuit violette
+Zümrüt	Émeraude
+Gün Batımı	Coucher de soleil
+Sakura	Sakura
+Siyah Beyaz	Noir et blanc
+Siyah	Noir
+Beyaz	Blanc
+Altın	Or
+Windows açılışında başlat	Lancer au démarrage de Windows
+Oturum açılınca tepside, yönetici olarak sessizce başlar (pilde de). OMEN tuşu için gerekli.	Démarre silencieusement en administrateur dans la zone de notification à la connexion (aussi sur batterie). Nécessaire pour la touche OMEN.
+OMEN tuşu bu uygulamayı açsın	La touche OMEN ouvre cette app
+Klavyedeki OMEN tuşu paneli açar / gizler. OMEN Gaming Hub'ı kaldırırsan yalnızca bu uygulama açılır.	La touche OMEN affiche / masque le panneau. Si tu supprimes OMEN Gaming Hub, seule cette app s'ouvre.
+Oyun açılınca otomatik MAKSİMUM	MAXIMUM automatique au lancement d'un jeu
+Listeden bir oyun algılanınca (adaptör takılıysa) Maksimum moda geçer, oyun kapanınca önceki moda döner.	Quand un jeu de la liste est détecté (chargeur branché), passe en mode Maximum et revient au mode précédent à la fermeture du jeu.
+Maksimum modunda fanlar MAX	Ventilateurs au MAX en mode Maximum
+Maksimum moddayken fanlar tam hızda döner (en serin, en stabil boost). Kapalıysa Fan sayfasındaki mod kullanılır.	En mode Maximum, les ventilateurs tournent à fond (le plus frais, boost le plus stable). Désactivé : le mode de la page Ventilateurs est utilisé.
+CPU watt sınırı (Sessiz 15 W · Dengeli 20 W · Performans 30 W)	Limite de watts CPU (Silencieux 15 W · Équilibré 20 W · Performances 30 W)
+CPU Güç	Puissance CPU
+ÇALIŞMA ŞEKLİ	MODE DE FONCTIONNEMENT
+Plana göre	Selon le plan
+Sabit watt	Watts fixes
+AI yönetsin	Gestion par l'IA
+Sessiz 15 · Dengeli 20 · Performans 30 W	Silencieux 15 · Équilibré 20 · Performances 30 W
+Seçtiğin watt tüm modlarda	Tes watts dans tous les modes
+Yüke ve sıcaklığa göre otomatik	Automatique selon la charge et la température
+WATT SEÇ	CHOISIR LES WATTS
+MOD PLANI	PLAN DES MODES
+Plana dön	Revenir au plan
+Soğutucu şart	Refroidisseur requis
+Ölçülüyor…	Mesure…
+Rastgele	Aléatoire
+Lav	Lave
+Kuzey Işığı	Aurore boréale
+Neon	Néon
+Fırtına	Orage
+Matrix	Matrix
+CPU Yükü	Charge CPU
+Yeni renk geçişi	Nouvelle transition de couleur
+Akan kızıl	Cramoisi fluide
+Turuncu → mor	Orange → violet
+Yeşil ↔ mor	Vert ↔ violet
+Camgöbeği / pembe	Cyan / rose
+Şimşek çakar	Éclairs
+Yeşil kod	Code vert
+Yüke göre nabız	Pulsation selon la charge
+AI: pilde ekranı 60 Hz yap	IA : écran à 60 Hz sur batterie
+ortalama 	moyenne 
+sabit 	fixe 
+ · maks 	 · max 
+sınır 	limite 
+Yalnızca Akıllı Mod açıkken çalışır. Kullanmak için önce Kontrol Paneli'nden Akıllı Modu aç.	Fonctionne uniquement avec le mode intelligent activé. Active-le d'abord dans le tableau de bord.
+Akıllı Mod şu an direksiyonda	Le mode intelligent est aux commandes
+Akıllı Modu kapat ve seç	Désactiver le mode intelligent et choisir
+önerilen	recommandé
+· rapor için tıkla	· clic pour le rapport
+AI Raporu	Rapport IA
+Tam ekran	Plein écran
+Pencere	Fenêtre
+Oyun & Performans	Jeux et performances
+İnternet Boost	Boost Internet
+Alan Boşaltma	Libérer de l'espace
+Temalar	Thèmes
+CPU & GPU Güç	Puissance CPU et GPU
+DİL	LANGUE
+Koyu mod	Mode sombre
+açık mod	mode clair
+KOYU TEMALAR	THÈMES SOMBRES
+AÇIK TEMALAR	THÈMES CLAIRS
+GÖRÜNÜM MODU	MODE D'AFFICHAGE
+Evet	Oui
+Hayır	Non
+Tamam	OK
+Vazgeç	Annuler
+Sistem	Système
+Ağ	Réseau
+Kontroller	Contrôles
+Açılış animasyonu	Animation de démarrage
+Animasyon sesleri	Sons d'animation
+Kapanış animasyonu	Animation de fermeture
+Açılış ve kapanış animasyonlarına eşlik eden sinematik sesler (darbeler, yıldırım, kül). Kapalıysa animasyonlar sessiz oynar.	Sons cinématiques accompagnant les animations d'ouverture et de fermeture (impacts, foudre, cendres). Désactivé : animations silencieuses.
+Pencereyi kapatınca yıldırım düşer, pencere yanıp kül olarak savrulur (yaklaşık 2 sn).	À la fermeture, la foudre frappe, la fenêtre brûle et s'envole en cendres (environ 2 s).
+Açılış sesi	Son de démarrage
+Animasyona eşlik eden sinematik ses (darbeler, yıldırım, akor). Kapalıysa animasyon sessiz oynar.	Son cinématique accompagnant l'animation (impacts, foudre, accord). Désactivé : animation silencieuse.
+AI KİLİTLİ	IA VERROUILLÉE
+AI SEÇTİ	CHOISI PAR L'IA
+AI KAPALI	IA DÉSACTIVÉE
+AI: arka plan uygulamalarını verimli çalıştır	IA : faire tourner les apps d'arrière-plan en mode efficace
+Uygulama açılırken 7 saniyelik NEXUS giriş animasyonu (tıkla / tuşa bas: geç). Tepside başlarken gösterilmez.	Intro NEXUS de 7 secondes à l'ouverture (clic / touche : passer). Non affichée au démarrage dans la zone de notification.
+Ön planda olmayan uygulamalar Windows Verimlilik moduna (EcoQoS) alınır. İndirme / disk işi yapanlara, oyunlara ve sisteme dokunulmaz.	Les apps qui ne sont pas au premier plan passent en mode efficacité de Windows (EcoQoS). Téléchargements / disque, jeux et système ne sont pas touchés.
+Akıllı Mod açıkken pile geçince (oyun yoksa) ekranı 60 Hz'e alır, adaptör takılınca en yüksek Hz'e döner. Pil ömrünü belirgin uzatır.	Avec le mode intelligent, en passant sur batterie (sans jeu) l'écran passe à 60 Hz, et revient à la fréquence max sur secteur. Allonge nettement l'autonomie.
+Her mod kendi watt'ı	Chaque mode avec ses watts
+Yüke ve ısıya göre, en verimli	Selon la charge et la chaleur, le plus efficace
+Zorla tam hız (sabit watt seçiliyken)	Forcer la pleine vitesse (avec watts fixes)
+Oyun açılınca profili otomatik uygula	Appliquer le profil au lancement d'un jeu
+Oyun ekle…	Ajouter un jeu…
+SON OYUN OTURUMU	DERNIÈRE SESSION DE JEU
+BOOST MODU	MODE BOOST
+Özelleştir	Personnaliser
+Öncelik	Priorité
+Sınırla	Limiter
+İNDİRME	TÉLÉCHARGEMENT
+YÜKLEME	ENVOI
+GECİKME	LATENCE
+SİNYAL	SIGNAL
+Bağlantı	Connexion
+TEMİZLENEBİLECEKLER	NETTOYABLE
+Seçilenleri temizle	Nettoyer la sélection
+Yeniden tara	Analyser à nouveau
+Windows Disk Temizleme	Nettoyage de disque Windows
+EFEKTLER  ·  ilk satır en iyileri	EFFETS  ·  la première ligne regroupe les meilleurs
+Müzik	Musique
+Ekran Rengi	Couleur de l'écran
+Plazma	Plasma
+Gökkuşağı Nefes	Respiration arc-en-ciel
+Yıldızlar	Étoiles
+EKRAN BELLEĞİ	MÉMOIRE VIDÉO
+CPU GÜCÜ (WATT)	PUISSANCE CPU (WATTS)
+EKRAN KARTI HIZ AŞIRTMA	OVERCLOCKING DE LA CARTE GRAPHIQUE
+HIZLI İŞLEMLER	ACTIONS RAPIDES
+Serin ve sessiz	Frais et silencieux
+Oyun ve iş	Jeu et travail
+En yüksek güç	Puissance maximale
+Shift+F2 / Esc ile kapat	Fermer avec Shift+F2 / Échap
+OTURUM İSTATİSTİKLERİ	STATISTIQUES DE SESSION
+EN ÇOK BELLEK KULLANANLAR	PLUS GROS CONSOMMATEURS DE MÉMOIRE
+SİSTEM DURUMU	ÉTAT DU SYSTÈME
+SÜRÜCÜLER	LECTEURS
+Belleği boşalt	Libérer la mémoire
+BAĞLANTI AYRINTILARI	DÉTAILS DE CONNEXION
+Akıllı Modu aç	Activer le mode intelligent
+Akıllı Modu kapat	Désactiver le mode intelligent
+Klavye ışığı aç / kapa	Allumer / éteindre la lumière du clavier
+Ekran 60 / en yüksek Hz	Écran 60 / fréquence max
+Ryzen SMU üzerinden işlemcinin çekebileceği gücü ve sıcaklığı (75 / 85 / 90°C) sınırlar; HP geri alırsa 3 sn'de bir yeniden uygular. Maksimum modda sınır yoktur.	Limite via le SMU Ryzen la puissance et la température (75 / 85 / 90 °C) du processeur ; si HP l'annule, elle est réappliquée toutes les 3 s. Aucune limite en mode Maximum.
+Oyunda OMEN Light Studio'yu duraklat	Mettre OMEN Light Studio en pause en jeu
+Oyun açılınca klavye ışığı uygulaması durur (klavye son rengini korur, takılma yapmaz); oyun kapanınca efektler geri gelir.	Au lancement d'un jeu, l'app d'éclairage s'arrête (le clavier garde sa dernière couleur, sans saccades) ; les effets reviennent à la fermeture du jeu.
+Oyun sırasında GPU OC	OC GPU pendant le jeu
+Oyun algılanınca GPU sayfasındaki OC değerleri uygulanır, oyun kapanınca stoka döner.	Quand un jeu est détecté, les valeurs d'OC de la page GPU sont appliquées ; retour d'origine à la fermeture.
+Adaptör çıkınca otomatik SESSİZ	SILENCIEUX automatique au débranchement
+Pile geçince Sessiz moda, adaptör takılınca önceki moda döner.	Sur batterie passe en mode Silencieux, au branchement du chargeur revient au mode précédent.
+Canlı telemetri	Télémétrie en direct
+Panel açıkken CPU/GPU/fan değerlerini gösterir. Oyun sırasında ve pencere gizliyken zaten durur.	Affiche les valeurs CPU/GPU/ventilateurs quand le panneau est ouvert. S'arrête déjà en jeu et fenêtre masquée.
+Windows açılışında başlatma etkin	Démarrage avec Windows activé
+Windows açılışında başlatma kapatıldı	Démarrage avec Windows désactivé
+Başlangıç görevi ayarlanamadı	Impossible de configurer la tâche de démarrage
+PİL SAĞLIĞI	SANTÉ DE LA BATTERIE
+Pil sağlığı ölçülüyor…	Mesure de la santé de la batterie…
+Pil sağlığı: %	Santé de la batterie : %
+ (fabrika kapasitesine göre)	 (par rapport à la capacité d'usine)
+Pil sağlığı okunamadı	Santé de la batterie illisible
+HP Adaptive Battery Extender	HP Adaptive Battery Extender
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar (BIOS ayarı).	Si le chargeur reste branché longtemps, HP limite lui-même la charge à ~80 % (réglage du BIOS).
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar · durum: 	Si le chargeur reste branché longtemps, HP limite lui-même la charge à ~80 % · état : 
+AKTİF (sınırlıyor)	ACTIF (limite)
+beklemede	en attente
+BIOS ayarı okunamadı.	Réglage du BIOS illisible.
+ (yeniden başlatınca kesinleşir)	 (confirmé après redémarrage)
+açıldı	activé
+kapatıldı	désactivé
+BIOS ayarı değiştirilemedi (kod 	Impossible de modifier le réglage du BIOS (code 
+Şarj uyarısı: pil bu seviyeye gelince haber ver	Alerte de charge : prévenir quand la batterie atteint ce niveau
+Uyarı kapalı.	Alerte désactivée.
+Pilde çalışıyor (%	Sur batterie (%
+ — uyarı seviyesi (%	 — seuil d'alerte (%
+) aşıldı: adaptörü çıkarabilirsin.	) dépassé : tu peux débrancher le chargeur.
+Şarj oluyor: %	En charge : %
+'e gelince haber verilecek.	— tu seras prévenu à ce niveau.
+Pil sağlığı için adaptörü çıkarabilirsin (uyarı seviyesi %	Pour préserver la batterie, tu peux débrancher le chargeur (seuil d'alerte %
+OYUN LİSTESİ  (exe adları, virgülle ayır)	LISTE DES JEUX  (noms des exe, séparés par des virgules)
+Oyun listesi kaydedildi	Liste des jeux enregistrée
+MAKSİMUM FPS İÇİN İPUÇLARI	ASTUCES POUR UN MAXIMUM DE FPS
+•  Pilde FPS 30'a kilitleniyorsa: NVIDIA Uygulaması → Grafik → "Pil Güçlendirme / Battery Boost" KAPALI olmalı.\n	•  Si les FPS sont bloqués à 30 sur batterie : NVIDIA App → Graphismes → « Battery Boost » doit être DÉSACTIVÉ.\n
+•  En yüksek FPS: adaptör takılı + Maksimum mod + GPU gücü Maksimum + ekran en yüksek Hz.\n	•  FPS maximum : chargeur + mode Maximum + puissance GPU maximale + écran à la fréquence max.\n
+•  CS2 başlatma seçenekleri (Steam → CS2 → Özellikler):  -novid +fps_max 0\n	•  Options de lancement de CS2 (Steam → CS2 → Propriétés) :  -novid +fps_max 0\n
+•  NVIDIA Denetim Masası → 3D ayarları → Güç yönetimi: "Maksimum performansı tercih et", Düşük gecikme: Açık.	•  Panneau de configuration NVIDIA → Paramètres 3D → Gestion de l'alimentation : « Préférer les performances maximales », Faible latence : Activée.
+Paneli aç	Ouvrir le panneau
+Çıkış	Quitter
+Uygulama tepside çalışmaya devam ediyor. OMEN tuşu ile tekrar açabilirsin.	L'app continue de tourner dans la zone de notification. Tu peux la rouvrir avec la touche OMEN.
+ algılandı → MAKSİMUM	 détecté → MAXIMUM
+Oyun analizi	Analyse du jeu
+GPU darboğazı (GPU tam yükte: daha fazla FPS için GPU OC / ayarları düşür)	Goulot GPU (GPU à fond : pour plus de FPS, overclocke le GPU / baisse les réglages)
+CPU darboğazı (tek çekirdek dolu: GPU OC FPS'i artırmaz, CPU gücü / oyun ayarları önemli)	Goulot CPU (un cœur saturé : l'OC GPU n'augmente pas les FPS, la puissance CPU / les réglages du jeu comptent)
+Darboğaz yok gibi (FPS sınırı, V-Sync veya oyun motoru sınırı olabilir)	Pas de goulot apparent (limite de FPS, V-Sync ou limite du moteur possible)
+: ort. GPU %	: GPU moy. %
+, en yoğun çekirdek %	, cœur le plus chargé %
+, CPU %	, CPU %
+ | CPU ort. 	 | CPU moy. 
+ — ISIDAN KISILIYOR (sürenin %	 — RALENTI PAR LA CHALEUR (≥95 °C pendant %
+'inde ≥95°C): soğutma / termal macun	du temps) : vérifie le refroidissement / la pâte thermique
+Güç planı etkinleştirilemedi (kod 	Impossible d'activer le mode d'alimentation (code 
+OYUN LİSTESİ	LISTE DES JEUX
+Bu oyunlar açılınca NEXUS Maksimum moda geçer (Akıllı Mod tam ekran oyunları ayrıca kendisi de tanır).	Au lancement de ces jeux, NEXUS passe en mode Maximum (le mode intelligent reconnaît aussi seul les jeux en plein écran).
+Seçileni kaldır	Supprimer la sélection
+Oyunun .exe dosyasını seç	Choisis le fichier .exe du jeu
+Oyun (*.exe)	Jeu (*.exe)
+Önce listeden bir oyun seç	Choisis d'abord un jeu dans la liste
+Stok 0/0 · Güvenli +100/+500 · Performans +150/+800 · Agresif +200/+1000 MHz (çekirdek / bellek) — butonlar hemen uygular	D'origine 0/0 · Sûr +100/+500 · Performances +150/+800 · Agressif +200/+1000 MHz (cœur / mémoire) — les boutons appliquent immédiatement
+Bu değişiklik bilgisayar yeniden başlatılınca geçerli olur. Açık işlerini kaydet.	Ce changement prend effet au redémarrage de l'ordinateur. Enregistre ton travail.
+Şimdi yeniden başlat	Redémarrer maintenant
+Daha sonra	Plus tard
+Bilgisayar yeniden başlatılıyor…	Redémarrage de l'ordinateur…
+Değişiklik bir sonraki yeniden başlatmada geçerli olacak	Le changement prendra effet au prochain redémarrage
+PawnIO yok	pas de PawnIO
+OMEN ile ilgili her şeyi kaldır (NEXUS yerine geçer)	Tout supprimer d'OMEN (NEXUS le remplace)
+OMEN Gaming Hub, OMEN Light Studio, HP Omen HSA servisi ve OMEN Overlay / Install Monitor görevlerini kaldırır. Fan, mod, GPU, klavye ışığı ve OMEN tuşu NEXUS'ta.	Supprime OMEN Gaming Hub, OMEN Light Studio, le service HP Omen HSA et les tâches OMEN Overlay / Install Monitor. Ventilateurs, modes, GPU, éclairage du clavier et touche OMEN passent dans NEXUS.
+OMEN Gaming Hub, OMEN Light Studio, HP Omen servisi ve OMEN görevleri kaldırılacak.\n\nBunların hepsini NEXUS yönetir (fan, performans modu, GPU gücü, klavye ışığı, OMEN tuşu). Microsoft Store'dan tekrar kurulabilir.\n\nDevam edilsin mi?	OMEN Gaming Hub, OMEN Light Studio, le service HP Omen et les tâches OMEN vont être supprimés.\n\nNEXUS gère tout cela (ventilateurs, mode de performances, puissance GPU, éclairage du clavier, touche OMEN). Réinstallable depuis le Microsoft Store.\n\nContinuer ?
+ BİLEŞEN BULUNDU	 COMPOSANTS TROUVÉS
+Hepsini kaldır	Tout supprimer
+Otomatik bellek temizleme (oyunlar için)	Nettoyage automatique de la mémoire (pour les jeux)
+Oyun açılınca ve oyun sırasında boş RAM azalınca Windows'un bekleme belleğini boşaltır; uzun oyunlarda takılmayı ve RAM dolmasını azaltır.	Au lancement d'un jeu et quand la RAM libre baisse en jeu, vide la mémoire en attente de Windows ; moins de saccades et de RAM saturée lors des longues sessions.
+Yapay zekâ çekirdeği sistemi yönetiyor	Le cœur IA gère le système
+Yapay zekâ çekirdeği uykuda · başlatmak için çekirdeğe tıkla	Le cœur IA dort · clique sur le cœur pour le démarrer
+  (önce çekirdeği aç)	  (active d'abord le cœur)
+Çekirdeğe tıkla: AI'yi kapat. Kapanınca tüm AI özellikleri devre dışı kalır, sistem planına döner.	Clic sur le cœur : éteindre l'IA. Toutes les fonctions IA sont alors désactivées, le système revient à son plan.
+Çekirdeğe tıkla: AI'yi başlat.	Clic sur le cœur : démarrer l'IA.
+Akıllı plan	Plan intelligent
+Yüke, oyuna, pile ve ısıya göre Sessiz / Dengeli / Performans / Maksimum arasında geçer.	Bascule entre Silencieux / Équilibré / Performances / Maximum selon la charge, le jeu, la batterie et la chaleur.
+CPU güç yönetimi	Gestion de la puissance CPU
+GPU güç yönetimi	Gestion de la puissance GPU
+Oyunda darboğaza göre 80 / 95 / 120 W, ısınınca bir kademe düşer.	En jeu 80 / 95 / 120 W selon le goulot ; descend d'un cran s'il chauffe.
+Isı koruması	Protection thermique
+Uygulama öğrenme	Apprentissage des apps
+derin boşta	repos profond
+2 dakika dokunulmazsa en düşük güce iner, dokununca geri döner.	Après 2 minutes sans activité, passe à la puissance minimale et revient au moindre geste.
+Derin boştayken klavye ışığını kısar.	Baisse l'éclairage du clavier en repos profond.
+Pile geçince (oyun yoksa) ekranı 60 Hz yapar, adaptörde en yüksek Hz.	Sur batterie (sans jeu) passe l'écran à 60 Hz ; sur secteur, à la fréquence max.
+Bellek temizliği	Nettoyage de la mémoire
+Pil koruması	Protection de la batterie
+Oyun algılanınca (adaptörde) güvenli GPU hız aşırtması açar.	Quand un jeu est détecté (sur secteur), active un overclocking GPU sûr.
+Oyunda ağ önceliği	Priorité réseau en jeu
+Oyun açılınca İnternet Boost'u otomatik açar, oyuna öncelik verir.	Au lancement d'un jeu, active le Boost Internet et donne la priorité au jeu.
+ açıldı	 activé
+ kapatıldı	 désactivé
+Hazır ayar: 	Préréglage : 
+EN ÇOK FPS	MAXIMUM DE FPS
+Her şey AI'de	Tout à l'IA
+yük sıçraması	pic de charge
+öğrenilmiş: 	appris : 
+güç sınırına takıldı	en limite de puissance
+tek çekirdek tepkisi	réactivité mono-cœur
+2 dk dokunulmadı → derin boşta (CPU 	2 min sans activité → repos profond (CPU 
+, klavye ışığı kısıldı	, éclairage du clavier réduit
+Geri döndün → normal güç	De retour → puissance normale
+ → tasarruf: CPU en fazla 15 W	 → économie : CPU 15 W max
+ doldu → bekleme belleği boşaltıldı	 plein → mémoire en attente vidée
+Sıcaklık hızla artıyor (	La température monte vite (
+çok düşük (≤12 W)	très faible (≤12 W)
+düşük (13-20 W)	faible (13-20 W)
+ · derin boşta	 · repos profond
+Zamanın dağılımı: 	Répartition du temps : 
+Bağlantı yok	Pas de connexion
+Beklemede (öncelik verilecek uygulama yok)	En attente (aucune app à prioriser)
+Aktif · 	Actif · 
+ öncelikli, 	 prioritaires, 
+ sınırlı uygulama	 apps limitées
+Geçici dosyalar	Fichiers temporaires
+Kullanıcı ve Windows Temp klasörleri	Dossiers Temp de l'utilisateur et de Windows
+Windows Update önbelleği	Cache de Windows Update
+Kurulmuş güncellemelerin indirilen dosyaları	Fichiers téléchargés des mises à jour installées
+Teslim İyileştirme önbelleği	Cache de l'optimisation de la distribution
+Windows'un diğer PC'lerle paylaştığı güncelleme parçaları	Fragments de mises à jour que Windows partage avec d'autres PC
+Geri Dönüşüm Kutusu	Corbeille
+Tüm sürücülerdeki silinmiş dosyalar	Fichiers supprimés sur tous les lecteurs
+Hata raporları ve döküm dosyaları	Rapports d'erreurs et vidages mémoire
+WER raporları, mavi ekran dökümleri, LiveKernelReports	Rapports WER, vidages d'écran bleu, LiveKernelReports
+Tarayıcı önbellekleri	Caches des navigateurs
+Chrome, Edge, Brave, Opera GX (geçmiş / şifreler silinmez)	Chrome, Edge, Brave, Opera GX (historique / mots de passe conservés)
+Küçük resim önbelleği	Cache des miniatures
+Gezgin küçük resimleri (yeniden oluşturulur)	Miniatures de l'Explorateur (recréées)
+Gölgelendirici önbelleği	Cache des shaders
+En yeni 2 yedek kalır	Les 2 sauvegardes les plus récentes sont conservées
+ açık: kapatınca temizlenir	 ouvert : nettoyé à sa fermeture
+Şafak	Aube
+Lila Bahçe	Jardin lilas
+Altın Kum	Sable doré
+AI yönetiyor	Géré par l'IA
+ boş / 	 libre / 
+Koyu / açık mod (her mod kendi seçtiğin temayı kullanır)	Mode sombre / clair (chacun garde son thème)
+İndirme / yükleme hızı ve gecikme. Tıkla: İnternet Boost	Débit de téléchargement / d'envoi et latence. Clic : Boost Internet
+, tam hız kilidi	, verrou pleine vitesse
+GPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'GPU güç yönetimi'ni kapatın.	La puissance GPU est actuellement gérée par l'IA · désactive « Gestion de la puissance GPU » dans le menu NEXUS × IA.
+ teması · 	 thème · 
+ tema · koyu ve açık mod için ayrı seç. Başlıktaki ay / güneş düğmesi ikisi arasında geçiş yapar.	 thèmes · choix séparé pour le mode sombre et le mode clair. Le bouton lune / soleil de la barre de titre bascule entre les deux.
+ANİME · JAPON	ANIME · JAPON
+SADE TEMALAR  ·  tek renk, düz	THÈMES SOBRES  ·  une couleur, plats
+İpucu: koyu bir tema seçince koyu modun teması o olur, açık tema seçince açık modunki. Ay / güneş düğmesi ikisini hatırlar.	Astuce : un thème sombre choisi devient celui du mode sombre, un thème clair celui du mode clair. Le bouton lune / soleil retient les deux.
+MAKS FPS · DÜŞÜK GECİKME	FPS MAX · FAIBLE LATENCE
+AAA / Sinematik	AAA / Cinématique
+GÖRSEL KALİTE · DENGELİ ISI	QUALITÉ VISUELLE · CHALEUR ÉQUILIBRÉE
+Performans mod, CPU 45 W, GPU OC +100/+500, akıllı fan eğrisi, oyun önceliği yüksek, ağ önceliği.	Mode Performances, CPU 45 W, OC GPU +100/+500, courbe de ventilateurs intelligente, priorité élevée du jeu, priorité réseau.
+Serin & Sessiz	Frais et silencieux
+DÜŞÜK FAN · DÜŞÜK ISI	PEU DE VENTILATION · PEU DE CHALEUR
+Dengeli mod, CPU 20 W, ekran 60 Hz, OC yok. Pilde oyun algılanınca otomatik seçilir.	Mode Équilibré, CPU 20 W, écran 60 Hz, sans OC. Choisi automatiquement quand un jeu est détecté sur batterie.
+Yayıncı	Streamer
+OYUN + YAYIN / DISCORD	JEU + STREAM / DISCORD
+Performans mod, CPU 45 W (kodlama için pay), GPU OC +100/+500, fan eğrisi, OBS ve Discord'a ağ önceliği.	Mode Performances, CPU 45 W (marge pour l'encodage), OC GPU +100/+500, courbe de ventilateurs, priorité réseau pour OBS et Discord.
+AI Otomatik	IA automatique
+AKILLI MOD KARAR VERİR	LE MODE INTELLIGENT DÉCIDE
+Oyun açılınca mod, watt, OC, fan, öncelik ve ağ birlikte ayarlanır.  Oyun içi panel: Shift+F2	Au lancement d'un jeu, mode, watts, OC, ventilateurs, priorité et réseau sont réglés ensemble.  Panneau en jeu : Shift+F2
+Oyun algılanınca profil uygulanır, kapanınca her şey eski haline döner. Pilde "Pil Oyunu" kullanılır.	Quand un jeu est détecté, le profil est appliqué ; à la fermeture, tout revient comme avant. Sur batterie, « Jeu sur batterie » est utilisé.
+AI kapalı · NEXUS × AI menüsünden AI'yi açın.	IA désactivée · active-la dans le menu NEXUS × IA.
+Varsayılan oyun modu: 	Mode de jeu par défaut : 
+Varsayılan (	Par défaut (
+Tıkla: bu oyunun profilini değiştir (Varsayılan → eSpor → AAA → … )	Clic : changer le profil de ce jeu (Par défaut → eSport → AAA → … )
+Henüz kayıtlı oyun oturumu yok. Bir oyun oynayınca sıcaklık / watt / frekans özeti burada görünür.	Aucune session de jeu enregistrée. Après une partie, un résumé température / watts / fréquence apparaîtra ici.
+Oyun modu: 	Mode de jeu : 
+Oyuna ve seçtiğin uygulamalara ağ önceliği verir, arka planda internet yiyen uygulamaları sınırlar.	Donne la priorité réseau au jeu et aux apps choisies, et limite celles qui consomment Internet en arrière-plan.
+Ağ trafiğine dokunulmaz	Le trafic réseau n'est pas touché
+Oyunda oyuna öncelik verir	En jeu, priorité au jeu
+Seçtiğin uygulamalar, her zaman	Les apps choisies, toujours
+ÇALIŞAN UYGULAMALAR · ÖNCELİK / SINIR	APPS EN COURS · PRIORITÉ / LIMITE
+çalışmıyor	non lancé
+ · kanal 	 · canal 
+ · ort. 	 · moy. 
+Durum: 	État : 
+ · oyun bekleniyor	 · en attente d'un jeu
+taranıyor…	analyse…
+Seçili: 	Sélection : 
+ boşaltılabilir	 libérables
+Seçilen 	Les 
+ kategori temizlenecek. Silinen dosyalar geri alınamaz (kişisel dosyalara dokunulmaz). Devam edilsin mi?	 catégories sélectionnées vont être nettoyées. Les fichiers supprimés ne sont pas récupérables (fichiers personnels non touchés). Continuer ?
+Temizleniyor…	Nettoyage…
+ boşaltıldı	 libérés
+Alan boşaltma: 	Libérer de l'espace : 
+Boşaltıldı	Libéré
+Boost kapalı	Boost désactivé
+Trafiğe dokunma	Ne pas toucher au trafic
+Oyuna öncelik	Priorité au jeu
+Boost özel	Boost personnalisé
+Seçtiğin uygulamalar	Les apps choisies
+en hızlı çekirdek	cœur le plus rapide
+CPU sıcaklık (°C)	Température CPU (°C)
+CPU güç (W)	Puissance CPU (W)
+GPU sıcaklık (°C)	Température GPU (°C)
+GPU güç (W)	Puissance GPU (W)
+Süre · mod · oyun	Durée · mode · jeu
+adaptörde	sur secteur
+ Hz (en fazla 	 Hz (max 
+Akıllı Mod	Mode intelligent
+ · CPU 	 · CPU 
+CPU sınırı	Limite CPU
+ · adaptörde	 · sur secteur
+ · pilde	 · sur batterie
+Açık kalma	Temps de fonctionnement
+İşlem sayısı	Processus
+Adaptör	Adaptateur
+Bağlantı hızı	Vitesse de liaison
+Radyo / kanal	Radio / canal
+Gecikme (1.1.1.1)	Latence (1.1.1.1)
+ ms · ort 	 ms · moy. 
+Paket kaybı	Perte de paquets
+Toplam indirilen / yüklenen	Total téléchargé / envoyé
+Donanım bağlanıyor…	Connexion au matériel…
+Profiller yükleniyor…	Chargement des profils…
+Gece Yarısı	Minuit
+Kızıl Gezegen	Planète rouge
+Gül Kurusu	Vieux rose
+Neon Şehir	Ville néon
+Mürdüm	Prune
+Çelik	Acier
+Şeftali	Pêche
+Gül	Rose
+Gökyüzü	Ciel
+Pamuk Şeker	Barbe à papa
+Kiraz Çiçeği	Fleur de cerisier
+Çöl Güneşi	Soleil du désert
+Pastel Yeşil	Vert pastel
+Deniz Köpüğü	Écume de mer
+Kırmızı	Rouge
+Yeşil	Vert
+Fuşya	Fuchsia
+Açık Mor	Lilas clair
+Açık Mavi	Bleu clair
+Açık Yeşil	Vert clair
+Açık Pembe	Rose clair
+(yok)	(aucun)
+NVAPI kullanılamıyor	NVAPI indisponible
+P-state okunamadı (	P-state illisible (
+P0 bulunamadı	P0 introuvable
+Düzenlenebilir saat yok	Aucune horloge modifiable
+NVAPI hata kodu 	Code d'erreur NVAPI 
+Güç yönetimi: maksimum performans	Gestion de l'alimentation : performances maximales
+Düşük gecikme: açık	Faible latence : activée
+Doku filtreleme: yüksek performans	Filtrage des textures : hautes performances
+Dikey eşitleme: kapalı	Synchronisation verticale : désactivée
+Kare hızı sınırı: kapalı	Limite d'images : désactivée
+Gölgelendirici önbelleği: sınırsız	Cache des shaders : illimité
+DRS oturumu açılamadı	Impossible d'ouvrir la session DRS
+DRS ayarları yüklenemedi	Impossible de charger les réglages DRS
+Genel profil bulunamadı	Profil global introuvable
+Kaydedilemedi (	Enregistrement impossible (
+ ayarlanamadı (	 impossible à régler (
+Intel işlemci: AMD güç sınırı yok	Processeur Intel : pas de limite de puissance AMD
+Bu Ryzen ailesi desteklenmiyor (	Cette famille Ryzen n'est pas prise en charge (
+İşlemci tanınamadı	Processeur non reconnu
+PawnIO sürücüsü açılamadı (	Impossible d'ouvrir le pilote PawnIO (
+Modül yüklenemedi (	Impossible de charger le module (
+ başarısız (	 a échoué (
+Otomatik: fan durması engellendi · CPU 	Automatique : arrêt du ventilateur empêché · CPU 
+AI kapalı — açmak ve ayarlamak için tıkla	IA désactivée — clic pour l'activer et la régler
+Başlatılıyor…	Démarrage…
+Watt'ı sabitle, mod planına bırak ya da AI yönetsin. Watt düştükçe sistem serinler ve pil uzar.	Fixe les watts, laisse faire le plan des modes ou confie-les à l'IA. Moins de watts = système plus frais et plus d'autonomie.
+Her mod kendi watt'ını kullanır. İstediğin an buna dönebilirsin.	Chaque mode utilise ses propres watts. Tu peux y revenir à tout moment.
+ · sıcaklık sınırı 	 · limite de température 
+EKO · SERİN	ÉCO · FRAIS
+Mod / AI belirler	Décidé par le mode / l'IA
+Eko · saat sınırı	Éco · limite d'horloge
+Serin · saat sınırı	Frais · limite d'horloge
+cTGP + Dynamic Boost · en çok FPS	cTGP + Dynamic Boost · maximum de FPS
+CPU yavaşlamaz, GPU saatleri en yükseğe kilitlenir. Watt bir TAVANDIR: çekilen güç yüke bağlıdır.	Le CPU ne ralentit pas, les horloges GPU sont bloquées au maximum. Les watts sont un PLAFOND : la consommation réelle dépend de la charge.
+Sabit CPU ve GPU watt'ını kaldırır, her mod kendi planına döner.	Supprime les watts fixes CPU et GPU ; chaque mode revient à son plan.
+CPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'CPU güç yönetimi'ni kapatın.	La puissance CPU est actuellement gérée par l'IA · désactive « Gestion de la puissance CPU » dans le menu NEXUS × IA.
+Eko / serin (saat sınırı)	Éco / frais (limite d'horloge)
+Temel güç (TGP)	Puissance de base (TGP)
+Sabit: 	Fixe : 
+Plana göre (seçmek için çubuğa tıkla): 	Selon le plan (clique sur la barre pour choisir) : 
+Seçili (uygulamak için bırak / tıkla): 	Sélection (relâche / clique pour appliquer) : 
+  ·  sıcaklık sınırı 	  ·  limite de température 
+  ·  soğutucu / stand önerilir	  ·  support refroidissant recommandé
+Plan: 	Plan : 
+Plan kullanılıyor.	Le plan est utilisé.
+Şu an SABİT watt kullanılıyor, plan beklemede.	Watts FIXES utilisés, le plan est en attente.
+AI yönetiyor (CPU + GPU) · değiştirmek için NEXUS × AI menüsü.	Géré par l'IA (CPU + GPU) · à modifier dans le menu NEXUS × IA.
+GPU gücünü AI yönetiyor	La puissance GPU est gérée par l'IA
+ · NEXUS × AI menüsünden değiştir	 · à modifier dans le menu NEXUS × IA
+ W · sınır 	 W · limite 
+Fabrika saatleri: OC yok (0 / 0). Sorun yaşarsan buna dön.	Horloges d'usine : pas d'OC (0 / 0). Reviens ici en cas de problème.
+Güvenli OC: çekirdek +100, bellek +500 MHz. Neredeyse her RTX 4070'te sorunsuz, ilk deneme için.	OC sûr : cœur +100, mémoire +500 MHz. Stable sur presque toutes les RTX 4070, pour un premier essai.
+Performans OC: çekirdek +150, bellek +800 MHz. Güvenli'de sorun yoksa bunu dene.	OC performances : cœur +150, mémoire +800 MHz. À essayer si Sûr est stable.
+Sürgülerdeki çekirdek / bellek ofsetini GPU'ya uygular.	Applique au GPU les décalages cœur / mémoire des curseurs.
+OC'yi kaldırır, GPU fabrika saatlerine döner.	Supprime l'OC ; le GPU revient aux horloges d'usine.
+Açıksa OC her Windows açılışında ve uykudan dönüşte otomatik uygulanır.	Activé, l'OC est réappliqué à chaque démarrage de Windows et au sortir de veille.
+GPU çekirdek saatine eklenen MHz. Yükseldikçe FPS artar, fazlası çökme yapar.	MHz ajoutés à l'horloge du cœur GPU. Plus = plus de FPS, trop = plantages.
+Ekran kartı belleğine eklenen MHz. Yüksek çözünürlükte FPS'e yardım eder.	MHz ajoutés à la mémoire vidéo. Aide les FPS en haute résolution.
+AI bir hatayla karşılaştı, devam ediyor (	L'IA a rencontré une erreur et continue (
+°C → güç 	°C → puissance réduite à 
+ W kısıldı	 W
+  ·  CPU 	  ·  CPU 
+ ısı	 chaleur
+ · GPU 	 · GPU 
+ arka plan uygulaması verimli modda	 apps d'arrière-plan en mode efficace
+pilde yoğun	charge lourde sur batterie
+orta yük	charge moyenne
+boşta	au repos
+GPU darboğazı	goulot GPU
+CPU darboğazı	goulot CPU
+yoğun iş	charge lourde
+ → Dengeli	 → Équilibré
+Pilde · 	Sur batterie · 
+hafif iş	travail léger
+ → Sessiz	 → Silencieux
+ · ısı yüksek → Performans	 · température élevée → Performances
+) → Performans	) → Performances
+Uzun süre boşta → Sessiz	Longtemps au repos → Silencieux
+) → Dengeli	) → Équilibré
+Oyun profili: 	Profil de jeu : 
+Plan → 	Plan → 
+maks. güç	puissance max
+temel güç	puissance de base
+Sese göre yanar	S'allume au son
+Akışkan renkler	Couleurs fluides
+Parıltı	Scintillement
+Donanım uyumluluğu	Compatibilité matérielle
+Listede seçili oyunu kaldırır.	Supprime le jeu sélectionné de la liste.
+Performans: HP performans modu, GPU tam güç (120 W), agresif CPU boost. Çoğu oyun için.	Performances : mode performances HP, GPU à pleine puissance (120 W), boost CPU agressif. Pour la plupart des jeux.
+Maksimum: iki fan da tam hız (~5800 / 6100 rpm). En serin, en gürültülü.	Maximum : les deux ventilateurs à fond (~5800 / 6100 tr/min). Le plus frais, le plus bruyant.
+Manuel: CPU ve GPU fanını sürgülerle sabit bir hıza ayarla.	Manuel : règle les ventilateurs CPU et GPU à une vitesse fixe avec les curseurs.
+CPU fanının sabit hızı (yüzde ve rpm).	Vitesse fixe du ventilateur CPU (pourcentage et tr/min).
+GPU fanının sabit hızı (yüzde ve rpm).	Vitesse fixe du ventilateur GPU (pourcentage et tr/min).
+Her nokta bir sıcaklıkta fanın yüzde kaç döneceğini belirler. Sarı çizgi şu anki sıcaklık.	Chaque point fixe le pourcentage de rotation du ventilateur à cette température. La ligne jaune est la température actuelle.
+Temel: cTGP ve Dynamic Boost kapalı (~80 W). Daha serin ve sessiz, daha az FPS.	Base : cTGP et Dynamic Boost désactivés (~80 W). Plus frais et silencieux, moins de FPS.
+Dynamic Boost: CPU boştayken gücünü GPU'ya aktarır (~90 W).	Dynamic Boost : transfère au GPU la puissance inutilisée du CPU (~90 W).
+Maksimum: cTGP + Dynamic Boost açık, RTX 4070 120 W'a kadar çeker. En çok FPS.	Maximum : cTGP + Dynamic Boost activés, la RTX 4070 consomme jusqu'à 120 W. Maximum de FPS.
+MSI Afterburner'ı stoka döndürür, kapatır ve açılışta başlamasını engeller (OC çakışmasın).	Remet MSI Afterburner d'origine, le ferme et le retire du démarrage (évite les conflits d'OC).
+Ana renk: Sabit, Nefes, Kalp Atışı ve Flaş efektleri bu rengi kullanır.	Couleur principale : utilisée par Fixe, Respiration, Battement de cœur et Flash.
+İkinci renk: İki Renk efekti ana renk ile bu renk arasında geçiş yapar.	Seconde couleur : l'effet Deux couleurs alterne entre la principale et celle-ci.
+Klavye ışığının parlaklığı.	Luminosité de l'éclairage du clavier.
+Hareketli efektlerin hızı.	Vitesse des effets animés.
+" planını elle kullanmak istersen Akıllı Modu kapatıp bu planı seçebilirim. 	», je peux désactiver le mode intelligent et choisir ce plan. 
+İstediğin zaman alttaki anahtardan AI'yi tekrar açabilirsin.	Tu peux réactiver l'IA à tout moment avec l'interrupteur ci-dessous.
+ (sabit)	 (fixe)
+, CPU sınırı uygulanamadı (SMU 	, limite CPU non appliquée (SMU 
+CPU güç sınırı güncellendi	Limite de puissance CPU mise à jour
+CPU güç sınırı kaldırıldı (HP varsayılanı)	Limite de puissance CPU supprimée (défaut HP)
+uygulanamadı	non appliqué
+NEXUS · 	NEXUS · 
+NEXUS · Windows varsayılanı	NEXUS · Valeurs par défaut de Windows
+ W (adaptörde)	 W (sur secteur)
+ (pilde)	 (sur batterie)
+GPU watt ayarı yalnız NVIDIA ekran kartlarında · bu kartta sürücü kendi yönetir	Watts GPU uniquement sur cartes NVIDIA · sur cette carte, le pilote gère seul
+Intel işlemcide watt sınırı yok · Windows güç planı kullanılıyor	Les processeurs Intel n'ont pas de limite de watts · mode d'alimentation Windows utilisé
+Bu Ryzen ailesinde watt sınırı desteklenmiyor · Windows güç planı kullanılıyor	Cette famille Ryzen ne prend pas en charge la limite de watts · mode d'alimentation Windows utilisé
+PawnIO sürücüsü kurulu değil · kurulum dosyasını yeniden çalıştırın	Pilote PawnIO non installé · relance l'installateur
+CPU güç sınırı kullanılamıyor	Limite de puissance CPU indisponible
+Intel · ölçülemiyor	Intel · non mesurable
+CPU güç sınırı (watt)	Limite de puissance CPU (watts)
+ · tam destek	 · prise en charge complète
+ · deneysel destek	 · prise en charge expérimentale
+CPU sıcaklık / güç ölçümü	Mesure température / puissance CPU
+yalnız sıcaklık (	température seulement (
+bu sistemde okunamıyor	illisible sur ce système
+yalnız Ryzen 7040 / 8040 (Phoenix, Hawk Point)	Ryzen 7040 / 8040 uniquement (Phoenix, Hawk Point)
+Ekran kartı ölçümü	Mesure de la carte graphique
+NVIDIA · sıcaklık, güç, saat, bellek	NVIDIA · température, puissance, horloge, mémoire
+kullanım + bellek (Windows sayaçları)	utilisation + mémoire (compteurs Windows)
+okunamıyor	illisible
+yalnız NVIDIA ekran kartlarında	uniquement sur cartes graphiques NVIDIA
+Fan kontrolü + termal mod	Contrôle des ventilateurs + mode thermique
+HP BIOS · bu modelde kısmi olabilir	BIOS HP · peut être partiel sur ce modèle
+GPU güç modu (cTGP / Dynamic Boost)	Mode de puissance GPU (cTGP / Dynamic Boost)
+HP OMEN / Victus + NVIDIA gerekli	HP OMEN / Victus + NVIDIA requis
+Klavye ışığı (4 bölge RGB)	Éclairage du clavier (RGB 4 zones)
+Pil özellikleri	Fonctions de batterie
+pil + şarj sınırı (HP)	batterie + limite de charge (HP)
+pil modu (şarj sınırı yok)	mode batterie (sans limite de charge)
+pil yok (masaüstü)	pas de batterie (PC fixe)
+Güç planı, AI, oyun modu, ağ, temizlik	Plan d'alimentation, IA, mode jeu, réseau, nettoyage
+tüm bilgisayarlarda	sur tous les ordinateurs
+● tam   ◐ kısmi / yedek yol   ○ bu cihazda yok (kilitli, sistemi etkilemez)	● complet   ◐ partiel / solution de repli   ○ absent sur cet appareil (verrouillé, sans effet sur le système)
+Klavye Işığı	Éclairage du clavier
+açık	activé
+kapalı	désactivé
+Performans	Performances
+Maksimum	Maximum
+GÜNLÜK KULLANIM	USAGE QUOTIDIEN
+AKTİF	ACTIF
+performans	performances
+varsayılan	par défaut
+temel	base
+GPU SICAKLIK	TEMP. GPU
+BIOS yok	pas de BIOS
+normal	normal
+SICAK	CHAUD
+AKILLI MOD (AI)	MODE INTELLIGENT (IA)
+CPU FANI	VENTILATEUR CPU
+GPU FANI	VENTILATEUR GPU
+Otomatik	Automatique
+Manuel	Manuel
+okunamadı	illisible
+Stok	D'origine
+Güvenli	Sûr
+NVAPI yok	Pas de NVAPI
+CPU Sıcaklık	Température CPU
+Kapalı	Désactivé
+CPU GÜÇ	PUISSANCE CPU
+SOĞUTUCU ŞART	REFROIDISSEUR REQUIS
+ÖNERİLEN	RECOMMANDÉ
+Açık mod	Mode clair
+BAĞLANTI	CONNEXION
+Derin boşta	Repos profond
+En çok FPS	Maximum de FPS
+AI YÖNETİYOR	GÉRÉ PAR L'IA
+DENGELİ	ÉQUİLİBRÉ

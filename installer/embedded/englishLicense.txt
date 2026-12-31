@@ -1,0 +1,49 @@
+﻿NEXUS PERFORMANCE CENTER - TERMS OF USE
+=======================================
+
+Please read carefully before installing.
+
+1. WHAT IT DOES
+   NEXUS controls your hardware directly:
+   - Writes fan speed, thermal mode, keyboard light and battery
+     settings through the HP BIOS WMI interface.
+   - On supported AMD Ryzen mobile CPUs, writes power (watt) limits to
+     the CPU's SMU through the PawnIO kernel driver.
+   - Creates, changes and activates Windows power plans.
+   - Optional: NVIDIA GPU overclocking (OC), network (QoS)
+     prioritization, startup apps and cleanup tasks.
+
+2. RISK
+   These settings work at BIOS / hardware level. Wrong or extreme
+   values may cause overheating, instability, data loss or hardware
+   damage. The software is provided "AS IS", without any warranty,
+   express or implied. YOU USE IT ENTIRELY AT YOUR OWN RISK.
+   The developer cannot be held liable for any damage.
+
+3. COMPATIBILITY
+   NEXUS is designed for HP laptops (OMEN / Victus) only. On other
+   brands the fan and keyboard light features stay disabled. CPU
+   power limits are enabled only on known Ryzen mobile families.
+
+4. NO AFFILIATION
+   NEXUS is an independent project. It is not affiliated with,
+   endorsed by or sponsored by HP Inc., OMEN, AMD or NVIDIA. All
+   trademarks belong to their respective owners.
+
+5. PawnIO
+   PawnIO is a separate, signed, open-source driver by namazso and is
+   subject to its own license. If NEXUS installed the driver, it is
+   removed when NEXUS is uninstalled; if it was already there, you
+   are asked.
+
+6. SETTINGS
+   Your settings are stored in %APPDATA%\NEXUS and are kept across
+   updates.
+
+By selecting "I accept the agreement" you confirm that you have read
+these terms and accept the risks.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus

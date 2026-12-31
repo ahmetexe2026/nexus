@@ -1,0 +1,859 @@
+Kontrol Paneli	Panou de control
+Fan & Soğutma	Ventilatoare și răcire
+GPU & Overclock	GPU și overclock
+Klavye ışığı	Lumina tastaturii
+Optimizasyon	Optimizare
+Başlangıç	Pornire
+Ayarlar	Setări
+PERFORMANS MERKEZİ	CENTRU DE PERFORMANȚĂ
+NEXUS Performans Merkezi	NEXUS Centru de performanță
+Başlangıç Uygulamaları	Aplicații la pornire
+Bir mod seç: Windows güç planı + HP BIOS termal modu + GPU gücü birlikte ayarlanır.	Alege un mod: planul de alimentare Windows, modul termic HP BIOS și puterea GPU se setează împreună.
+CANLI DURUM	STARE LIVE
+Telemetri oyun açıkken durur — FPS'e dokunmaz	Telemetria se oprește în joc — fără impact asupra FPS
+AKTİF MOD	MOD ACTIV
+Yönetici yetkisi aktif	Drepturi de administrator active
+HP BIOS bağlı	HP BIOS conectat
+OMEN tuşu: aç / gizle  ·  kapatınca tepside çalışır	Tasta OMEN: afișează / ascunde  ·  după închidere rulează în zona de notificare
+DURUM	STARE
+Hazır	Gata
+Oyun yok	Niciun joc
+Oyunda: 	În joc: 
+Oyun algılama: 	Detectare jocuri: 
+Fan: 	Ventilator: 
+  ·  Oyun alg.: 	  ·  Det. jocuri: 
+AÇIK	PORNIT
+KAPALI	OPRIT
+Sessiz	Silențios
+Dengeli	Echilibrat
+PERFORMANS	PERFORMANȚĂ
+maksimum	maxim
+PİL · SERİN · SESSİZ	BATERIE · RĂCORE · LINIȘTE
+Günlük kullanım	Uz zilnic
+OYUN · İÇERİK	JOCURI · CREAȚIE
+ADAPTÖR TAKILI OLMALI	NECESITĂ ÎNCĂRCĂTOR
+Turbo kapalı, CPU en fazla 15 W, GPU temel güçte. Pil ömrü, serinlik, düşük fan sesi.	Turbo oprit, CPU maxim 15 W, GPU la putere de bază. Autonomie, răcoare, ventilatoare silențioase.
+CPU en fazla 20 W, akıllı boost + Dynamic Boost. Tarayıcı, ofis, video, hafif oyun.	CPU maxim 20 W, boost inteligent + Dynamic Boost. Browser, birou, video, jocuri ușoare.
+CPU en fazla 30 W, HP performans termal modu, GPU tam güç (cTGP + Dynamic Boost).	CPU maxim 30 W, mod termic de performanță HP, GPU la putere maximă (cTGP + Dynamic Boost).
+CPU 15 W · Boost kapalı · GPU temel	CPU 15 W · Boost oprit · GPU bază
+CPU 20 W · EPP 50 · DB açık	CPU 20 W · EPP 50 · DB pornit
+CPU 30 W · BIOS perf · GPU maks	CPU 30 W · BIOS perf. · GPU max.
+, CPU sınırı yok (PawnIO)	, fără limită CPU (PawnIO)
+Her şey tavanda: GPU tam güç, CPU uyanık, fanlar MAX (ayarlanabilir).	Totul la maxim: GPU la putere maximă, CPU mereu activ, ventilatoare MAX (reglabil).
+Boost kapalı · GPU temel	Boost oprit · GPU bază
+Boost · EPP 40 · DB açık	Boost · EPP 40 · DB pornit
+BIOS perf · GPU maks · EPP 15	BIOS perf. · GPU max. · EPP 15
+EPP 0 · Min %100 · Fan MAX	EPP 0 · Min. 100% · Ventilator MAX
+aktif	activ
+UYGULANIYOR	SE APLICĂ
+ modu uygulanıyor…	 : se aplică modul…
+ modu uygulandı	 : mod aplicat
+Windows varsayılanı	Implicit Windows
+  ·  BIOS 	  ·  BIOS 
+VARSAYILAN	IMPLICIT
+, GPU 	, GPU 
+Temel	Bază
+  ·  Uyarı: pilde çalışıyorsun	  ·  Atenție: funcționezi pe baterie
+Hata: 	Eroare: 
+Performans modu uygulandı  ·  BIOS performans, GPU maksimum	Modul Performanță aplicat  ·  BIOS performanță, GPU maxim
+CPU KULLANIM	UTILIZARE CPU
+CPU FREKANS	FRECVENȚĂ CPU
+BELLEK	MEMORIE
+FANLAR	VENTILATOARE
+GPU KULLANIM	UTILIZARE GPU
+GPU Sıcaklık	Temperatură GPU
+GPU GÜÇ	PUTERE GPU
+GPU SAAT	FRECVENȚĂ GPU
+ iş parçacığı	 fire de execuție
+taban 	bază 
+en hızlı çekirdek · ort. 	cel mai rapid nucleu · medie 
+Uykuda	În repaus
+pil tasarrufu	economisire baterie
+NVML yok	fără NVML
+BIOS YOK	FĂRĂ BIOS
+Normal	Normal
+ılık	călduț
+sıcak	fierbinte
+bellek 	memorie 
+Adaptör  ·  %	Încărcător  ·  %
+Pilde  ·  %	Baterie  ·  %
+Akıllı Mod (AI)	Mod inteligent (AI)
+Kapalı — modu sen seçiyorsun	Oprit — alegi tu modul
+İzleniyor… (birkaç saniye içinde karar verir)	Se observă… (decide în câteva secunde)
+İzleniyor: 	Se observă: 
+ (bu panel)	 (acest panou)
+Akıllı Mod açık: mod ve fanlar otomatik yönetilecek	Mod inteligent pornit: modul și ventilatoarele sunt gestionate automat
+Akıllı Mod kapalı	Mod inteligent oprit
+Oyun: 	Joc: 
+ (tam ekran)	 (ecran complet)
+ → Maksimum	 → Maxim
+ → Performans	 → Performanță
+Pilde oyun: 	Joc pe baterie: 
+Pilde yoğun iş → Dengeli	Sarcină mare pe baterie → Echilibrat
+Pilde → Sessiz (pil tasarrufu)	Pe baterie → Silențios (economisire)
+ → Sessiz (pil koruma)	 → Silențios (protecția bateriei)
+Pil %	Baterie %
+Öğrenilen: 	Învățat: 
+Yoğun iş (CPU %	Sarcină mare (CPU %
+Boşta → Dengeli	Inactiv → Echilibrat
+  ·  ısı koruması: fanlar MAX	  ·  protecție termică: ventilatoare MAX
+GPU maks. güç	GPU putere max.
+GPU Dynamic Boost	GPU Dynamic Boost
+GPU temel güç	GPU putere de bază
+AI öğrendi: 	AI a învățat: 
+ (bu uygulamaya dönünce otomatik)	 (automat la revenirea în această aplicație)
+AI yönetiyor · 	AI gestionează · 
+Ön plandaki uygulamayı, tam ekranı, CPU/GPU yükünü, sıcaklığı ve pili izler; modu ve fanları kendisi seçer. Elle seçtiğin modu uygulamaya göre öğrenir.	Urmărește aplicația din prim-plan, ecranul complet, sarcina CPU/GPU, temperatura și bateria și alege singur modul și ventilatoarele. Învață pentru fiecare aplicație modul ales manual.
+HP BIOS üzerinden doğrudan fan kontrolü. Ayarlar 60 sn'de bir tazelenir (BIOS 120 sn'de geri alır).	Control direct al ventilatoarelor prin HP BIOS. Setările se reînnoiesc la fiecare 60 s (BIOS-ul le anulează după 120 s).
+CPU fanı	Ventilator CPU
+GPU fanı	Ventilator GPU
+FAN MODU	MOD VENTILATOARE
+maks ~	max. ~
+HP BIOS fan kontrolü hazır	Controlul ventilatoarelor HP BIOS este gata
+HP BIOS erişimi yok	Fără acces la HP BIOS
+BIOS kontrol ediliyor…	Se verifică BIOS-ul…
+HP BIOS fan kontrolü kullanılamıyor	Controlul ventilatoarelor HP BIOS indisponibil
+otomatik	automat
+manuel	manual
+Akıllı Eğri	Curbă inteligentă
+eğri	curbă
+BIOS eğrisi · fanlar durmaz	Curba BIOS · ventilatoarele nu se opresc
+uykuda (pil tasarrufu)	în repaus (economisire baterie)
+GPU uykuda	GPU în repaus
+Fanlar HP BIOS'un kendi eğrisiyle çalışır. HP'nin eğrisi düşük sıcaklıkta fanları tamamen durduruyor; NEXUS bunu engeller: fanlar durursa en düşük kademede (~1800 / 2100 rpm) döndürür, 65°C üstünde kontrolü tekrar BIOS'a bırakır.\n\n	Ventilatoarele urmează curba HP BIOS. Curba HP le oprește complet la temperatură scăzută; NEXUS împiedică asta: dacă se opresc, le rotește pe treapta cea mai joasă (~1800 / 2100 rpm), iar peste 65°C redă controlul BIOS-ului.\n\n
+Fanlar BIOS otomatik kontrolünde (durma engelli)	Ventilatoare în automatul BIOS (fără oprire)
+Tüm fanlar tam hız ~5500 rpm	Toate ventilatoarele la maxim ~5500 rpm
+CPU / GPU fanını sabit hıza al	Turație fixă pentru ventilatorul CPU / GPU
+Sıcaklığa göre senin eğrin	Propria ta curbă după temperatură
+MANUEL HIZ	TURAȚIE MANUALĂ
+İkisini eşitle	Egalează-le
+Fanlar HP BIOS'un kendi eğrisiyle çalışır (fabrika davranışı).\n\n	Ventilatoarele urmează curba HP BIOS (comportament din fabrică).\n\n
+İpucu: Performans/Maksimum modda BIOS zaten daha agresif soğutur. Oyunda sıcaklık 85°C üstüne çıkıyorsa 	Sfat: în Performanță/Maxim BIOS-ul răcește deja mai puternic. Dacă în joc temperatura trece de 85°C, 
+"Akıllı Eğri" veya "Maksimum" kullan; GPU daha uzun süre yüksek boost'ta kalır = daha stabil FPS.	folosește „Curbă inteligentă" sau „Maxim"; GPU-ul păstrează boost-ul mare mai mult timp = FPS mai stabil.
+Tüm fanlar tam hızda (yaklaşık 5500 rpm). En serin ve en gürültülü ayar.\n\n	Toate ventilatoarele la maxim (aprox. 5500 rpm). Cea mai rece și cea mai zgomotoasă setare.\n\n
+Uzun oyun oturumlarında GPU/CPU'nun ısıdan dolayı hız düşürmesini (throttling) en aza indirir.\n	Reduce la minimum scăderea frecvenței din cauza căldurii (throttling) la GPU/CPU în sesiuni lungi.\n
+Uygulama kapanınca fanlar otomatik olarak BIOS kontrolüne geri döner.	La închiderea aplicației ventilatoarele revin automat la controlul BIOS-ului.
+Maksimum mod aktif → fanlar şu an MAX (Ayarlar'dan değiştirilebilir)	Mod Maxim activ → ventilatoarele acum la MAX (se schimbă din Setări)
+Fanlar BIOS otomatik kontrolünde	Ventilatoare în automatul BIOS
+Fanlar MAKSİMUM	Ventilatoare la MAXIM
+ (pilde: manuel tam hız)	 (pe baterie: maxim manual)
+Hedef: CPU 	Țintă: CPU 
+Fanlar: Maksimum	Ventilatoare: Maxim
+Fanlar: Otomatik	Ventilatoare: Automat
+RTX 4070 güç limiti (HP BIOS) ve saat ofsetleri (NVIDIA NVAPI). Afterburner gerekmez.	Limita de putere a RTX 4070 (HP BIOS) și decalaje de frecvență (NVIDIA NVAPI). Nu e nevoie de Afterburner.
+GPU GÜÇ LİMİTİ (TGP)	LIMITĂ DE PUTERE GPU (TGP)
+cTGP = HP'nin özel güç sınırı, Dynamic Boost = CPU'dan GPU'ya güç aktarımı. İkisi açıkken RTX 4070 en yüksek watt'ı çeker = en çok FPS. Modlar bunu otomatik ayarlar, burada elle değiştirebilirsin.	cTGP = limita de putere proprie HP, Dynamic Boost = transfer de putere de la CPU la GPU. Cu ambele pornite RTX 4070 consumă cei mai mulți wați = cele mai multe FPS. Modurile le setează automat; aici le poți schimba manual.
+cTGP kapalı · DB kapalı	cTGP oprit · DB oprit
+cTGP kapalı · DB açık	cTGP oprit · DB pornit
+cTGP açık · DB açık	cTGP pornit · DB pornit
+Şu an: 	Acum: 
+OKUNAMADI	NU SE POATE CITI
+OVERCLOCK (P0 SAAT OFSETİ)	OVERCLOCK (DECALAJ DE FRECVENȚĂ P0)
+Önce "Güvenli" ile başla, oyunda çökme/artefakt yoksa artır. Ofsetler yeniden başlatınca sıfırlanır; "açılışta uygula" açıksa uygulama tekrar uygular.	Începe cu „Sigur" și crește dacă în joc nu apar blocări sau artefacte. Decalajele se resetează la repornire; dacă „Aplică la pornire" e activ, aplicația le reaplică.
+Çekirdek saati	Frecvență nucleu
+Bellek saati	Frecvență memorie
+STOK	ORIGINAL
+GÜVENLİ	SIGUR
+Agresif	Agresiv
+Uygula	Aplică
+Sıfırla	Resetează
+Açılışta uygula	Aplică la pornire
+Şu an: çekirdek 	Acum: nucleu 
+ · bellek 	 · memorie 
+NVAPI hazır · OC yapılabilir	NVAPI gata · overclock posibil
+NVAPI kontrol ediliyor…	Se verifică NVAPI…
+NVAPI okunamadı	NVAPI nu s-a putut citi
+NVAPI YOK	FĂRĂ NVAPI
+MSI AFTERBURNER ÇAKIŞMASI	CONFLICT CU MSI AFTERBURNER
+Devre dışı bırak	Dezactivează
+Afterburner yüklü değil, çakışma yok.	Afterburner nu este instalat, niciun conflict.
+Afterburner ÇALIŞIYOR	Afterburner RULEAZĂ
+Afterburner kapalı	Afterburner închis
+, Windows açılışında başlıyor	, pornește cu Windows
+. Açılışta GPU'ya 	. La pornire aplică pe GPU un OC de 
+ OC uyguluyor.	 .
+ Kendi eğrisi bu uygulamanın OC'sinin üstüne eklenir; ikisini aynı anda kullanma.	 Curba lui se adaugă peste OC-ul acestei aplicații; nu le folosi pe amândouă deodată.
+Afterburner stoka döndürülüp kapatılacak ve Windows açılışında başlamayacak. OC artık bu uygulamadan yapılacak. Devam?	Afterburner va reveni la setările originale, se va închide și nu va mai porni cu Windows. OC-ul se face de acum din această aplicație. Continui?
+Afterburner devre dışı bırakıldı	Afterburner dezactivat
+OC uygulandı: çekirdek 	OC aplicat: nucleu 
+ / bellek 	 / memorie 
+OC uygulanamadı: 	OC-ul nu a putut fi aplicat: 
+GPU güç limiti güncellendi (sonraki mod seçimine kadar geçerli)	Limita de putere GPU actualizată (valabilă până la următoarea alegere de mod)
+GPU güç limiti ayarlanamadı (kod 	Limita de putere GPU nu a putut fi setată (cod 
+Victus 16 tek bölge RGB, doğrudan HP BIOS üzerinden. Oyunda efekt durur, takılma olmaz.	Victus 16 RGB cu o singură zonă, direct prin HP BIOS. Efectele se opresc în joc, fără sacadări.
+ÖNİZLEME  ·  Victus tek bölge RGB (tüm klavye aynı renkte yanar)	PREVIZUALIZARE  ·  Victus RGB cu o singură zonă (toată tastatura luminează într-o culoare)
+Sabit	Static
+Renk 1	Culoare 1
+Nefes	Respirație
+Söner / yanar	Se stinge / se aprinde
+Kalp Atışı	Bătăi de inimă
+Tuk-tuk nabız	Puls dublu
+Flaş	Bliț
+Hızlı çakma	Clipire rapidă
+İki Renk	Două culori
+Renk 1 ↔ Renk 2	Culoare 1 ↔ Culoare 2
+Renk Döngüsü	Ciclu de culori
+Gökkuşağı	Curcubeu
+Ateş	Foc
+Titreyen alev	Flacără pâlpâitoare
+Mum	Lumânare
+Sıcak titreşim	Pâlpâire caldă
+Okyanus	Ocean
+Mavi dalgalar	Valuri albastre
+Polis	Poliție
+Kırmızı / mavi	Roșu / albastru
+CPU SICAKLIK	TEMP. CPU
+Yeşil → kırmızı	Verde → roșu
+Işık kapalı	Lumină oprită
+RENK	CULOARE
+Renk 1  (ana)	Culoare 1  (principală)
+Renk 2  (İki Renk efekti)	Culoare 2  (efect Două culori)
+Özel renk…	Culoare personalizată…
+OMEN teması	Temă OMEN
+Parlaklık	Luminozitate
+Efekt hızı	Viteza efectului
+yavaş	lent
+orta	mediu
+hızlı	rapid
+Oyunda efekti durdur	Oprește efectul în joc
+Oyun algılanınca efekt yazmayı bırakır, klavye sabit renkte kalır. Takılmayı önler, açık kalması önerilir.	La detectarea unui joc nu mai scrie efecte, iar tastatura rămâne într-o culoare fixă. Previne sacadările; se recomandă activarea.
+OMEN LIGHT STUDIO	OMEN LIGHT STUDIO
+Light Studio'yu kaldır	Elimină Light Studio
+Şu an klavyeyi Light Studio yönetiyor. Bir efekt veya renk seçince bu uygulama devralır.	Acum tastatura este gestionată de Light Studio. Alegând un efect sau o culoare, preia controlul această aplicație.
+Yüklü. Bu uygulama klavyeyi yönettiği için Light Studio durduruldu; kaldırırsan açılışta tekrar başlamaz.	Instalat. Deoarece această aplicație gestionează tastatura, Light Studio a fost oprit; dacă îl elimini, nu va mai porni cu Windows.
+OMEN Light Studio kaldırılacak; klavye ışığı artık bu uygulamadan yönetilecek (efektler dahil). Microsoft Store'dan tekrar kurulabilir. Devam edilsin mi?	OMEN Light Studio va fi eliminat; iluminarea tastaturii (inclusiv efectele) va fi gestionată de această aplicație. Se poate reinstala din Microsoft Store. Continui?
+OMEN Light Studio kaldırıldı, klavye ışığı bu uygulamada	OMEN Light Studio eliminat, iluminarea tastaturii în această aplicație
+Klavye ışığına erişilemiyor (HP BIOS)	Fără acces la iluminarea tastaturii (HP BIOS)
+Klavye ışığı: HP BIOS erişimi yok	Iluminare tastatură: fără acces la HP BIOS
+Bilgisayarın tüm FPS'i etkileyen ayarları. Tek tıkla uygulanır, hepsi geri alınabilir.	Toate setările PC-ului care influențează FPS. Se aplică dintr-un clic, toate reversibile.
+Yenile	Reîmprospătează
+KONTROL…	SE VERIFICĂ…
+ÇALIŞIYOR	RULEAZĂ
+Uygulandı: 	Aplicat: 
+Başarısız: 	Eșuat: 
+HATA	EROARE
+OMEN Gaming Hub'ı kaldır (bu uygulama yerine geçer)	Elimină OMEN Gaming Hub (această aplicație îl înlocuiește)
+OGH, arka plan servisi ve oyun içi katmanı (OMEN Overlay) FPS yer, aynı BIOS'u kullandığı için fan ayarlarıyla çakışır. Uygulama, servis ve görevler kaldırılır.	OGH, serviciul său din fundal și suprapunerea din joc (OMEN Overlay) consumă FPS și intră în conflict cu setările ventilatoarelor pentru că folosesc același BIOS. Aplicația, serviciul și sarcinile sunt eliminate.
+OMEN Gaming Hub kaldırılacak; HP Omen HSA servisi devre dışı kalacak ve OMEN Overlay görevleri silinecek.\n\nFan, performans modu, GPU gücü ve OMEN tuşu bu uygulamadan yönetilecek. İstersen Microsoft Store'dan tekrar kurabilirsin.\n\nDevam edilsin mi?	OMEN Gaming Hub va fi eliminat; serviciul HP Omen HSA va fi dezactivat, iar sarcinile OMEN Overlay șterse.\n\nVentilatoarele, modul de performanță, puterea GPU și tasta OMEN vor fi gestionate de această aplicație. Îl poți reinstala din Microsoft Store.\n\nContinui?
+YÜKLÜ	INSTALAT
+SERVİS AÇIK	SERVICIU ACTIV
+Kaldır	Elimină
+KALDIRILDI	ELIMINAT
+Geri yükle	Restaurează
+NVIDIA genel 3D ayarları (en yüksek FPS)	Setări 3D globale NVIDIA (FPS maxim)
+NVIDIA App / Denetim Masası genel profili: güç yönetimi maksimum performans, düşük gecikme açık, doku filtreleme yüksek performans, V-Sync kapalı, FPS sınırı yok, gölgelendirici önbelleği sınırsız.	Profil global NVIDIA App / Panou de control: gestionarea energiei performanță maximă, latență scăzută pornită, filtrare texturi performanță înaltă, V-Sync oprit, fără limită FPS, cache shader nelimitat.
+OPTİMUM 	OPTIM 
+ AYARLI	 SETAT
+Varsayılana dön	Revino la implicit
+Ekran yenileme hızı	Rata de reîmprospătare
+Oyunda en yüksek Hz (240), pilde / günlük kullanımda 60 Hz pil ömrünü uzatır. Tek tıkla ikisi arasında geçiş yapar.	Hz maxim (240) în joc, 60 Hz pe baterie / zilnic pentru autonomie. Comută dintr-un clic.
+ Hz · EN YÜKSEK	 Hz · MAXIM
+60 Hz yap	Setează 60 Hz
+ Hz yap	 Hz: aplică
+GPU modu: Discrete (MUX)	Mod GPU: dedicat (MUX)
+Ekranı doğrudan RTX 4070'e bağlar; Radeon üzerinden kopyalama olmaz, CS2 gibi oyunlarda FPS artar ve gecikme düşer. Pil ömrü kısalır. Yeniden başlatma gerekir.	Conectează ecranul direct la RTX 4070; fără copiere prin Radeon, în jocuri ca CS2 FPS crește și latența scade. Autonomie mai mică. Necesită repornire.
+GPU modu değiştirilecek. Değişiklik yeniden başlattıktan sonra geçerli olur. Devam edilsin mi?	Modul GPU va fi schimbat. Schimbarea se aplică după repornire. Continui?
+DESTEKLENMİYOR	NESUPORTAT
+Hibrite dön	Revino la hibrid
+Discrete yap	Treci la dedicat
+HİBRİT	HIBRID
+CS2 → RTX 4070 (yüksek performanslı GPU)	CS2 → RTX 4070 (GPU de înaltă performanță)
+Windows Grafik ayarında cs2.exe'yi NVIDIA GPU'ya sabitler; dahili Radeon'da çalışıp FPS düşmesini önler.	Fixează cs2.exe pe GPU-ul NVIDIA în setările grafice Windows; previne scăderile de FPS când rulează pe Radeon integrat.
+CS2 BULUNAMADI	CS2 NEGĂSIT
+ÖNERİLİR	RECOMANDAT
+Geri al	Anulează
+CS2 için Windows güç kısıtlamasını kapat	Dezactivează limitarea energiei Windows pentru CS2
+CS2'nin EcoQoS ile yavaşlatılmasını engeller (powercfg /powerthrottling).	Împiedică încetinirea CS2 de către EcoQoS (powercfg /powerthrottling).
+Xbox arka plan kaydını kapat (Game DVR)	Dezactivează înregistrarea Xbox în fundal (Game DVR)
+Oyun sırasında sürekli arka planda video kaydını kapatır. FPS ve kare süresi tutarlılığını artırır.	Oprește înregistrarea video continuă în fundal în timpul jocului. Îmbunătățește FPS și constanța cadrelor.
+Geri aç	Repornește
+Kapat	Oprește
+Aç	Pornește
+Windows Oyun Modu	Modul de joc Windows
+Oyun açıkken arka plan güncellemelerini ve bildirimleri kısar. Açık kalması önerilir.	Reduce actualizările și notificările din fundal în joc. Se recomandă activarea.
+Donanım hızlandırmalı GPU zamanlama (HAGS)	Programare GPU accelerată hardware (HAGS)
+Kare gecikmesini azaltır, DLSS Frame Generation için gerekli. Yeniden başlatma gerekir.	Reduce latența cadrelor, necesar pentru DLSS Frame Generation. Necesită repornire.
+Fare ivmesi (CS2 nişan tutarlılığı)	Accelerarea mouse-ului (constanța țintirii în CS2)
+"İşaretçi hassasiyetini artır" kapalıyken fare hareketi 1:1 olur; nişan kas hafızası tutarlı kalır.	Cu „Îmbunătățește precizia indicatorului" oprit, mișcarea mouse-ului e 1:1; memoria musculară a țintirii rămâne constantă.
+Bellek Bütünlüğü (VBS / HVCI)	Integritatea memoriei (VBS / HVCI)
+Açıkken oyunlarda %5-10 FPS kaybı olabilir. Bir güvenlik özelliğidir: kapatıp kapatmamak senin kararın. Windows Güvenliği'nde açılır.	Activată poate costa 5-10% FPS. Este o funcție de securitate: decizia de a o opri îți aparține. Se deschide în Securitate Windows.
+Ayarı aç	Deschide setarea
+MSI Afterburner açılış OC'si	OC la pornire din MSI Afterburner
+Afterburner Windows açılışında GPU'ya OC uyguluyorsa bu uygulamanın OC'siyle çakışır. GPU sayfasından devre dışı bırakabilirsin.	Dacă Afterburner aplică OC pe GPU la pornirea Windows, intră în conflict cu OC-ul acestei aplicații. Îl poți dezactiva din pagina GPU.
+YÜKLÜ DEĞİL	NEINSTALAT
+Stoka döndür	Revino la original
+GPU saat kilidini sıfırla	Resetează blocarea frecvenței GPU
+nvidia-smi ile konmuş saat kilitlerini kaldırır; RTX 4070 tekrar serbest boost yapar.	Elimină blocările de frecvență setate cu nvidia-smi; RTX 4070 face din nou boost liber.
+ARAÇ	INSTRUMENT
+Eski VictusMiniControl kalıntılarını temizle	Curăță resturile vechiului VictusMiniControl
+Eski başlangıç görevini ve eski güç planlarını siler, Dengeli planın bozulmuş değerlerini düzeltir.	Șterge vechea sarcină de pornire și vechile planuri de alimentare, corectează valorile deteriorate ale planului Echilibrat.
+BULUNDU	GĂSIT
+Temizle	Curăță
+TEMİZ	CURAT
+Windows güç planlarını fabrikaya döndür	Readu planurile de alimentare Windows la setările din fabrică
+Tüm güç planlarını Windows varsayılanına sıfırlar. Bir mod seçince uygulama planlarını yeniden oluşturur.	Resetează toate planurile la cele implicite Windows. La alegerea unui mod aplicația își recreează planurile.
+Tüm Windows güç planları fabrika ayarlarına dönecek. Devam edilsin mi?	Toate planurile de alimentare Windows vor reveni la setările din fabrică. Continui?
+Fabrikaya dön	Setări din fabrică
+Windows açılışında çalışan programlar. Kapatılanlar RAM ve CPU'yu oyuna bırakır.	Programe care pornesc cu Windows. Cele dezactivate lasă RAM și CPU pentru jocuri.
+gerekli	necesar
+oyunda gereksiz	inutil în joc
+ açılışta başlayacak	 va porni cu Windows
+ artık açılışta başlamayacak	 nu va mai porni cu Windows
+Otomasyon, OMEN tuşu ve başlangıç seçenekleri.	Automatizare, tasta OMEN și opțiuni de pornire.
+ARAYÜZ TEMASI	TEMA INTERFEȚEI
+DİL / LANGUAGE	LIMBĂ / LANGUAGE
+Ghost Kırmızı	Roșu fantomatic
+Neon Mavi	Albastru neon
+Mor Gece	Noapte violetă
+Zümrüt	Smarald
+Gün Batımı	Apus
+Sakura	Sakura
+Siyah Beyaz	Alb-negru
+Siyah	Negru
+Beyaz	Alb
+Altın	Auriu
+Windows açılışında başlat	Pornește cu Windows
+Oturum açılınca tepside, yönetici olarak sessizce başlar (pilde de). OMEN tuşu için gerekli.	La autentificare pornește discret în zona de notificare ca administrator (și pe baterie). Necesar pentru tasta OMEN.
+OMEN tuşu bu uygulamayı açsın	Tasta OMEN deschide această aplicație
+Klavyedeki OMEN tuşu paneli açar / gizler. OMEN Gaming Hub'ı kaldırırsan yalnızca bu uygulama açılır.	Tasta OMEN afișează / ascunde panoul. Dacă elimini OMEN Gaming Hub, se deschide doar această aplicație.
+Oyun açılınca otomatik MAKSİMUM	MAXIM automat la pornirea unui joc
+Listeden bir oyun algılanınca (adaptör takılıysa) Maksimum moda geçer, oyun kapanınca önceki moda döner.	La detectarea unui joc din listă (cu încărcător) trece în modul Maxim și revine la modul anterior la închiderea jocului.
+Maksimum modunda fanlar MAX	Ventilatoare MAX în modul Maxim
+Maksimum moddayken fanlar tam hızda döner (en serin, en stabil boost). Kapalıysa Fan sayfasındaki mod kullanılır.	În modul Maxim ventilatoarele merg la turație maximă (cel mai rece, cel mai stabil boost). Dacă e oprit, se folosește modul din pagina ventilatoarelor.
+CPU watt sınırı (Sessiz 15 W · Dengeli 20 W · Performans 30 W)	Limită wați CPU (Silențios 15 W · Echilibrat 20 W · Performanță 30 W)
+CPU Güç	Putere CPU
+ÇALIŞMA ŞEKLİ	MOD DE FUNCȚIONARE
+Plana göre	Conform planului
+Sabit watt	Wați ficși
+AI yönetsin	Gestionat de AI
+Sessiz 15 · Dengeli 20 · Performans 30 W	Silențios 15 · Echilibrat 20 · Performanță 30 W
+Seçtiğin watt tüm modlarda	Wații tăi în toate modurile
+Yüke ve sıcaklığa göre otomatik	Automat după sarcină și temperatură
+WATT SEÇ	ALEGE WAȚII
+MOD PLANI	PLANUL MODURILOR
+Plana dön	Revino la plan
+Soğutucu şart	Necesită răcire
+Ölçülüyor…	Se măsoară…
+Rastgele	Aleatoriu
+Lav	Lavă
+Kuzey Işığı	Aurora boreală
+Neon	Neon
+Fırtına	Furtună
+Matrix	Matrix
+CPU Yükü	Sarcină CPU
+Yeni renk geçişi	Tranziție nouă de culoare
+Akan kızıl	Purpuriu curgător
+Turuncu → mor	Portocaliu → violet
+Yeşil ↔ mor	Verde ↔ violet
+Camgöbeği / pembe	Cyan / roz
+Şimşek çakar	Fulgere
+Yeşil kod	Cod verde
+Yüke göre nabız	Puls după sarcină
+AI: pilde ekranı 60 Hz yap	AI: ecran la 60 Hz pe baterie
+ortalama 	medie 
+sabit 	fix 
+ · maks 	 · max. 
+sınır 	limită 
+Yalnızca Akıllı Mod açıkken çalışır. Kullanmak için önce Kontrol Paneli'nden Akıllı Modu aç.	Funcționează doar cu modul inteligent pornit. Pornește-l întâi din panoul de control.
+Akıllı Mod şu an direksiyonda	Modul inteligent este la volan
+Akıllı Modu kapat ve seç	Oprește modul inteligent și alege
+önerilen	recomandat
+· rapor için tıkla	· clic pentru raport
+AI Raporu	Raport AI
+Tam ekran	Ecran complet
+Pencere	Fereastră
+Oyun & Performans	Jocuri și performanță
+İnternet Boost	Boost internet
+Alan Boşaltma	Eliberează spațiu
+Temalar	Teme
+CPU & GPU Güç	Putere CPU și GPU
+DİL	LIMBĂ
+Koyu mod	Mod întunecat
+açık mod	mod luminos
+KOYU TEMALAR	TEME ÎNTUNECATE
+AÇIK TEMALAR	TEME LUMINOASE
+GÖRÜNÜM MODU	MOD DE AFIȘARE
+Evet	Da
+Hayır	Nu
+Tamam	OK
+Vazgeç	Anulează
+Sistem	Sistem
+Ağ	Rețea
+Kontroller	Comenzi
+Açılış animasyonu	Animație de pornire
+Animasyon sesleri	Sunete de animație
+Kapanış animasyonu	Animație de închidere
+Açılış ve kapanış animasyonlarına eşlik eden sinematik sesler (darbeler, yıldırım, kül). Kapalıysa animasyonlar sessiz oynar.	Sunete cinematografice pentru animațiile de deschidere și închidere (impacturi, fulger, cenușă). Oprit: animațiile rulează fără sunet.
+Pencereyi kapatınca yıldırım düşer, pencere yanıp kül olarak savrulur (yaklaşık 2 sn).	La închiderea ferestrei cade un fulger, fereastra arde și se risipește în cenușă (aprox. 2 s).
+Açılış sesi	Sunet de pornire
+Animasyona eşlik eden sinematik ses (darbeler, yıldırım, akor). Kapalıysa animasyon sessiz oynar.	Sunet cinematografic pentru animație (impacturi, fulger, acord). Oprit: animația rulează fără sunet.
+AI KİLİTLİ	AI BLOCAT
+AI SEÇTİ	ALES DE AI
+AI KAPALI	AI OPRIT
+AI: arka plan uygulamalarını verimli çalıştır	AI: rulează eficient aplicațiile din fundal
+Uygulama açılırken 7 saniyelik NEXUS giriş animasyonu (tıkla / tuşa bas: geç). Tepside başlarken gösterilmez.	Intro NEXUS de 7 secunde la deschiderea aplicației (clic / tastă: sari). Nu apare la pornirea în zona de notificare.
+Ön planda olmayan uygulamalar Windows Verimlilik moduna (EcoQoS) alınır. İndirme / disk işi yapanlara, oyunlara ve sisteme dokunulmaz.	Aplicațiile care nu sunt în prim-plan trec în modul de eficiență Windows (EcoQoS). Descărcările / lucrul cu discul, jocurile și sistemul nu sunt atinse.
+Akıllı Mod açıkken pile geçince (oyun yoksa) ekranı 60 Hz'e alır, adaptör takılınca en yüksek Hz'e döner. Pil ömrünü belirgin uzatır.	Cu modul inteligent pornit, la trecerea pe baterie (fără joc) ecranul trece la 60 Hz, iar cu încărcătorul revine la Hz maxim. Prelungește vizibil autonomia.
+Her mod kendi watt'ı	Fiecare mod cu wații lui
+Yüke ve ısıya göre, en verimli	După sarcină și căldură, cel mai eficient
+Zorla tam hız (sabit watt seçiliyken)	Forțează viteza maximă (cu wați ficși)
+Oyun açılınca profili otomatik uygula	Aplică profilul la pornirea unui joc
+Oyun ekle…	Adaugă joc…
+SON OYUN OTURUMU	ULTIMA SESIUNE DE JOC
+BOOST MODU	MOD BOOST
+Özelleştir	Personalizează
+Öncelik	Prioritate
+Sınırla	Limitează
+İNDİRME	DESCĂRCARE
+YÜKLEME	ÎNCĂRCARE
+GECİKME	LATENȚĂ
+SİNYAL	SEMNAL
+Bağlantı	Conexiune
+TEMİZLENEBİLECEKLER	SE POATE CURĂȚA
+Seçilenleri temizle	Curăță selecția
+Yeniden tara	Scanează din nou
+Windows Disk Temizleme	Curățare disc Windows
+EFEKTLER  ·  ilk satır en iyileri	EFECTE  ·  primul rând conține cele mai bune
+Müzik	Muzică
+Ekran Rengi	Culoarea ecranului
+Plazma	Plasmă
+Gökkuşağı Nefes	Respirație curcubeu
+Yıldızlar	Stele
+EKRAN BELLEĞİ	MEMORIE VIDEO
+CPU GÜCÜ (WATT)	PUTERE CPU (WAȚI)
+EKRAN KARTI HIZ AŞIRTMA	OVERCLOCK PLACĂ VIDEO
+HIZLI İŞLEMLER	ACȚIUNI RAPIDE
+Serin ve sessiz	Răcoros și silențios
+Oyun ve iş	Joc și muncă
+En yüksek güç	Putere maximă
+Shift+F2 / Esc ile kapat	Închide cu Shift+F2 / Esc
+OTURUM İSTATİSTİKLERİ	STATISTICI SESIUNE
+EN ÇOK BELLEK KULLANANLAR	CEL MAI MARE CONSUM DE MEMORIE
+SİSTEM DURUMU	STAREA SISTEMULUI
+SÜRÜCÜLER	UNITĂȚI
+Belleği boşalt	Eliberează memoria
+BAĞLANTI AYRINTILARI	DETALII CONEXIUNE
+Akıllı Modu aç	Pornește modul inteligent
+Akıllı Modu kapat	Oprește modul inteligent
+Klavye ışığı aç / kapa	Pornește / oprește lumina tastaturii
+Ekran 60 / en yüksek Hz	Ecran 60 / Hz maxim
+Ryzen SMU üzerinden işlemcinin çekebileceği gücü ve sıcaklığı (75 / 85 / 90°C) sınırlar; HP geri alırsa 3 sn'de bir yeniden uygular. Maksimum modda sınır yoktur.	Limitează prin Ryzen SMU puterea și temperatura (75 / 85 / 90°C) procesorului; dacă HP o anulează, o reaplică la fiecare 3 s. În modul Maxim nu există limită.
+Oyunda OMEN Light Studio'yu duraklat	Pune pe pauză OMEN Light Studio în joc
+Oyun açılınca klavye ışığı uygulaması durur (klavye son rengini korur, takılma yapmaz); oyun kapanınca efektler geri gelir.	La pornirea unui joc aplicația de iluminare se oprește (tastatura păstrează ultima culoare, fără sacadări); după joc efectele revin.
+Oyun sırasında GPU OC	OC GPU în timpul jocului
+Oyun algılanınca GPU sayfasındaki OC değerleri uygulanır, oyun kapanınca stoka döner.	La detectarea unui joc se aplică valorile OC din pagina GPU, după joc se revine la original.
+Adaptör çıkınca otomatik SESSİZ	SILENȚIOS automat la scoaterea încărcătorului
+Pile geçince Sessiz moda, adaptör takılınca önceki moda döner.	Pe baterie trece în modul Silențios, la conectarea încărcătorului revine la modul anterior.
+Canlı telemetri	Telemetrie live
+Panel açıkken CPU/GPU/fan değerlerini gösterir. Oyun sırasında ve pencere gizliyken zaten durur.	Afișează valorile CPU/GPU/ventilatoare cu panoul deschis. Se oprește oricum în joc și cu fereastra ascunsă.
+Windows açılışında başlatma etkin	Pornirea cu Windows activată
+Windows açılışında başlatma kapatıldı	Pornirea cu Windows dezactivată
+Başlangıç görevi ayarlanamadı	Sarcina de pornire nu a putut fi setată
+PİL SAĞLIĞI	SĂNĂTATEA BATERIEI
+Pil sağlığı ölçülüyor…	Se măsoară sănătatea bateriei…
+Pil sağlığı: %	Sănătatea bateriei: %
+ (fabrika kapasitesine göre)	 (față de capacitatea din fabrică)
+Pil sağlığı okunamadı	Sănătatea bateriei nu a putut fi citită
+HP Adaptive Battery Extender	HP Adaptive Battery Extender
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar (BIOS ayarı).	Dacă încărcătorul rămâne conectat mult timp, HP limitează singur încărcarea la ~80% (setare BIOS).
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar · durum: 	Dacă încărcătorul rămâne conectat mult timp, HP limitează singur încărcarea la ~80% · stare: 
+AKTİF (sınırlıyor)	ACTIV (limitează)
+beklemede	în așteptare
+BIOS ayarı okunamadı.	Setarea BIOS nu a putut fi citită.
+ (yeniden başlatınca kesinleşir)	 (se confirmă la repornire)
+açıldı	activat
+kapatıldı	dezactivat
+BIOS ayarı değiştirilemedi (kod 	Setarea BIOS nu a putut fi schimbată (cod 
+Şarj uyarısı: pil bu seviyeye gelince haber ver	Alertă de încărcare: anunță când bateria ajunge la acest nivel
+Uyarı kapalı.	Alertă oprită.
+Pilde çalışıyor (%	Funcționează pe baterie (%
+ — uyarı seviyesi (%	 — nivelul de alertă (%
+) aşıldı: adaptörü çıkarabilirsin.	) depășit: poți scoate încărcătorul.
+Şarj oluyor: %	Se încarcă: %
+'e gelince haber verilecek.	— atunci vei primi o alertă.
+Pil sağlığı için adaptörü çıkarabilirsin (uyarı seviyesi %	Pentru sănătatea bateriei poți scoate încărcătorul (nivel de alertă %
+OYUN LİSTESİ  (exe adları, virgülle ayır)	LISTA DE JOCURI  (nume exe, separate prin virgulă)
+Oyun listesi kaydedildi	Lista de jocuri salvată
+MAKSİMUM FPS İÇİN İPUÇLARI	SFATURI PENTRU FPS MAXIM
+•  Pilde FPS 30'a kilitleniyorsa: NVIDIA Uygulaması → Grafik → "Pil Güçlendirme / Battery Boost" KAPALI olmalı.\n	•  Dacă pe baterie FPS e blocat la 30: NVIDIA App → Grafică → „Battery Boost" trebuie să fie OPRIT.\n
+•  En yüksek FPS: adaptör takılı + Maksimum mod + GPU gücü Maksimum + ekran en yüksek Hz.\n	•  FPS maxim: încărcător + modul Maxim + putere GPU maximă + ecran la Hz maxim.\n
+•  CS2 başlatma seçenekleri (Steam → CS2 → Özellikler):  -novid +fps_max 0\n	•  Opțiuni de lansare CS2 (Steam → CS2 → Proprietăți):  -novid +fps_max 0\n
+•  NVIDIA Denetim Masası → 3D ayarları → Güç yönetimi: "Maksimum performansı tercih et", Düşük gecikme: Açık.	•  Panou de control NVIDIA → Setări 3D → Gestionarea energiei: „Preferă performanța maximă", Latență scăzută: Pornit.
+Paneli aç	Deschide panoul
+Çıkış	Ieșire
+Uygulama tepside çalışmaya devam ediyor. OMEN tuşu ile tekrar açabilirsin.	Aplicația rulează în continuare în zona de notificare. O poți redeschide cu tasta OMEN.
+ algılandı → MAKSİMUM	 detectat → MAXIM
+Oyun analizi	Analiza jocului
+GPU darboğazı (GPU tam yükte: daha fazla FPS için GPU OC / ayarları düşür)	Gâtuire GPU (GPU la sarcină maximă: pentru mai multe FPS fă OC pe GPU / scade setările)
+CPU darboğazı (tek çekirdek dolu: GPU OC FPS'i artırmaz, CPU gücü / oyun ayarları önemli)	Gâtuire CPU (un nucleu plin: OC pe GPU nu crește FPS, contează puterea CPU / setările jocului)
+Darboğaz yok gibi (FPS sınırı, V-Sync veya oyun motoru sınırı olabilir)	Pare că nu există gâtuire (poate fi limită FPS, V-Sync sau limita motorului)
+: ort. GPU %	: GPU medie %
+, en yoğun çekirdek %	, cel mai ocupat nucleu %
+, CPU %	, CPU %
+ | CPU ort. 	 | CPU medie 
+ — ISIDAN KISILIYOR (sürenin %	 — ÎNCETINEȘTE DIN CAUZA CĂLDURII (≥95°C în %
+'inde ≥95°C): soğutma / termal macun	din timp): verifică răcirea / pasta termoconductoare
+Güç planı etkinleştirilemedi (kod 	Planul de alimentare nu a putut fi activat (cod 
+OYUN LİSTESİ	LISTA DE JOCURI
+Bu oyunlar açılınca NEXUS Maksimum moda geçer (Akıllı Mod tam ekran oyunları ayrıca kendisi de tanır).	La pornirea acestor jocuri NEXUS trece în modul Maxim (modul inteligent recunoaște și singur jocurile pe ecran complet).
+Seçileni kaldır	Elimină selecția
+Oyunun .exe dosyasını seç	Alege fișierul .exe al jocului
+Oyun (*.exe)	Joc (*.exe)
+Önce listeden bir oyun seç	Alege întâi un joc din listă
+Stok 0/0 · Güvenli +100/+500 · Performans +150/+800 · Agresif +200/+1000 MHz (çekirdek / bellek) — butonlar hemen uygular	Original 0/0 · Sigur +100/+500 · Performanță +150/+800 · Agresiv +200/+1000 MHz (nucleu / memorie) — butoanele aplică imediat
+Bu değişiklik bilgisayar yeniden başlatılınca geçerli olur. Açık işlerini kaydet.	Această schimbare se aplică după repornirea computerului. Salvează lucrul deschis.
+Şimdi yeniden başlat	Repornește acum
+Daha sonra	Mai târziu
+Bilgisayar yeniden başlatılıyor…	Computerul repornește…
+Değişiklik bir sonraki yeniden başlatmada geçerli olacak	Schimbarea se va aplica la următoarea repornire
+PawnIO yok	fără PawnIO
+OMEN ile ilgili her şeyi kaldır (NEXUS yerine geçer)	Elimină tot ce ține de OMEN (NEXUS îl înlocuiește)
+OMEN Gaming Hub, OMEN Light Studio, HP Omen HSA servisi ve OMEN Overlay / Install Monitor görevlerini kaldırır. Fan, mod, GPU, klavye ışığı ve OMEN tuşu NEXUS'ta.	Elimină OMEN Gaming Hub, OMEN Light Studio, serviciul HP Omen HSA și sarcinile OMEN Overlay / Install Monitor. Ventilatoarele, modurile, GPU, lumina tastaturii și tasta OMEN sunt în NEXUS.
+OMEN Gaming Hub, OMEN Light Studio, HP Omen servisi ve OMEN görevleri kaldırılacak.\n\nBunların hepsini NEXUS yönetir (fan, performans modu, GPU gücü, klavye ışığı, OMEN tuşu). Microsoft Store'dan tekrar kurulabilir.\n\nDevam edilsin mi?	OMEN Gaming Hub, OMEN Light Studio, serviciul HP Omen și sarcinile OMEN vor fi eliminate.\n\nNEXUS se ocupă de toate (ventilatoare, mod de performanță, putere GPU, lumina tastaturii, tasta OMEN). Se pot reinstala din Microsoft Store.\n\nContinui?
+ BİLEŞEN BULUNDU	 COMPONENTE GĂSITE
+Hepsini kaldır	Elimină tot
+Otomatik bellek temizleme (oyunlar için)	Curățare automată a memoriei (pentru jocuri)
+Oyun açılınca ve oyun sırasında boş RAM azalınca Windows'un bekleme belleğini boşaltır; uzun oyunlarda takılmayı ve RAM dolmasını azaltır.	La pornirea unui joc și când RAM-ul liber scade în joc, golește memoria de așteptare Windows; mai puține sacadări și RAM plin în sesiunile lungi.
+Yapay zekâ çekirdeği sistemi yönetiyor	Nucleul AI gestionează sistemul
+Yapay zekâ çekirdeği uykuda · başlatmak için çekirdeğe tıkla	Nucleul AI doarme · clic pe nucleu pentru a-l porni
+  (önce çekirdeği aç)	  (pornește întâi nucleul)
+Çekirdeğe tıkla: AI'yi kapat. Kapanınca tüm AI özellikleri devre dışı kalır, sistem planına döner.	Clic pe nucleu: oprește AI. Oprit, toate funcțiile AI se dezactivează și sistemul revine la planul său.
+Çekirdeğe tıkla: AI'yi başlat.	Clic pe nucleu: pornește AI.
+Akıllı plan	Plan inteligent
+Yüke, oyuna, pile ve ısıya göre Sessiz / Dengeli / Performans / Maksimum arasında geçer.	Comută între Silențios / Echilibrat / Performanță / Maxim după sarcină, joc, baterie și căldură.
+CPU güç yönetimi	Gestionarea puterii CPU
+GPU güç yönetimi	Gestionarea puterii GPU
+Oyunda darboğaza göre 80 / 95 / 120 W, ısınınca bir kademe düşer.	În joc 80 / 95 / 120 W după gâtuire; coboară o treaptă la încălzire.
+Isı koruması	Protecție termică
+Uygulama öğrenme	Învățarea aplicațiilor
+derin boşta	inactivitate profundă
+2 dakika dokunulmazsa en düşük güce iner, dokununca geri döner.	După 2 minute fără atingere coboară la puterea minimă și revine la atingere.
+Derin boştayken klavye ışığını kısar.	Reduce lumina tastaturii în inactivitate profundă.
+Pile geçince (oyun yoksa) ekranı 60 Hz yapar, adaptörde en yüksek Hz.	Pe baterie (fără joc) ecran la 60 Hz, cu încărcător Hz maxim.
+Bellek temizliği	Curățare memorie
+Pil koruması	Protecția bateriei
+Oyun algılanınca (adaptörde) güvenli GPU hız aşırtması açar.	La detectarea unui joc (cu încărcător) pornește un overclock GPU sigur.
+Oyunda ağ önceliği	Prioritate de rețea în joc
+Oyun açılınca İnternet Boost'u otomatik açar, oyuna öncelik verir.	La pornirea unui joc activează automat Boost internet și dă prioritate jocului.
+ açıldı	 activat
+ kapatıldı	 dezactivat
+Hazır ayar: 	Presetare: 
+EN ÇOK FPS	FPS MAXIM
+Her şey AI'de	Totul pe AI
+yük sıçraması	salt de sarcină
+öğrenilmiş: 	învățat: 
+güç sınırına takıldı	la limita de putere
+tek çekirdek tepkisi	răspuns pe un nucleu
+2 dk dokunulmadı → derin boşta (CPU 	2 min fără atingere → inactivitate profundă (CPU 
+, klavye ışığı kısıldı	, lumina tastaturii redusă
+Geri döndün → normal güç	Te-ai întors → putere normală
+ → tasarruf: CPU en fazla 15 W	 → economie: CPU maxim 15 W
+ doldu → bekleme belleği boşaltıldı	 plină → memoria de așteptare golită
+Sıcaklık hızla artıyor (	Temperatura crește rapid (
+çok düşük (≤12 W)	foarte scăzută (≤12 W)
+düşük (13-20 W)	scăzută (13-20 W)
+ · derin boşta	 · inactivitate profundă
+Zamanın dağılımı: 	Distribuția timpului: 
+Bağlantı yok	Fără conexiune
+Beklemede (öncelik verilecek uygulama yok)	În așteptare (nicio aplicație de prioritizat)
+Aktif · 	Activ · 
+ öncelikli, 	 prioritizate, 
+ sınırlı uygulama	 aplicații limitate
+Geçici dosyalar	Fișiere temporare
+Kullanıcı ve Windows Temp klasörleri	Folderele Temp ale utilizatorului și Windows
+Windows Update önbelleği	Cache Windows Update
+Kurulmuş güncellemelerin indirilen dosyaları	Fișierele descărcate ale actualizărilor instalate
+Teslim İyileştirme önbelleği	Cache optimizare livrare
+Windows'un diğer PC'lerle paylaştığı güncelleme parçaları	Părți de actualizări pe care Windows le partajează cu alte PC-uri
+Geri Dönüşüm Kutusu	Coș de reciclare
+Tüm sürücülerdeki silinmiş dosyalar	Fișiere șterse de pe toate unitățile
+Hata raporları ve döküm dosyaları	Rapoarte de erori și fișiere dump
+WER raporları, mavi ekran dökümleri, LiveKernelReports	Rapoarte WER, dump-uri de ecran albastru, LiveKernelReports
+Tarayıcı önbellekleri	Cache-urile browserelor
+Chrome, Edge, Brave, Opera GX (geçmiş / şifreler silinmez)	Chrome, Edge, Brave, Opera GX (istoricul / parolele nu se șterg)
+Küçük resim önbelleği	Cache miniaturi
+Gezgin küçük resimleri (yeniden oluşturulur)	Miniaturile Explorer (se recreează)
+Gölgelendirici önbelleği	Cache shader
+En yeni 2 yedek kalır	Rămân cele mai noi 2 copii de rezervă
+ açık: kapatınca temizlenir	 deschis: se curăță la închidere
+Şafak	Zori
+Lila Bahçe	Grădina de liliac
+Altın Kum	Nisip auriu
+AI yönetiyor	Gestionat de AI
+ boş / 	 liber / 
+Koyu / açık mod (her mod kendi seçtiğin temayı kullanır)	Mod întunecat / luminos (fiecare își ține minte tema)
+İndirme / yükleme hızı ve gecikme. Tıkla: İnternet Boost	Viteza de descărcare / încărcare și latența. Clic: Boost internet
+, tam hız kilidi	, blocare la viteză maximă
+GPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'GPU güç yönetimi'ni kapatın.	Puterea GPU e gestionată acum de AI · oprește „Gestionarea puterii GPU" din meniul NEXUS × AI.
+ teması · 	 temă · 
+ tema · koyu ve açık mod için ayrı seç. Başlıktaki ay / güneş düğmesi ikisi arasında geçiş yapar.	 teme · alegere separată pentru modul întunecat și luminos. Butonul lună / soare din bara de titlu comută între ele.
+ANİME · JAPON	ANIME · JAPONIA
+SADE TEMALAR  ·  tek renk, düz	TEME SIMPLE  ·  o singură culoare, plate
+İpucu: koyu bir tema seçince koyu modun teması o olur, açık tema seçince açık modunki. Ay / güneş düğmesi ikisini hatırlar.	Sfat: o temă întunecată aleasă devine tema modului întunecat, una luminoasă tema modului luminos. Butonul lună / soare le ține minte pe amândouă.
+MAKS FPS · DÜŞÜK GECİKME	FPS MAXIM · LATENȚĂ SCĂZUTĂ
+AAA / Sinematik	AAA / Cinematic
+GÖRSEL KALİTE · DENGELİ ISI	CALITATE VIZUALĂ · CĂLDURĂ ECHILIBRATĂ
+Performans mod, CPU 45 W, GPU OC +100/+500, akıllı fan eğrisi, oyun önceliği yüksek, ağ önceliği.	Mod Performanță, CPU 45 W, OC GPU +100/+500, curbă inteligentă de ventilator, prioritate mare a jocului, prioritate de rețea.
+Serin & Sessiz	Răcoros și silențios
+DÜŞÜK FAN · DÜŞÜK ISI	VENTILATOARE REDUSE · CĂLDURĂ REDUSĂ
+Dengeli mod, CPU 20 W, ekran 60 Hz, OC yok. Pilde oyun algılanınca otomatik seçilir.	Mod Echilibrat, CPU 20 W, ecran 60 Hz, fără OC. Ales automat la detectarea unui joc pe baterie.
+Yayıncı	Streamer
+OYUN + YAYIN / DISCORD	JOC + STREAM / DISCORD
+Performans mod, CPU 45 W (kodlama için pay), GPU OC +100/+500, fan eğrisi, OBS ve Discord'a ağ önceliği.	Mod Performanță, CPU 45 W (rezervă pentru codare), OC GPU +100/+500, curbă de ventilator, prioritate de rețea pentru OBS și Discord.
+AI Otomatik	AI automat
+AKILLI MOD KARAR VERİR	DECIDE MODUL INTELIGENT
+Oyun açılınca mod, watt, OC, fan, öncelik ve ağ birlikte ayarlanır.  Oyun içi panel: Shift+F2	La pornirea unui joc se setează împreună modul, wații, OC-ul, ventilatoarele, prioritatea și rețeaua.  Panou în joc: Shift+F2
+Oyun algılanınca profil uygulanır, kapanınca her şey eski haline döner. Pilde "Pil Oyunu" kullanılır.	La detectarea unui joc se aplică profilul, la închidere totul revine cum era. Pe baterie se folosește „Joc pe baterie".
+AI kapalı · NEXUS × AI menüsünden AI'yi açın.	AI oprit · pornește AI din meniul NEXUS × AI.
+Varsayılan oyun modu: 	Mod de joc implicit: 
+Varsayılan (	Implicit (
+Tıkla: bu oyunun profilini değiştir (Varsayılan → eSpor → AAA → … )	Clic: schimbă profilul acestui joc (Implicit → eSport → AAA → … )
+Henüz kayıtlı oyun oturumu yok. Bir oyun oynayınca sıcaklık / watt / frekans özeti burada görünür.	Încă nu există sesiuni de joc salvate. După ce joci, aici apare un rezumat temperatură / wați / frecvență.
+Oyun modu: 	Mod de joc: 
+Oyuna ve seçtiğin uygulamalara ağ önceliği verir, arka planda internet yiyen uygulamaları sınırlar.	Dă prioritate de rețea jocului și aplicațiilor alese și limitează aplicațiile care consumă internet în fundal.
+Ağ trafiğine dokunulmaz	Traficul de rețea nu este atins
+Oyunda oyuna öncelik verir	În joc prioritate jocului
+Seçtiğin uygulamalar, her zaman	Aplicațiile alese, mereu
+ÇALIŞAN UYGULAMALAR · ÖNCELİK / SINIR	APLICAȚII ÎN RULARE · PRIORITATE / LIMITĂ
+çalışmıyor	nu rulează
+ · kanal 	 · canal 
+ · ort. 	 · medie 
+Durum: 	Stare: 
+ · oyun bekleniyor	 · se așteaptă un joc
+taranıyor…	se scanează…
+Seçili: 	Selectat: 
+ boşaltılabilir	 se pot elibera
+Seçilen 	Se vor curăța categoriile selectate: 
+ kategori temizlenecek. Silinen dosyalar geri alınamaz (kişisel dosyalara dokunulmaz). Devam edilsin mi?	 . Fișierele șterse nu pot fi recuperate (fișierele personale nu sunt atinse). Continui?
+Temizleniyor…	Se curăță…
+ boşaltıldı	 eliberat
+Alan boşaltma: 	Eliberare spațiu: 
+Boşaltıldı	Eliberat
+Boost kapalı	Boost oprit
+Trafiğe dokunma	Nu atinge traficul
+Oyuna öncelik	Prioritate jocului
+Boost özel	Boost personalizat
+Seçtiğin uygulamalar	Aplicațiile alese
+en hızlı çekirdek	cel mai rapid nucleu
+CPU sıcaklık (°C)	Temperatură CPU (°C)
+CPU güç (W)	Putere CPU (W)
+GPU sıcaklık (°C)	Temperatură GPU (°C)
+GPU güç (W)	Putere GPU (W)
+Süre · mod · oyun	Durată · mod · joc
+adaptörde	cu încărcător
+ Hz (en fazla 	 Hz (max. 
+Akıllı Mod	Mod inteligent
+ · CPU 	 · CPU 
+CPU sınırı	Limită CPU
+ · adaptörde	 · cu încărcător
+ · pilde	 · pe baterie
+Açık kalma	Timp de funcționare
+İşlem sayısı	Procese
+Adaptör	Adaptor
+Bağlantı hızı	Viteza legăturii
+Radyo / kanal	Radio / canal
+Gecikme (1.1.1.1)	Latență (1.1.1.1)
+ ms · ort 	 ms · medie 
+Paket kaybı	Pierdere de pachete
+Toplam indirilen / yüklenen	Total descărcat / încărcat
+Donanım bağlanıyor…	Se conectează hardware-ul…
+Profiller yükleniyor…	Se încarcă profilurile…
+Gece Yarısı	Miezul nopții
+Kızıl Gezegen	Planeta roșie
+Gül Kurusu	Roz prăfuit
+Neon Şehir	Orașul neon
+Mürdüm	Prună
+Çelik	Oțel
+Şeftali	Piersică
+Gül	Trandafir
+Gökyüzü	Cer
+Pamuk Şeker	Vată de zahăr
+Kiraz Çiçeği	Floare de cireș
+Çöl Güneşi	Soarele deșertului
+Pastel Yeşil	Verde pastel
+Deniz Köpüğü	Spumă de mare
+Kırmızı	Roșu
+Yeşil	Verde
+Fuşya	Fucsia
+Açık Mor	Violet deschis
+Açık Mavi	Albastru deschis
+Açık Yeşil	Verde deschis
+Açık Pembe	Roz deschis
+(yok)	(niciunul)
+NVAPI kullanılamıyor	NVAPI indisponibil
+P-state okunamadı (	P-state nu a putut fi citit (
+P0 bulunamadı	P0 negăsit
+Düzenlenebilir saat yok	Nicio frecvență editabilă
+NVAPI hata kodu 	Cod de eroare NVAPI 
+Güç yönetimi: maksimum performans	Gestionarea energiei: performanță maximă
+Düşük gecikme: açık	Latență scăzută: pornit
+Doku filtreleme: yüksek performans	Filtrare texturi: performanță înaltă
+Dikey eşitleme: kapalı	Sincronizare verticală: oprit
+Kare hızı sınırı: kapalı	Limită de cadre: oprit
+Gölgelendirici önbelleği: sınırsız	Cache shader: nelimitat
+DRS oturumu açılamadı	Sesiunea DRS nu a putut fi deschisă
+DRS ayarları yüklenemedi	Setările DRS nu au putut fi încărcate
+Genel profil bulunamadı	Profilul global negăsit
+Kaydedilemedi (	Nu s-a putut salva (
+ ayarlanamadı (	 nu a putut fi setat (
+Intel işlemci: AMD güç sınırı yok	Procesor Intel: fără limită de putere AMD
+Bu Ryzen ailesi desteklenmiyor (	Această familie Ryzen nu este suportată (
+İşlemci tanınamadı	Procesor nerecunoscut
+PawnIO sürücüsü açılamadı (	Driverul PawnIO nu a putut fi deschis (
+Modül yüklenemedi (	Modulul nu a putut fi încărcat (
+ başarısız (	 a eșuat (
+Otomatik: fan durması engellendi · CPU 	Automat: oprirea ventilatorului prevenită · CPU 
+AI kapalı — açmak ve ayarlamak için tıkla	AI oprit — clic pentru a-l porni și regla
+Başlatılıyor…	Se pornește…
+Watt'ı sabitle, mod planına bırak ya da AI yönetsin. Watt düştükçe sistem serinler ve pil uzar.	Fixează wații, lasă-i planului modurilor sau lasă AI să-i gestioneze. Mai puțini wați = sistem mai rece și baterie mai lungă.
+Her mod kendi watt'ını kullanır. İstediğin an buna dönebilirsin.	Fiecare mod își folosește wații proprii. Poți reveni aici oricând.
+ · sıcaklık sınırı 	 · limită de temperatură 
+EKO · SERİN	ECO · RĂCOROS
+Mod / AI belirler	Decide modul / AI
+Eko · saat sınırı	Eco · limită de frecvență
+Serin · saat sınırı	Răcoros · limită de frecvență
+cTGP + Dynamic Boost · en çok FPS	cTGP + Dynamic Boost · FPS maxim
+CPU yavaşlamaz, GPU saatleri en yükseğe kilitlenir. Watt bir TAVANDIR: çekilen güç yüke bağlıdır.	CPU nu încetinește, frecvențele GPU sunt blocate la maxim. Wații sunt un PLAFON: consumul real depinde de sarcină.
+Sabit CPU ve GPU watt'ını kaldırır, her mod kendi planına döner.	Elimină wații ficși CPU și GPU; fiecare mod revine la planul său.
+CPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'CPU güç yönetimi'ni kapatın.	Puterea CPU e gestionată acum de AI · oprește „Gestionarea puterii CPU" din meniul NEXUS × AI.
+Eko / serin (saat sınırı)	Eco / răcoros (limită de frecvență)
+Temel güç (TGP)	Putere de bază (TGP)
+Sabit: 	Fix: 
+Plana göre (seçmek için çubuğa tıkla): 	Conform planului (clic pe bară pentru a alege): 
+Seçili (uygulamak için bırak / tıkla): 	Selectat (eliberează / clic pentru a aplica): 
+  ·  sıcaklık sınırı 	  ·  limită de temperatură 
+  ·  soğutucu / stand önerilir	  ·  se recomandă suport de răcire
+Plan: 	Plan: 
+Plan kullanılıyor.	Se folosește planul.
+Şu an SABİT watt kullanılıyor, plan beklemede.	Acum se folosesc wați FICȘI, planul așteaptă.
+AI yönetiyor (CPU + GPU) · değiştirmek için NEXUS × AI menüsü.	Gestionat de AI (CPU + GPU) · pentru schimbare, meniul NEXUS × AI.
+GPU gücünü AI yönetiyor	Puterea GPU e gestionată de AI
+ · NEXUS × AI menüsünden değiştir	 · schimbă din meniul NEXUS × AI
+ W · sınır 	 W · limită 
+Fabrika saatleri: OC yok (0 / 0). Sorun yaşarsan buna dön.	Frecvențe din fabrică: fără OC (0 / 0). Revino aici dacă ai probleme.
+Güvenli OC: çekirdek +100, bellek +500 MHz. Neredeyse her RTX 4070'te sorunsuz, ilk deneme için.	OC sigur: nucleu +100, memorie +500 MHz. Stabil pe aproape orice RTX 4070, pentru prima încercare.
+Performans OC: çekirdek +150, bellek +800 MHz. Güvenli'de sorun yoksa bunu dene.	OC performanță: nucleu +150, memorie +800 MHz. Încearcă-l dacă Sigur e stabil.
+Sürgülerdeki çekirdek / bellek ofsetini GPU'ya uygular.	Aplică pe GPU decalajele nucleu / memorie din glisoare.
+OC'yi kaldırır, GPU fabrika saatlerine döner.	Elimină OC-ul, GPU revine la frecvențele din fabrică.
+Açıksa OC her Windows açılışında ve uykudan dönüşte otomatik uygulanır.	Dacă e pornit, OC-ul se aplică automat la fiecare pornire Windows și după ieșirea din repaus.
+GPU çekirdek saatine eklenen MHz. Yükseldikçe FPS artar, fazlası çökme yapar.	MHz adăugați la frecvența nucleului GPU. Mai mult = mai multe FPS, prea mult = blocări.
+Ekran kartı belleğine eklenen MHz. Yüksek çözünürlükte FPS'e yardım eder.	MHz adăugați la memoria video. Ajută FPS la rezoluție mare.
+AI bir hatayla karşılaştı, devam ediyor (	AI a întâmpinat o eroare și continuă (
+°C → güç 	°C → putere redusă la 
+ W kısıldı	 W
+  ·  CPU 	  ·  CPU 
+ ısı	 căldură
+ · GPU 	 · GPU 
+ arka plan uygulaması verimli modda	 aplicații din fundal în mod eficient
+pilde yoğun	sarcină mare pe baterie
+orta yük	sarcină medie
+boşta	inactiv
+GPU darboğazı	gâtuire GPU
+CPU darboğazı	gâtuire CPU
+yoğun iş	sarcină mare
+ → Dengeli	 → Echilibrat
+Pilde · 	Pe baterie · 
+hafif iş	lucru ușor
+ → Sessiz	 → Silențios
+ · ısı yüksek → Performans	 · temperatură mare → Performanță
+) → Performans	) → Performanță
+Uzun süre boşta → Sessiz	Inactiv mult timp → Silențios
+) → Dengeli	) → Echilibrat
+Oyun profili: 	Profil de joc: 
+Plan → 	Plan → 
+maks. güç	putere max.
+temel güç	putere de bază
+Sese göre yanar	Se aprinde după sunet
+Akışkan renkler	Culori fluide
+Parıltı	Sclipire
+Donanım uyumluluğu	Compatibilitate hardware
+Listede seçili oyunu kaldırır.	Elimină din listă jocul selectat.
+Performans: HP performans modu, GPU tam güç (120 W), agresif CPU boost. Çoğu oyun için.	Performanță: mod de performanță HP, GPU la putere maximă (120 W), boost CPU agresiv. Pentru majoritatea jocurilor.
+Maksimum: iki fan da tam hız (~5800 / 6100 rpm). En serin, en gürültülü.	Maxim: ambele ventilatoare la turație maximă (~5800 / 6100 rpm). Cel mai rece, cel mai zgomotos.
+Manuel: CPU ve GPU fanını sürgülerle sabit bir hıza ayarla.	Manual: setează cu glisoarele o turație fixă pentru ventilatoarele CPU și GPU.
+CPU fanının sabit hızı (yüzde ve rpm).	Turația fixă a ventilatorului CPU (procent și rpm).
+GPU fanının sabit hızı (yüzde ve rpm).	Turația fixă a ventilatorului GPU (procent și rpm).
+Her nokta bir sıcaklıkta fanın yüzde kaç döneceğini belirler. Sarı çizgi şu anki sıcaklık.	Fiecare punct stabilește la ce procent se rotește ventilatorul la acea temperatură. Linia galbenă este temperatura actuală.
+Temel: cTGP ve Dynamic Boost kapalı (~80 W). Daha serin ve sessiz, daha az FPS.	Bază: cTGP și Dynamic Boost oprite (~80 W). Mai răcoros și silențios, mai puține FPS.
+Dynamic Boost: CPU boştayken gücünü GPU'ya aktarır (~90 W).	Dynamic Boost: transferă la GPU puterea nefolosită a CPU (~90 W).
+Maksimum: cTGP + Dynamic Boost açık, RTX 4070 120 W'a kadar çeker. En çok FPS.	Maxim: cTGP + Dynamic Boost pornite, RTX 4070 consumă până la 120 W. FPS maxim.
+MSI Afterburner'ı stoka döndürür, kapatır ve açılışta başlamasını engeller (OC çakışmasın).	Readuce MSI Afterburner la setările originale, îl închide și îl scoate de la pornire (fără conflicte de OC).
+Ana renk: Sabit, Nefes, Kalp Atışı ve Flaş efektleri bu rengi kullanır.	Culoarea principală: folosită de efectele Static, Respirație, Bătăi de inimă și Bliț.
+İkinci renk: İki Renk efekti ana renk ile bu renk arasında geçiş yapar.	A doua culoare: efectul Două culori trece între culoarea principală și aceasta.
+Klavye ışığının parlaklığı.	Luminozitatea iluminării tastaturii.
+Hareketli efektlerin hızı.	Viteza efectelor animate.
+" planını elle kullanmak istersen Akıllı Modu kapatıp bu planı seçebilirim. 	" manual, pot opri modul inteligent și alege acest plan. 
+İstediğin zaman alttaki anahtardan AI'yi tekrar açabilirsin.	Poți reporni AI oricând din comutatorul de mai jos.
+ (sabit)	 (fix)
+, CPU sınırı uygulanamadı (SMU 	, limita CPU nu a fost aplicată (SMU 
+CPU güç sınırı güncellendi	Limita de putere CPU actualizată
+CPU güç sınırı kaldırıldı (HP varsayılanı)	Limita de putere CPU eliminată (implicit HP)
+uygulanamadı	nu s-a aplicat
+NEXUS · 	NEXUS · 
+NEXUS · Windows varsayılanı	NEXUS · Implicit Windows
+ W (adaptörde)	 W (cu încărcător)
+ (pilde)	 (pe baterie)
+GPU watt ayarı yalnız NVIDIA ekran kartlarında · bu kartta sürücü kendi yönetir	Wați GPU doar pe plăcile NVIDIA · pe această placă gestionează driverul
+Intel işlemcide watt sınırı yok · Windows güç planı kullanılıyor	Procesoarele Intel nu au limită de wați · se folosește planul de alimentare Windows
+Bu Ryzen ailesinde watt sınırı desteklenmiyor · Windows güç planı kullanılıyor	Această familie Ryzen nu suportă limita de wați · se folosește planul de alimentare Windows
+PawnIO sürücüsü kurulu değil · kurulum dosyasını yeniden çalıştırın	Driverul PawnIO nu este instalat · rulează din nou programul de instalare
+CPU güç sınırı kullanılamıyor	Limita de putere CPU indisponibilă
+Intel · ölçülemiyor	Intel · nu se poate măsura
+CPU güç sınırı (watt)	Limită de putere CPU (wați)
+ · tam destek	 · suport complet
+ · deneysel destek	 · suport experimental
+CPU sıcaklık / güç ölçümü	Măsurare temperatură / putere CPU
+yalnız sıcaklık (	doar temperatura (
+bu sistemde okunamıyor	nu se poate citi pe acest sistem
+yalnız Ryzen 7040 / 8040 (Phoenix, Hawk Point)	doar Ryzen 7040 / 8040 (Phoenix, Hawk Point)
+Ekran kartı ölçümü	Măsurarea plăcii video
+NVIDIA · sıcaklık, güç, saat, bellek	NVIDIA · temperatură, putere, frecvență, memorie
+kullanım + bellek (Windows sayaçları)	utilizare + memorie (contoare Windows)
+okunamıyor	nu se poate citi
+yalnız NVIDIA ekran kartlarında	doar plăci video NVIDIA
+Fan kontrolü + termal mod	Control ventilatoare + mod termic
+HP BIOS · bu modelde kısmi olabilir	HP BIOS · la acest model poate fi parțial
+GPU güç modu (cTGP / Dynamic Boost)	Mod de putere GPU (cTGP / Dynamic Boost)
+HP OMEN / Victus + NVIDIA gerekli	Necesită HP OMEN / Victus + NVIDIA
+Klavye ışığı (4 bölge RGB)	Iluminare tastatură (RGB cu 4 zone)
+Pil özellikleri	Funcții baterie
+pil + şarj sınırı (HP)	baterie + limită de încărcare (HP)
+pil modu (şarj sınırı yok)	mod baterie (fără limită de încărcare)
+pil yok (masaüstü)	fără baterie (desktop)
+Güç planı, AI, oyun modu, ağ, temizlik	Plan de alimentare, AI, mod de joc, rețea, curățare
+tüm bilgisayarlarda	pe toate computerele
+● tam   ◐ kısmi / yedek yol   ○ bu cihazda yok (kilitli, sistemi etkilemez)	● complet   ◐ parțial / cale alternativă   ○ indisponibil pe acest dispozitiv (blocat, fără efect asupra sistemului)
+Klavye Işığı	Iluminare tastatură
+açık	pornit
+kapalı	oprit
+Performans	Performanță
+Maksimum	Maxim
+GÜNLÜK KULLANIM	UZ ZILNIC
+AKTİF	ACTIV
+performans	performanță
+varsayılan	implicit
+temel	bază
+GPU SICAKLIK	TEMP. GPU
+BIOS yok	fără BIOS
+normal	normal
+SICAK	FIERBINTE
+AKILLI MOD (AI)	MOD INTELIGENT (AI)
+CPU FANI	VENTILATOR CPU
+GPU FANI	VENTILATOR GPU
+Otomatik	Automat
+Manuel	Manual
+okunamadı	nu s-a putut citi
+Stok	Original
+Güvenli	Sigur
+NVAPI yok	Fără NVAPI
+CPU Sıcaklık	Temperatură CPU
+Kapalı	Oprit
+CPU GÜÇ	PUTERE CPU
+SOĞUTUCU ŞART	NECESITĂ RĂCIRE
+ÖNERİLEN	RECOMANDAT
+Açık mod	Mod luminos
+BAĞLANTI	CONEXIUNE
+Derin boşta	Inactivitate profundă
+En çok FPS	FPS maxim
+AI YÖNETİYOR	GESTIONAT DE AI
+DENGELİ	ECHİLİBRAT

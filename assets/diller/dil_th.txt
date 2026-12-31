@@ -1,0 +1,859 @@
+Kontrol Paneli	แดชบอร์ด
+Fan & Soğutma	พัดลมและการระบายความร้อน
+GPU & Overclock	GPU และโอเวอร์คล็อก
+Klavye ışığı	ไฟคีย์บอร์ด
+Optimizasyon	การปรับแต่ง
+Başlangıç	เริ่มต้นระบบ
+Ayarlar	การตั้งค่า
+PERFORMANS MERKEZİ	ศูนย์ประสิทธิภาพ
+NEXUS Performans Merkezi	NEXUS ศูนย์ประสิทธิภาพ
+Başlangıç Uygulamaları	แอปเริ่มต้นระบบ
+Bir mod seç: Windows güç planı + HP BIOS termal modu + GPU gücü birlikte ayarlanır.	เลือกโหมด: แผนพลังงาน Windows, โหมดความร้อน HP BIOS และพลังงาน GPU จะถูกตั้งค่าพร้อมกัน
+CANLI DURUM	สถานะสด
+Telemetri oyun açıkken durur — FPS'e dokunmaz	การวัดค่าหยุดระหว่างเล่นเกม — ไม่กระทบ FPS
+AKTİF MOD	โหมดที่ใช้งาน
+Yönetici yetkisi aktif	สิทธิ์ผู้ดูแลระบบทำงานอยู่
+HP BIOS bağlı	เชื่อมต่อ HP BIOS แล้ว
+OMEN tuşu: aç / gizle  ·  kapatınca tepside çalışır	ปุ่ม OMEN: แสดง / ซ่อน  ·  ปิดแล้วยังทำงานในถาดระบบ
+DURUM	สถานะ
+Hazır	พร้อม
+Oyun yok	ไม่มีเกม
+Oyunda: 	ในเกม: 
+Oyun algılama: 	ตรวจจับเกม: 
+Fan: 	พัดลม: 
+  ·  Oyun alg.: 	  ·  ตรวจจับเกม: 
+AÇIK	เปิด
+KAPALI	ปิด
+Sessiz	เงียบ
+Dengeli	สมดุล
+PERFORMANS	ประสิทธิภาพ
+maksimum	สูงสุด
+PİL · SERİN · SESSİZ	แบตเตอรี่ · เย็น · เงียบ
+Günlük kullanım	ใช้งานทั่วไป
+OYUN · İÇERİK	เกม · สร้างสรรค์
+ADAPTÖR TAKILI OLMALI	ต้องเสียบสายชาร์จ
+Turbo kapalı, CPU en fazla 15 W, GPU temel güçte. Pil ömrü, serinlik, düşük fan sesi.	ปิดเทอร์โบ, CPU สูงสุด 15 W, GPU พลังงานพื้นฐาน แบตอึด เย็น พัดลมเงียบ
+CPU en fazla 20 W, akıllı boost + Dynamic Boost. Tarayıcı, ofis, video, hafif oyun.	CPU สูงสุด 20 W, บูสต์อัจฉริยะ + Dynamic Boost เบราว์เซอร์ งานออฟฟิศ วิดีโอ เกมเบา ๆ
+CPU en fazla 30 W, HP performans termal modu, GPU tam güç (cTGP + Dynamic Boost).	CPU สูงสุด 30 W, โหมดความร้อนประสิทธิภาพของ HP, GPU พลังงานเต็ม (cTGP + Dynamic Boost)
+CPU 15 W · Boost kapalı · GPU temel	CPU 15 W · ปิดบูสต์ · GPU พื้นฐาน
+CPU 20 W · EPP 50 · DB açık	CPU 20 W · EPP 50 · เปิด DB
+CPU 30 W · BIOS perf · GPU maks	CPU 30 W · BIOS ประสิทธิภาพ · GPU สูงสุด
+, CPU sınırı yok (PawnIO)	, ไม่จำกัด CPU (PawnIO)
+Her şey tavanda: GPU tam güç, CPU uyanık, fanlar MAX (ayarlanabilir).	ทุกอย่างเต็มที่: GPU พลังงานเต็ม, CPU ตื่นตลอด, พัดลม MAX (ปรับได้)
+Boost kapalı · GPU temel	ปิดบูสต์ · GPU พื้นฐาน
+Boost · EPP 40 · DB açık	บูสต์ · EPP 40 · เปิด DB
+BIOS perf · GPU maks · EPP 15	BIOS ประสิทธิภาพ · GPU สูงสุด · EPP 15
+EPP 0 · Min %100 · Fan MAX	EPP 0 · ต่ำสุด 100% · พัดลม MAX
+aktif	ใช้งาน
+UYGULANIYOR	กำลังใช้
+ modu uygulanıyor…	 : กำลังใช้โหมด…
+ modu uygulandı	 : ใช้โหมดแล้ว
+Windows varsayılanı	ค่าเริ่มต้นของ Windows
+  ·  BIOS 	  ·  BIOS 
+VARSAYILAN	ค่าเริ่มต้น
+, GPU 	, GPU 
+Temel	พื้นฐาน
+  ·  Uyarı: pilde çalışıyorsun	  ·  คำเตือน: กำลังใช้แบตเตอรี่
+Hata: 	ข้อผิดพลาด: 
+Performans modu uygulandı  ·  BIOS performans, GPU maksimum	ใช้โหมดประสิทธิภาพแล้ว  ·  BIOS ประสิทธิภาพ, GPU สูงสุด
+CPU KULLANIM	การใช้ CPU
+CPU FREKANS	ความถี่ CPU
+BELLEK	หน่วยความจำ
+FANLAR	พัดลม
+GPU KULLANIM	การใช้ GPU
+GPU Sıcaklık	อุณหภูมิ GPU
+GPU GÜÇ	พลังงาน GPU
+GPU SAAT	สัญญาณนาฬิกา GPU
+ iş parçacığı	 เธรด
+taban 	พื้นฐาน 
+en hızlı çekirdek · ort. 	คอร์ที่เร็วที่สุด · เฉลี่ย 
+Uykuda	พักเครื่อง
+pil tasarrufu	ประหยัดแบตเตอรี่
+NVML yok	ไม่มี NVML
+BIOS YOK	ไม่มี BIOS
+Normal	ปกติ
+ılık	อุ่น
+sıcak	ร้อน
+bellek 	หน่วยความจำ 
+Adaptör  ·  %	สายชาร์จ  ·  %
+Pilde  ·  %	แบตเตอรี่  ·  %
+Akıllı Mod (AI)	โหมดอัจฉริยะ (AI)
+Kapalı — modu sen seçiyorsun	ปิด — คุณเลือกโหมดเอง
+İzleniyor… (birkaç saniye içinde karar verir)	กำลังสังเกต… (ตัดสินใจภายในไม่กี่วินาที)
+İzleniyor: 	กำลังสังเกต: 
+ (bu panel)	 (แผงนี้)
+Akıllı Mod açık: mod ve fanlar otomatik yönetilecek	เปิดโหมดอัจฉริยะ: จัดการโหมดและพัดลมอัตโนมัติ
+Akıllı Mod kapalı	ปิดโหมดอัจฉริยะ
+Oyun: 	เกม: 
+ (tam ekran)	 (เต็มจอ)
+ → Maksimum	 → สูงสุด
+ → Performans	 → ประสิทธิภาพ
+Pilde oyun: 	เล่นเกมด้วยแบต: 
+Pilde yoğun iş → Dengeli	งานหนักขณะใช้แบต → สมดุล
+Pilde → Sessiz (pil tasarrufu)	ใช้แบต → เงียบ (ประหยัด)
+ → Sessiz (pil koruma)	 → เงียบ (ปกป้องแบตเตอรี่)
+Pil %	แบตเตอรี่ %
+Öğrenilen: 	เรียนรู้แล้ว: 
+Yoğun iş (CPU %	งานหนัก (CPU %
+Boşta → Dengeli	ว่าง → สมดุล
+  ·  ısı koruması: fanlar MAX	  ·  ป้องกันความร้อน: พัดลม MAX
+GPU maks. güç	GPU พลังงานสูงสุด
+GPU Dynamic Boost	GPU Dynamic Boost
+GPU temel güç	GPU พลังงานพื้นฐาน
+AI öğrendi: 	AI เรียนรู้แล้ว: 
+ (bu uygulamaya dönünce otomatik)	 (อัตโนมัติเมื่อกลับมาที่แอปนี้)
+AI yönetiyor · 	AI จัดการอยู่ · 
+Ön plandaki uygulamayı, tam ekranı, CPU/GPU yükünü, sıcaklığı ve pili izler; modu ve fanları kendisi seçer. Elle seçtiğin modu uygulamaya göre öğrenir.	เฝ้าดูแอปที่อยู่ด้านหน้า, โหมดเต็มจอ, โหลด CPU/GPU, อุณหภูมิ และแบตเตอรี่ แล้วเลือกโหมดและพัดลมเอง เรียนรู้โหมดที่คุณเลือกเองสำหรับแต่ละแอป
+HP BIOS üzerinden doğrudan fan kontrolü. Ayarlar 60 sn'de bir tazelenir (BIOS 120 sn'de geri alır).	ควบคุมพัดลมโดยตรงผ่าน HP BIOS การตั้งค่าจะถูกรีเฟรชทุก 60 วินาที (BIOS จะคืนค่าหลัง 120 วินาที)
+CPU fanı	พัดลม CPU
+GPU fanı	พัดลม GPU
+FAN MODU	โหมดพัดลม
+maks ~	สูงสุด ~
+HP BIOS fan kontrolü hazır	ระบบควบคุมพัดลม HP BIOS พร้อม
+HP BIOS erişimi yok	เข้าถึง HP BIOS ไม่ได้
+BIOS kontrol ediliyor…	กำลังตรวจสอบ BIOS…
+HP BIOS fan kontrolü kullanılamıyor	ใช้ระบบควบคุมพัดลม HP BIOS ไม่ได้
+otomatik	อัตโนมัติ
+manuel	กำหนดเอง
+Akıllı Eğri	เส้นโค้งอัจฉริยะ
+eğri	เส้นโค้ง
+BIOS eğrisi · fanlar durmaz	เส้นโค้ง BIOS · พัดลมไม่หยุด
+uykuda (pil tasarrufu)	พักเครื่อง (ประหยัดแบตเตอรี่)
+GPU uykuda	GPU พักเครื่อง
+Fanlar HP BIOS'un kendi eğrisiyle çalışır. HP'nin eğrisi düşük sıcaklıkta fanları tamamen durduruyor; NEXUS bunu engeller: fanlar durursa en düşük kademede (~1800 / 2100 rpm) döndürür, 65°C üstünde kontrolü tekrar BIOS'a bırakır.\n\n	พัดลมทำงานตามเส้นโค้งของ HP BIOS เส้นโค้งของ HP จะหยุดพัดลมสนิทเมื่ออุณหภูมิต่ำ NEXUS ป้องกันไว้: หากพัดลมหยุด จะหมุนที่ระดับต่ำสุด (~1800 / 2100 rpm) และเมื่อเกิน 65°C จะคืนการควบคุมให้ BIOS\n\n
+Fanlar BIOS otomatik kontrolünde (durma engelli)	พัดลมอยู่ในการควบคุมอัตโนมัติของ BIOS (ป้องกันการหยุด)
+Tüm fanlar tam hız ~5500 rpm	พัดลมทั้งหมดความเร็วสูงสุด ~5500 rpm
+CPU / GPU fanını sabit hıza al	ตั้งความเร็วคงที่ให้พัดลม CPU / GPU
+Sıcaklığa göre senin eğrin	เส้นโค้งของคุณเองตามอุณหภูมิ
+MANUEL HIZ	ความเร็วแบบกำหนดเอง
+İkisini eşitle	ทำให้เท่ากัน
+Fanlar HP BIOS'un kendi eğrisiyle çalışır (fabrika davranışı).\n\n	พัดลมทำงานตามเส้นโค้งของ HP BIOS (ค่าจากโรงงาน)\n\n
+İpucu: Performans/Maksimum modda BIOS zaten daha agresif soğutur. Oyunda sıcaklık 85°C üstüne çıkıyorsa 	เคล็ดลับ: ในโหมดประสิทธิภาพ/สูงสุด BIOS ระบายความร้อนแรงขึ้นอยู่แล้ว หากอุณหภูมิในเกมเกิน 85°C 
+"Akıllı Eğri" veya "Maksimum" kullan; GPU daha uzun süre yüksek boost'ta kalır = daha stabil FPS.	ให้ใช้ "เส้นโค้งอัจฉริยะ" หรือ "สูงสุด" GPU จะรักษาบูสต์สูงได้นานขึ้น = FPS นิ่งขึ้น
+Tüm fanlar tam hızda (yaklaşık 5500 rpm). En serin ve en gürültülü ayar.\n\n	พัดลมทั้งหมดความเร็วสูงสุด (ประมาณ 5500 rpm) เย็นที่สุดและดังที่สุด\n\n
+Uzun oyun oturumlarında GPU/CPU'nun ısıdan dolayı hız düşürmesini (throttling) en aza indirir.\n	ลดการลดความเร็วจากความร้อน (throttling) ของ GPU/CPU ในการเล่นเกมนาน ๆ\n
+Uygulama kapanınca fanlar otomatik olarak BIOS kontrolüne geri döner.	เมื่อปิดแอป พัดลมจะกลับสู่การควบคุมของ BIOS โดยอัตโนมัติ
+Maksimum mod aktif → fanlar şu an MAX (Ayarlar'dan değiştirilebilir)	โหมดสูงสุดทำงานอยู่ → พัดลมเป็น MAX (เปลี่ยนได้ในการตั้งค่า)
+Fanlar BIOS otomatik kontrolünde	พัดลมอยู่ในการควบคุมอัตโนมัติของ BIOS
+Fanlar MAKSİMUM	พัดลมสูงสุด
+ (pilde: manuel tam hız)	 (ใช้แบต: เต็มที่แบบกำหนดเอง)
+Hedef: CPU 	เป้าหมาย: CPU 
+Fanlar: Maksimum	พัดลม: สูงสุด
+Fanlar: Otomatik	พัดลม: อัตโนมัติ
+RTX 4070 güç limiti (HP BIOS) ve saat ofsetleri (NVIDIA NVAPI). Afterburner gerekmez.	ขีดจำกัดพลังงาน RTX 4070 (HP BIOS) และออฟเซ็ตสัญญาณนาฬิกา (NVIDIA NVAPI) ไม่ต้องใช้ Afterburner
+GPU GÜÇ LİMİTİ (TGP)	ขีดจำกัดพลังงาน GPU (TGP)
+cTGP = HP'nin özel güç sınırı, Dynamic Boost = CPU'dan GPU'ya güç aktarımı. İkisi açıkken RTX 4070 en yüksek watt'ı çeker = en çok FPS. Modlar bunu otomatik ayarlar, burada elle değiştirebilirsin.	cTGP = ขีดจำกัดพลังงานเฉพาะของ HP, Dynamic Boost = ย้ายพลังงานจาก CPU ไป GPU เมื่อเปิดทั้งคู่ RTX 4070 ดึงวัตต์มากที่สุด = FPS สูงสุด โหมดต่าง ๆ ตั้งค่าให้อัตโนมัติ และปรับเองได้ที่นี่
+cTGP kapalı · DB kapalı	ปิด cTGP · ปิด DB
+cTGP kapalı · DB açık	ปิด cTGP · เปิด DB
+cTGP açık · DB açık	เปิด cTGP · เปิด DB
+Şu an: 	ตอนนี้: 
+OKUNAMADI	อ่านไม่ได้
+OVERCLOCK (P0 SAAT OFSETİ)	โอเวอร์คล็อก (ออฟเซ็ตสัญญาณนาฬิกา P0)
+Önce "Güvenli" ile başla, oyunda çökme/artefakt yoksa artır. Ofsetler yeniden başlatınca sıfırlanır; "açılışta uygula" açıksa uygulama tekrar uygular.	เริ่มจาก "ปลอดภัย" แล้วค่อยเพิ่มหากเกมไม่แครชหรือภาพไม่เพี้ยน ออฟเซ็ตจะรีเซ็ตเมื่อรีสตาร์ท หากเปิด "ใช้เมื่อเริ่มระบบ" แอปจะใช้ค่าใหม่อีกครั้ง
+Çekirdek saati	สัญญาณนาฬิกาคอร์
+Bellek saati	สัญญาณนาฬิกาหน่วยความจำ
+STOK	ค่าโรงงาน
+GÜVENLİ	ปลอดภัย
+Agresif	แรง
+Uygula	ใช้
+Sıfırla	รีเซ็ต
+Açılışta uygula	ใช้เมื่อเริ่มระบบ
+Şu an: çekirdek 	ตอนนี้: คอร์ 
+ · bellek 	 · หน่วยความจำ 
+NVAPI hazır · OC yapılabilir	NVAPI พร้อม · โอเวอร์คล็อกได้
+NVAPI kontrol ediliyor…	กำลังตรวจสอบ NVAPI…
+NVAPI okunamadı	อ่าน NVAPI ไม่ได้
+NVAPI YOK	ไม่มี NVAPI
+MSI AFTERBURNER ÇAKIŞMASI	ขัดแย้งกับ MSI AFTERBURNER
+Devre dışı bırak	ปิดใช้งาน
+Afterburner yüklü değil, çakışma yok.	ไม่ได้ติดตั้ง Afterburner ไม่มีความขัดแย้ง
+Afterburner ÇALIŞIYOR	Afterburner กำลังทำงาน
+Afterburner kapalı	Afterburner ปิดอยู่
+, Windows açılışında başlıyor	, เริ่มพร้อม Windows
+. Açılışta GPU'ya 	. เมื่อเริ่มระบบจะใช้ OC 
+ OC uyguluyor.	 กับ GPU
+ Kendi eğrisi bu uygulamanın OC'sinin üstüne eklenir; ikisini aynı anda kullanma.	 เส้นโค้งของมันจะซ้อนบน OC ของแอปนี้ อย่าใช้พร้อมกัน
+Afterburner stoka döndürülüp kapatılacak ve Windows açılışında başlamayacak. OC artık bu uygulamadan yapılacak. Devam?	Afterburner จะถูกคืนค่าโรงงาน ปิด และจะไม่เริ่มพร้อม Windows อีก การ OC จะทำจากแอปนี้แทน ดำเนินการต่อหรือไม่?
+Afterburner devre dışı bırakıldı	ปิดใช้งาน Afterburner แล้ว
+OC uygulandı: çekirdek 	ใช้ OC แล้ว: คอร์ 
+ / bellek 	 / หน่วยความจำ 
+OC uygulanamadı: 	ใช้ OC ไม่ได้: 
+GPU güç limiti güncellendi (sonraki mod seçimine kadar geçerli)	อัปเดตขีดจำกัดพลังงาน GPU แล้ว (มีผลจนกว่าจะเลือกโหมดครั้งถัดไป)
+GPU güç limiti ayarlanamadı (kod 	ตั้งขีดจำกัดพลังงาน GPU ไม่ได้ (รหัส 
+Victus 16 tek bölge RGB, doğrudan HP BIOS üzerinden. Oyunda efekt durur, takılma olmaz.	Victus 16 RGB โซนเดียว ควบคุมผ่าน HP BIOS โดยตรง เอฟเฟกต์หยุดระหว่างเล่นเกม ไม่กระตุก
+ÖNİZLEME  ·  Victus tek bölge RGB (tüm klavye aynı renkte yanar)	ตัวอย่าง  ·  Victus RGB โซนเดียว (ทั้งคีย์บอร์ดเป็นสีเดียวกัน)
+Sabit	คงที่
+Renk 1	สี 1
+Nefes	หายใจ
+Söner / yanar	หรี่ / สว่าง
+Kalp Atışı	หัวใจเต้น
+Tuk-tuk nabız	ชีพจรสองจังหวะ
+Flaş	แฟลช
+Hızlı çakma	กะพริบเร็ว
+İki Renk	สองสี
+Renk 1 ↔ Renk 2	สี 1 ↔ สี 2
+Renk Döngüsü	วนสี
+Gökkuşağı	สายรุ้ง
+Ateş	ไฟ
+Titreyen alev	เปลวไฟวูบวาบ
+Mum	เทียน
+Sıcak titreşim	แสงวูบอุ่น ๆ
+Okyanus	มหาสมุทร
+Mavi dalgalar	คลื่นสีฟ้า
+Polis	ตำรวจ
+Kırmızı / mavi	แดง / น้ำเงิน
+CPU SICAKLIK	อุณหภูมิ CPU
+Yeşil → kırmızı	เขียว → แดง
+Işık kapalı	ปิดไฟ
+RENK	สี
+Renk 1  (ana)	สี 1  (หลัก)
+Renk 2  (İki Renk efekti)	สี 2  (เอฟเฟกต์สองสี)
+Özel renk…	สีกำหนดเอง…
+OMEN teması	ธีม OMEN
+Parlaklık	ความสว่าง
+Efekt hızı	ความเร็วเอฟเฟกต์
+yavaş	ช้า
+orta	กลาง
+hızlı	เร็ว
+Oyunda efekti durdur	หยุดเอฟเฟกต์ระหว่างเล่นเกม
+Oyun algılanınca efekt yazmayı bırakır, klavye sabit renkte kalır. Takılmayı önler, açık kalması önerilir.	เมื่อตรวจพบเกมจะหยุดเขียนเอฟเฟกต์ คีย์บอร์ดค้างสีเดียว ป้องกันการกระตุก แนะนำให้เปิดไว้
+OMEN LIGHT STUDIO	OMEN LIGHT STUDIO
+Light Studio'yu kaldır	ลบ Light Studio
+Şu an klavyeyi Light Studio yönetiyor. Bir efekt veya renk seçince bu uygulama devralır.	ตอนนี้ Light Studio ควบคุมคีย์บอร์ดอยู่ เมื่อเลือกเอฟเฟกต์หรือสี แอปนี้จะเข้าควบคุมแทน
+Yüklü. Bu uygulama klavyeyi yönettiği için Light Studio durduruldu; kaldırırsan açılışta tekrar başlamaz.	ติดตั้งอยู่ เนื่องจากแอปนี้ควบคุมคีย์บอร์ด Light Studio จึงถูกหยุด หากลบออกจะไม่เริ่มพร้อม Windows อีก
+OMEN Light Studio kaldırılacak; klavye ışığı artık bu uygulamadan yönetilecek (efektler dahil). Microsoft Store'dan tekrar kurulabilir. Devam edilsin mi?	จะลบ OMEN Light Studio ไฟคีย์บอร์ด (รวมเอฟเฟกต์) จะถูกควบคุมโดยแอปนี้ ติดตั้งใหม่ได้จาก Microsoft Store ดำเนินการต่อหรือไม่?
+OMEN Light Studio kaldırıldı, klavye ışığı bu uygulamada	ลบ OMEN Light Studio แล้ว ไฟคีย์บอร์ดอยู่ในแอปนี้
+Klavye ışığına erişilemiyor (HP BIOS)	เข้าถึงไฟคีย์บอร์ดไม่ได้ (HP BIOS)
+Klavye ışığı: HP BIOS erişimi yok	ไฟคีย์บอร์ด: เข้าถึง HP BIOS ไม่ได้
+Bilgisayarın tüm FPS'i etkileyen ayarları. Tek tıkla uygulanır, hepsi geri alınabilir.	การตั้งค่าทั้งหมดของเครื่องที่มีผลต่อ FPS ใช้ได้ในคลิกเดียว ย้อนกลับได้ทั้งหมด
+Yenile	รีเฟรช
+KONTROL…	กำลังตรวจสอบ…
+ÇALIŞIYOR	กำลังทำงาน
+Uygulandı: 	ใช้แล้ว: 
+Başarısız: 	ล้มเหลว: 
+HATA	ข้อผิดพลาด
+OMEN Gaming Hub'ı kaldır (bu uygulama yerine geçer)	ลบ OMEN Gaming Hub (แอปนี้ทำหน้าที่แทน)
+OGH, arka plan servisi ve oyun içi katmanı (OMEN Overlay) FPS yer, aynı BIOS'u kullandığı için fan ayarlarıyla çakışır. Uygulama, servis ve görevler kaldırılır.	OGH บริการเบื้องหลัง และโอเวอร์เลย์ในเกม (OMEN Overlay) กิน FPS และขัดแย้งกับการตั้งค่าพัดลมเพราะใช้ BIOS เดียวกัน จะลบแอป บริการ และงานตามกำหนดเวลา
+OMEN Gaming Hub kaldırılacak; HP Omen HSA servisi devre dışı kalacak ve OMEN Overlay görevleri silinecek.\n\nFan, performans modu, GPU gücü ve OMEN tuşu bu uygulamadan yönetilecek. İstersen Microsoft Store'dan tekrar kurabilirsin.\n\nDevam edilsin mi?	จะลบ OMEN Gaming Hub ปิดบริการ HP Omen HSA และลบงาน OMEN Overlay\n\nพัดลม โหมดประสิทธิภาพ พลังงาน GPU และปุ่ม OMEN จะถูกควบคุมโดยแอปนี้ ติดตั้งใหม่ได้จาก Microsoft Store\n\nดำเนินการต่อหรือไม่?
+YÜKLÜ	ติดตั้งอยู่
+SERVİS AÇIK	บริการทำงานอยู่
+Kaldır	ลบ
+KALDIRILDI	ลบแล้ว
+Geri yükle	คืนค่า
+NVIDIA genel 3D ayarları (en yüksek FPS)	การตั้งค่า 3D ทั่วไปของ NVIDIA (FPS สูงสุด)
+NVIDIA App / Denetim Masası genel profili: güç yönetimi maksimum performans, düşük gecikme açık, doku filtreleme yüksek performans, V-Sync kapalı, FPS sınırı yok, gölgelendirici önbelleği sınırsız.	โปรไฟล์ทั่วไปใน NVIDIA App / แผงควบคุม: การจัดการพลังงานประสิทธิภาพสูงสุด, เปิดความหน่วงต่ำ, การกรองพื้นผิวประสิทธิภาพสูง, ปิด V-Sync, ไม่จำกัด FPS, แคชเชเดอร์ไม่จำกัด
+OPTİMUM 	เหมาะสมที่สุด 
+ AYARLI	 ตั้งค่าแล้ว
+Varsayılana dön	กลับเป็นค่าเริ่มต้น
+Ekran yenileme hızı	อัตรารีเฟรชหน้าจอ
+Oyunda en yüksek Hz (240), pilde / günlük kullanımda 60 Hz pil ömrünü uzatır. Tek tıkla ikisi arasında geçiş yapar.	Hz สูงสุด (240) ในเกม, 60 Hz เมื่อใช้แบต / ใช้งานทั่วไปเพื่อยืดอายุแบตเตอรี่ สลับได้ในคลิกเดียว
+ Hz · EN YÜKSEK	 Hz · สูงสุด
+60 Hz yap	ตั้งเป็น 60 Hz
+ Hz yap	 Hz: ใช้
+GPU modu: Discrete (MUX)	โหมด GPU: การ์ดแยก (MUX)
+Ekranı doğrudan RTX 4070'e bağlar; Radeon üzerinden kopyalama olmaz, CS2 gibi oyunlarda FPS artar ve gecikme düşer. Pil ömrü kısalır. Yeniden başlatma gerekir.	เชื่อมจอเข้ากับ RTX 4070 โดยตรง ไม่ต้องส่งผ่าน Radeon ในเกมอย่าง CS2 FPS เพิ่มและความหน่วงลดลง แบตหมดเร็วขึ้น ต้องรีสตาร์ท
+GPU modu değiştirilecek. Değişiklik yeniden başlattıktan sonra geçerli olur. Devam edilsin mi?	จะเปลี่ยนโหมด GPU มีผลหลังรีสตาร์ท ดำเนินการต่อหรือไม่?
+DESTEKLENMİYOR	ไม่รองรับ
+Hibrite dön	กลับเป็นไฮบริด
+Discrete yap	เปลี่ยนเป็นการ์ดแยก
+HİBRİT	ไฮบริด
+CS2 → RTX 4070 (yüksek performanslı GPU)	CS2 → RTX 4070 (GPU ประสิทธิภาพสูง)
+Windows Grafik ayarında cs2.exe'yi NVIDIA GPU'ya sabitler; dahili Radeon'da çalışıp FPS düşmesini önler.	ตรึง cs2.exe ให้ใช้ GPU ของ NVIDIA ในการตั้งค่ากราฟิกของ Windows ป้องกัน FPS ตกจากการรันบน Radeon ในตัว
+CS2 BULUNAMADI	ไม่พบ CS2
+ÖNERİLİR	แนะนำ
+Geri al	เลิกทำ
+CS2 için Windows güç kısıtlamasını kapat	ปิดการจำกัดพลังงานของ Windows สำหรับ CS2
+CS2'nin EcoQoS ile yavaşlatılmasını engeller (powercfg /powerthrottling).	ป้องกันไม่ให้ EcoQoS ทำให้ CS2 ช้าลง (powercfg /powerthrottling)
+Xbox arka plan kaydını kapat (Game DVR)	ปิดการบันทึกเบื้องหลังของ Xbox (Game DVR)
+Oyun sırasında sürekli arka planda video kaydını kapatır. FPS ve kare süresi tutarlılığını artırır.	ปิดการบันทึกวิดีโอเบื้องหลังตลอดเวลาระหว่างเล่นเกม เพิ่ม FPS และความสม่ำเสมอของเฟรม
+Geri aç	เปิดอีกครั้ง
+Kapat	ปิด
+Aç	เปิด
+Windows Oyun Modu	โหมดเกมของ Windows
+Oyun açıkken arka plan güncellemelerini ve bildirimleri kısar. Açık kalması önerilir.	ลดการอัปเดตและการแจ้งเตือนเบื้องหลังระหว่างเล่นเกม แนะนำให้เปิดไว้
+Donanım hızlandırmalı GPU zamanlama (HAGS)	การจัดกำหนดการ GPU แบบเร่งด้วยฮาร์ดแวร์ (HAGS)
+Kare gecikmesini azaltır, DLSS Frame Generation için gerekli. Yeniden başlatma gerekir.	ลดความหน่วงของเฟรม จำเป็นสำหรับ DLSS Frame Generation ต้องรีสตาร์ท
+Fare ivmesi (CS2 nişan tutarlılığı)	การเร่งเมาส์ (ความแม่นยำในการเล็งใน CS2)
+"İşaretçi hassasiyetini artır" kapalıyken fare hareketi 1:1 olur; nişan kas hafızası tutarlı kalır.	เมื่อปิด "เพิ่มความแม่นยำของตัวชี้" การเคลื่อนเมาส์จะเป็น 1:1 ความจำกล้ามเนื้อในการเล็งคงที่
+Bellek Bütünlüğü (VBS / HVCI)	ความสมบูรณ์ของหน่วยความจำ (VBS / HVCI)
+Açıkken oyunlarda %5-10 FPS kaybı olabilir. Bir güvenlik özelliğidir: kapatıp kapatmamak senin kararın. Windows Güvenliği'nde açılır.	เมื่อเปิดอาจเสีย FPS 5-10% เป็นฟีเจอร์ความปลอดภัย: จะปิดหรือไม่ขึ้นอยู่กับคุณ เปิดดูได้ใน Windows Security
+Ayarı aç	เปิดการตั้งค่า
+MSI Afterburner açılış OC'si	OC ตอนเริ่มระบบของ MSI Afterburner
+Afterburner Windows açılışında GPU'ya OC uyguluyorsa bu uygulamanın OC'siyle çakışır. GPU sayfasından devre dışı bırakabilirsin.	หาก Afterburner ใช้ OC กับ GPU ตอนเปิด Windows จะขัดแย้งกับ OC ของแอปนี้ ปิดได้ที่หน้า GPU
+YÜKLÜ DEĞİL	ไม่ได้ติดตั้ง
+Stoka döndür	กลับค่าโรงงาน
+GPU saat kilidini sıfırla	รีเซ็ตการล็อกสัญญาณนาฬิกา GPU
+nvidia-smi ile konmuş saat kilitlerini kaldırır; RTX 4070 tekrar serbest boost yapar.	ลบการล็อกสัญญาณนาฬิกาที่ตั้งด้วย nvidia-smi RTX 4070 จะบูสต์ได้อิสระอีกครั้ง
+ARAÇ	เครื่องมือ
+Eski VictusMiniControl kalıntılarını temizle	ล้างส่วนที่เหลือของ VictusMiniControl เก่า
+Eski başlangıç görevini ve eski güç planlarını siler, Dengeli planın bozulmuş değerlerini düzeltir.	ลบงานเริ่มต้นระบบและแผนพลังงานเก่า และแก้ไขค่าที่เสียหายของแผนสมดุล
+BULUNDU	พบ
+Temizle	ล้าง
+TEMİZ	สะอาด
+Windows güç planlarını fabrikaya döndür	คืนค่าแผนพลังงาน Windows เป็นค่าโรงงาน
+Tüm güç planlarını Windows varsayılanına sıfırlar. Bir mod seçince uygulama planlarını yeniden oluşturur.	รีเซ็ตแผนพลังงานทั้งหมดเป็นค่าเริ่มต้นของ Windows เมื่อเลือกโหมด แอปจะสร้างแผนของตัวเองใหม่
+Tüm Windows güç planları fabrika ayarlarına dönecek. Devam edilsin mi?	แผนพลังงาน Windows ทั้งหมดจะกลับเป็นค่าโรงงาน ดำเนินการต่อหรือไม่?
+Fabrikaya dön	คืนค่าโรงงาน
+Windows açılışında çalışan programlar. Kapatılanlar RAM ve CPU'yu oyuna bırakır.	โปรแกรมที่เริ่มพร้อม Windows โปรแกรมที่ปิดไว้จะเหลือ RAM และ CPU ให้เกม
+gerekli	จำเป็น
+oyunda gereksiz	ไม่จำเป็นในเกม
+ açılışta başlayacak	 จะเริ่มพร้อม Windows
+ artık açılışta başlamayacak	 จะไม่เริ่มพร้อม Windows อีก
+Otomasyon, OMEN tuşu ve başlangıç seçenekleri.	ระบบอัตโนมัติ ปุ่ม OMEN และตัวเลือกการเริ่มระบบ
+ARAYÜZ TEMASI	ธีมอินเทอร์เฟซ
+DİL / LANGUAGE	ภาษา / LANGUAGE
+Ghost Kırmızı	แดงผี
+Neon Mavi	ฟ้านีออน
+Mor Gece	ราตรีม่วง
+Zümrüt	มรกต
+Gün Batımı	พระอาทิตย์ตก
+Sakura	ซากุระ
+Siyah Beyaz	ขาวดำ
+Siyah	ดำ
+Beyaz	ขาว
+Altın	ทอง
+Windows açılışında başlat	เริ่มพร้อม Windows
+Oturum açılınca tepside, yönetici olarak sessizce başlar (pilde de). OMEN tuşu için gerekli.	หลังลงชื่อเข้าใช้จะเริ่มเงียบ ๆ ในถาดระบบในฐานะผู้ดูแล (แม้ใช้แบต) จำเป็นสำหรับปุ่ม OMEN
+OMEN tuşu bu uygulamayı açsın	ให้ปุ่ม OMEN เปิดแอปนี้
+Klavyedeki OMEN tuşu paneli açar / gizler. OMEN Gaming Hub'ı kaldırırsan yalnızca bu uygulama açılır.	ปุ่ม OMEN บนคีย์บอร์ดแสดง / ซ่อนแผง หากลบ OMEN Gaming Hub จะเปิดเฉพาะแอปนี้
+Oyun açılınca otomatik MAKSİMUM	สูงสุดอัตโนมัติเมื่อเปิดเกม
+Listeden bir oyun algılanınca (adaptör takılıysa) Maksimum moda geçer, oyun kapanınca önceki moda döner.	เมื่อตรวจพบเกมในรายการ (เสียบสายชาร์จ) จะเปลี่ยนเป็นโหมดสูงสุด และกลับโหมดเดิมเมื่อปิดเกม
+Maksimum modunda fanlar MAX	พัดลม MAX ในโหมดสูงสุด
+Maksimum moddayken fanlar tam hızda döner (en serin, en stabil boost). Kapalıysa Fan sayfasındaki mod kullanılır.	ในโหมดสูงสุดพัดลมหมุนเต็มที่ (เย็นที่สุด บูสต์นิ่งที่สุด) หากปิดจะใช้โหมดในหน้าพัดลม
+CPU watt sınırı (Sessiz 15 W · Dengeli 20 W · Performans 30 W)	ขีดจำกัดวัตต์ CPU (เงียบ 15 W · สมดุล 20 W · ประสิทธิภาพ 30 W)
+CPU Güç	พลังงาน CPU
+ÇALIŞMA ŞEKLİ	วิธีการทำงาน
+Plana göre	ตามแผน
+Sabit watt	วัตต์คงที่
+AI yönetsin	ให้ AI จัดการ
+Sessiz 15 · Dengeli 20 · Performans 30 W	เงียบ 15 · สมดุล 20 · ประสิทธิภาพ 30 W
+Seçtiğin watt tüm modlarda	วัตต์ที่คุณเลือกในทุกโหมด
+Yüke ve sıcaklığa göre otomatik	อัตโนมัติตามโหลดและอุณหภูมิ
+WATT SEÇ	เลือกวัตต์
+MOD PLANI	แผนโหมด
+Plana dön	กลับไปที่แผน
+Soğutucu şart	ต้องมีพัดลมเสริม
+Ölçülüyor…	กำลังวัด…
+Rastgele	สุ่ม
+Lav	ลาวา
+Kuzey Işığı	แสงเหนือ
+Neon	นีออน
+Fırtına	พายุ
+Matrix	เมทริกซ์
+CPU Yükü	โหลด CPU
+Yeni renk geçişi	การเปลี่ยนสีแบบใหม่
+Akan kızıl	สีแดงเข้มไหลวน
+Turuncu → mor	ส้ม → ม่วง
+Yeşil ↔ mor	เขียว ↔ ม่วง
+Camgöbeği / pembe	ฟ้าอมเขียว / ชมพู
+Şimşek çakar	ฟ้าแลบ
+Yeşil kod	โค้ดสีเขียว
+Yüke göre nabız	ชีพจรตามโหลด
+AI: pilde ekranı 60 Hz yap	AI: หน้าจอ 60 Hz เมื่อใช้แบต
+ortalama 	เฉลี่ย 
+sabit 	คงที่ 
+ · maks 	 · สูงสุด 
+sınır 	ขีดจำกัด 
+Yalnızca Akıllı Mod açıkken çalışır. Kullanmak için önce Kontrol Paneli'nden Akıllı Modu aç.	ทำงานเฉพาะเมื่อเปิดโหมดอัจฉริยะ เปิดโหมดอัจฉริยะที่แดชบอร์ดก่อน
+Akıllı Mod şu an direksiyonda	ตอนนี้โหมดอัจฉริยะเป็นผู้ควบคุม
+Akıllı Modu kapat ve seç	ปิดโหมดอัจฉริยะแล้วเลือก
+önerilen	แนะนำ
+· rapor için tıkla	· คลิกเพื่อดูรายงาน
+AI Raporu	รายงาน AI
+Tam ekran	เต็มจอ
+Pencere	หน้าต่าง
+Oyun & Performans	เกมและประสิทธิภาพ
+İnternet Boost	เร่งอินเทอร์เน็ต
+Alan Boşaltma	เพิ่มพื้นที่ว่าง
+Temalar	ธีม
+CPU & GPU Güç	พลังงาน CPU และ GPU
+DİL	ภาษา
+Koyu mod	โหมดมืด
+açık mod	โหมดสว่าง
+KOYU TEMALAR	ธีมมืด
+AÇIK TEMALAR	ธีมสว่าง
+GÖRÜNÜM MODU	โหมดการแสดงผล
+Evet	ใช่
+Hayır	ไม่
+Tamam	ตกลง
+Vazgeç	ยกเลิก
+Sistem	ระบบ
+Ağ	เครือข่าย
+Kontroller	การควบคุม
+Açılış animasyonu	แอนิเมชันเปิด
+Animasyon sesleri	เสียงแอนิเมชัน
+Kapanış animasyonu	แอนิเมชันปิด
+Açılış ve kapanış animasyonlarına eşlik eden sinematik sesler (darbeler, yıldırım, kül). Kapalıysa animasyonlar sessiz oynar.	เสียงแบบภาพยนตร์ประกอบแอนิเมชันเปิดและปิด (เสียงกระแทก ฟ้าผ่า ขี้เถ้า) หากปิด แอนิเมชันจะเล่นแบบไม่มีเสียง
+Pencereyi kapatınca yıldırım düşer, pencere yanıp kül olarak savrulur (yaklaşık 2 sn).	เมื่อปิดหน้าต่าง ฟ้าผ่าลงมา หน้าต่างลุกไหม้แล้วปลิวเป็นขี้เถ้า (ประมาณ 2 วินาที)
+Açılış sesi	เสียงเปิด
+Animasyona eşlik eden sinematik ses (darbeler, yıldırım, akor). Kapalıysa animasyon sessiz oynar.	เสียงแบบภาพยนตร์ประกอบแอนิเมชัน (เสียงกระแทก ฟ้าผ่า คอร์ด) หากปิด แอนิเมชันจะเล่นแบบไม่มีเสียง
+AI KİLİTLİ	AI ล็อกอยู่
+AI SEÇTİ	AI เลือก
+AI KAPALI	AI ปิด
+AI: arka plan uygulamalarını verimli çalıştır	AI: ให้แอปเบื้องหลังทำงานอย่างประหยัด
+Uygulama açılırken 7 saniyelik NEXUS giriş animasyonu (tıkla / tuşa bas: geç). Tepside başlarken gösterilmez.	อินโทร NEXUS 7 วินาทีเมื่อเปิดแอป (คลิก / กดปุ่ม: ข้าม) ไม่แสดงเมื่อเริ่มในถาดระบบ
+Ön planda olmayan uygulamalar Windows Verimlilik moduna (EcoQoS) alınır. İndirme / disk işi yapanlara, oyunlara ve sisteme dokunulmaz.	แอปที่ไม่ได้อยู่ด้านหน้าจะเข้าโหมดประหยัดของ Windows (EcoQoS) ไม่แตะแอปที่กำลังดาวน์โหลด / ใช้ดิสก์ เกม และระบบ
+Akıllı Mod açıkken pile geçince (oyun yoksa) ekranı 60 Hz'e alır, adaptör takılınca en yüksek Hz'e döner. Pil ömrünü belirgin uzatır.	เมื่อเปิดโหมดอัจฉริยะ หากเปลี่ยนเป็นแบต (ไม่มีเกม) หน้าจอจะเป็น 60 Hz และกลับเป็น Hz สูงสุดเมื่อเสียบสายชาร์จ ยืดอายุแบตได้มาก
+Her mod kendi watt'ı	แต่ละโหมดใช้วัตต์ของตัวเอง
+Yüke ve ısıya göre, en verimli	ตามโหลดและความร้อน ประหยัดที่สุด
+Zorla tam hız (sabit watt seçiliyken)	บังคับความเร็วเต็มที่ (เมื่อใช้วัตต์คงที่)
+Oyun açılınca profili otomatik uygula	ใช้โปรไฟล์อัตโนมัติเมื่อเปิดเกม
+Oyun ekle…	เพิ่มเกม…
+SON OYUN OTURUMU	เซสชันเกมล่าสุด
+BOOST MODU	โหมดบูสต์
+Özelleştir	ปรับแต่ง
+Öncelik	ลำดับความสำคัญ
+Sınırla	จำกัด
+İNDİRME	ดาวน์โหลด
+YÜKLEME	อัปโหลด
+GECİKME	ความหน่วง
+SİNYAL	สัญญาณ
+Bağlantı	การเชื่อมต่อ
+TEMİZLENEBİLECEKLER	สิ่งที่ล้างได้
+Seçilenleri temizle	ล้างที่เลือก
+Yeniden tara	สแกนใหม่
+Windows Disk Temizleme	การล้างข้อมูลบนดิสก์ของ Windows
+EFEKTLER  ·  ilk satır en iyileri	เอฟเฟกต์  ·  แถวแรกดีที่สุด
+Müzik	เพลง
+Ekran Rengi	สีหน้าจอ
+Plazma	พลาสมา
+Gökkuşağı Nefes	หายใจสายรุ้ง
+Yıldızlar	ดวงดาว
+EKRAN BELLEĞİ	หน่วยความจำวิดีโอ
+CPU GÜCÜ (WATT)	พลังงาน CPU (วัตต์)
+EKRAN KARTI HIZ AŞIRTMA	โอเวอร์คล็อกการ์ดจอ
+HIZLI İŞLEMLER	การทำงานด่วน
+Serin ve sessiz	เย็นและเงียบ
+Oyun ve iş	เกมและงาน
+En yüksek güç	พลังงานสูงสุด
+Shift+F2 / Esc ile kapat	ปิดด้วย Shift+F2 / Esc
+OTURUM İSTATİSTİKLERİ	สถิติเซสชัน
+EN ÇOK BELLEK KULLANANLAR	ใช้หน่วยความจำมากที่สุด
+SİSTEM DURUMU	สถานะระบบ
+SÜRÜCÜLER	ไดรฟ์
+Belleği boşalt	คืนหน่วยความจำ
+BAĞLANTI AYRINTILARI	รายละเอียดการเชื่อมต่อ
+Akıllı Modu aç	เปิดโหมดอัจฉริยะ
+Akıllı Modu kapat	ปิดโหมดอัจฉริยะ
+Klavye ışığı aç / kapa	เปิด / ปิดไฟคีย์บอร์ด
+Ekran 60 / en yüksek Hz	หน้าจอ 60 / Hz สูงสุด
+Ryzen SMU üzerinden işlemcinin çekebileceği gücü ve sıcaklığı (75 / 85 / 90°C) sınırlar; HP geri alırsa 3 sn'de bir yeniden uygular. Maksimum modda sınır yoktur.	จำกัดพลังงานและอุณหภูมิ (75 / 85 / 90°C) ของโปรเซสเซอร์ผ่าน Ryzen SMU หาก HP คืนค่าจะใช้ใหม่ทุก 3 วินาที โหมดสูงสุดไม่มีการจำกัด
+Oyunda OMEN Light Studio'yu duraklat	หยุด OMEN Light Studio ชั่วคราวระหว่างเล่นเกม
+Oyun açılınca klavye ışığı uygulaması durur (klavye son rengini korur, takılma yapmaz); oyun kapanınca efektler geri gelir.	เมื่อเปิดเกม แอปไฟคีย์บอร์ดจะหยุด (คีย์บอร์ดคงสีล่าสุด ไม่กระตุก) เมื่อปิดเกมเอฟเฟกต์จะกลับมา
+Oyun sırasında GPU OC	GPU OC ระหว่างเล่นเกม
+Oyun algılanınca GPU sayfasındaki OC değerleri uygulanır, oyun kapanınca stoka döner.	เมื่อตรวจพบเกมจะใช้ค่า OC ในหน้า GPU เมื่อปิดเกมจะกลับเป็นค่าโรงงาน
+Adaptör çıkınca otomatik SESSİZ	เงียบอัตโนมัติเมื่อถอดสายชาร์จ
+Pile geçince Sessiz moda, adaptör takılınca önceki moda döner.	เมื่อใช้แบตจะเข้าโหมดเงียบ เสียบสายชาร์จแล้วกลับโหมดเดิม
+Canlı telemetri	การวัดค่าแบบสด
+Panel açıkken CPU/GPU/fan değerlerini gösterir. Oyun sırasında ve pencere gizliyken zaten durur.	แสดงค่า CPU/GPU/พัดลมเมื่อเปิดแผงอยู่ หยุดเองอยู่แล้วระหว่างเล่นเกมและเมื่อซ่อนหน้าต่าง
+Windows açılışında başlatma etkin	เปิดการเริ่มพร้อม Windows แล้ว
+Windows açılışında başlatma kapatıldı	ปิดการเริ่มพร้อม Windows แล้ว
+Başlangıç görevi ayarlanamadı	ตั้งค่างานเริ่มต้นระบบไม่ได้
+PİL SAĞLIĞI	สุขภาพแบตเตอรี่
+Pil sağlığı ölçülüyor…	กำลังวัดสุขภาพแบตเตอรี่…
+Pil sağlığı: %	สุขภาพแบตเตอรี่: %
+ (fabrika kapasitesine göre)	 (เทียบกับความจุจากโรงงาน)
+Pil sağlığı okunamadı	อ่านสุขภาพแบตเตอรี่ไม่ได้
+HP Adaptive Battery Extender	HP Adaptive Battery Extender
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar (BIOS ayarı).	เมื่อเสียบสายชาร์จไว้นาน HP จะจำกัดการชาร์จเองที่ ~80% (การตั้งค่า BIOS)
+Adaptörde uzun süre kalınca HP şarjı kendisi ~%80'de sınırlar · durum: 	เมื่อเสียบสายชาร์จไว้นาน HP จะจำกัดการชาร์จเองที่ ~80% · สถานะ: 
+AKTİF (sınırlıyor)	ทำงาน (กำลังจำกัด)
+beklemede	รออยู่
+BIOS ayarı okunamadı.	อ่านการตั้งค่า BIOS ไม่ได้
+ (yeniden başlatınca kesinleşir)	 (ยืนยันหลังรีสตาร์ท)
+açıldı	เปิดแล้ว
+kapatıldı	ปิดแล้ว
+BIOS ayarı değiştirilemedi (kod 	เปลี่ยนการตั้งค่า BIOS ไม่ได้ (รหัส 
+Şarj uyarısı: pil bu seviyeye gelince haber ver	แจ้งเตือนการชาร์จ: แจ้งเมื่อแบตถึงระดับนี้
+Uyarı kapalı.	ปิดการแจ้งเตือน
+Pilde çalışıyor (%	กำลังใช้แบตเตอรี่ (%
+ — uyarı seviyesi (%	 — เกินระดับแจ้งเตือน (%
+) aşıldı: adaptörü çıkarabilirsin.	): ถอดสายชาร์จได้
+Şarj oluyor: %	กำลังชาร์จ: %
+'e gelince haber verilecek.	แล้วจะแจ้งเตือน
+Pil sağlığı için adaptörü çıkarabilirsin (uyarı seviyesi %	เพื่อสุขภาพแบตเตอรี่ ถอดสายชาร์จได้ (ระดับแจ้งเตือน %
+OYUN LİSTESİ  (exe adları, virgülle ayır)	รายการเกม  (ชื่อ exe คั่นด้วยจุลภาค)
+Oyun listesi kaydedildi	บันทึกรายการเกมแล้ว
+MAKSİMUM FPS İÇİN İPUÇLARI	เคล็ดลับเพื่อ FPS สูงสุด
+•  Pilde FPS 30'a kilitleniyorsa: NVIDIA Uygulaması → Grafik → "Pil Güçlendirme / Battery Boost" KAPALI olmalı.\n	•  หาก FPS ถูกล็อกที่ 30 เมื่อใช้แบต: NVIDIA App → กราฟิก → ต้องปิด "Battery Boost"\n
+•  En yüksek FPS: adaptör takılı + Maksimum mod + GPU gücü Maksimum + ekran en yüksek Hz.\n	•  FPS สูงสุด: เสียบสายชาร์จ + โหมดสูงสุด + พลังงาน GPU สูงสุด + หน้าจอ Hz สูงสุด\n
+•  CS2 başlatma seçenekleri (Steam → CS2 → Özellikler):  -novid +fps_max 0\n	•  ตัวเลือกการเปิด CS2 (Steam → CS2 → คุณสมบัติ):  -novid +fps_max 0\n
+•  NVIDIA Denetim Masası → 3D ayarları → Güç yönetimi: "Maksimum performansı tercih et", Düşük gecikme: Açık.	•  แผงควบคุม NVIDIA → การตั้งค่า 3D → การจัดการพลังงาน: "เลือกประสิทธิภาพสูงสุด", ความหน่วงต่ำ: เปิด
+Paneli aç	เปิดแผง
+Çıkış	ออก
+Uygulama tepside çalışmaya devam ediyor. OMEN tuşu ile tekrar açabilirsin.	แอปยังทำงานในถาดระบบ เปิดใหม่ได้ด้วยปุ่ม OMEN
+ algılandı → MAKSİMUM	 ตรวจพบ → สูงสุด
+Oyun analizi	การวิเคราะห์เกม
+GPU darboğazı (GPU tam yükte: daha fazla FPS için GPU OC / ayarları düşür)	คอขวดที่ GPU (GPU ทำงานเต็ม: หากต้องการ FPS เพิ่มให้ OC GPU / ลดการตั้งค่า)
+CPU darboğazı (tek çekirdek dolu: GPU OC FPS'i artırmaz, CPU gücü / oyun ayarları önemli)	คอขวดที่ CPU (คอร์เดียวเต็ม: OC GPU ไม่ช่วยเพิ่ม FPS ต้องดูพลังงาน CPU / การตั้งค่าเกม)
+Darboğaz yok gibi (FPS sınırı, V-Sync veya oyun motoru sınırı olabilir)	ดูเหมือนไม่มีคอขวด (อาจเป็นขีดจำกัด FPS, V-Sync หรือขีดจำกัดของเอนจิน)
+: ort. GPU %	: GPU เฉลี่ย %
+, en yoğun çekirdek %	, คอร์ที่ทำงานหนักที่สุด %
+, CPU %	, CPU %
+ | CPU ort. 	 | CPU เฉลี่ย 
+ — ISIDAN KISILIYOR (sürenin %	 — ลดความเร็วจากความร้อน (≥95°C เป็นเวลา %
+'inde ≥95°C): soğutma / termal macun	ของเวลาทั้งหมด): ตรวจระบบระบายความร้อน / ซิลิโคน
+Güç planı etkinleştirilemedi (kod 	เปิดใช้แผนพลังงานไม่ได้ (รหัส 
+OYUN LİSTESİ	รายการเกม
+Bu oyunlar açılınca NEXUS Maksimum moda geçer (Akıllı Mod tam ekran oyunları ayrıca kendisi de tanır).	เมื่อเปิดเกมเหล่านี้ NEXUS จะเปลี่ยนเป็นโหมดสูงสุด (โหมดอัจฉริยะยังจดจำเกมเต็มจอได้เองด้วย)
+Seçileni kaldır	ลบที่เลือก
+Oyunun .exe dosyasını seç	เลือกไฟล์ .exe ของเกม
+Oyun (*.exe)	เกม (*.exe)
+Önce listeden bir oyun seç	เลือกเกมจากรายการก่อน
+Stok 0/0 · Güvenli +100/+500 · Performans +150/+800 · Agresif +200/+1000 MHz (çekirdek / bellek) — butonlar hemen uygular	ค่าโรงงาน 0/0 · ปลอดภัย +100/+500 · ประสิทธิภาพ +150/+800 · แรง +200/+1000 MHz (คอร์ / หน่วยความจำ) — ปุ่มใช้ทันที
+Bu değişiklik bilgisayar yeniden başlatılınca geçerli olur. Açık işlerini kaydet.	การเปลี่ยนแปลงนี้มีผลหลังรีสตาร์ทเครื่อง บันทึกงานที่เปิดอยู่
+Şimdi yeniden başlat	รีสตาร์ทตอนนี้
+Daha sonra	ภายหลัง
+Bilgisayar yeniden başlatılıyor…	กำลังรีสตาร์ทเครื่อง…
+Değişiklik bir sonraki yeniden başlatmada geçerli olacak	การเปลี่ยนแปลงจะมีผลเมื่อรีสตาร์ทครั้งถัดไป
+PawnIO yok	ไม่มี PawnIO
+OMEN ile ilgili her şeyi kaldır (NEXUS yerine geçer)	ลบทุกอย่างของ OMEN (NEXUS ทำหน้าที่แทน)
+OMEN Gaming Hub, OMEN Light Studio, HP Omen HSA servisi ve OMEN Overlay / Install Monitor görevlerini kaldırır. Fan, mod, GPU, klavye ışığı ve OMEN tuşu NEXUS'ta.	ลบ OMEN Gaming Hub, OMEN Light Studio, บริการ HP Omen HSA และงาน OMEN Overlay / Install Monitor พัดลม โหมด GPU ไฟคีย์บอร์ด และปุ่ม OMEN อยู่ใน NEXUS
+OMEN Gaming Hub, OMEN Light Studio, HP Omen servisi ve OMEN görevleri kaldırılacak.\n\nBunların hepsini NEXUS yönetir (fan, performans modu, GPU gücü, klavye ışığı, OMEN tuşu). Microsoft Store'dan tekrar kurulabilir.\n\nDevam edilsin mi?	จะลบ OMEN Gaming Hub, OMEN Light Studio, บริการ HP Omen และงานของ OMEN\n\nNEXUS จัดการทั้งหมดนี้ (พัดลม โหมดประสิทธิภาพ พลังงาน GPU ไฟคีย์บอร์ด ปุ่ม OMEN) ติดตั้งใหม่ได้จาก Microsoft Store\n\nดำเนินการต่อหรือไม่?
+ BİLEŞEN BULUNDU	 ส่วนประกอบที่พบ
+Hepsini kaldır	ลบทั้งหมด
+Otomatik bellek temizleme (oyunlar için)	ล้างหน่วยความจำอัตโนมัติ (สำหรับเกม)
+Oyun açılınca ve oyun sırasında boş RAM azalınca Windows'un bekleme belleğini boşaltır; uzun oyunlarda takılmayı ve RAM dolmasını azaltır.	เมื่อเปิดเกมและเมื่อ RAM ว่างเหลือน้อยระหว่างเล่น จะล้างหน่วยความจำสแตนด์บายของ Windows ลดการกระตุกและ RAM เต็มในการเล่นนาน ๆ
+Yapay zekâ çekirdeği sistemi yönetiyor	แกน AI กำลังจัดการระบบ
+Yapay zekâ çekirdeği uykuda · başlatmak için çekirdeğe tıkla	แกน AI กำลังหลับ · คลิกที่แกนเพื่อเริ่ม
+  (önce çekirdeği aç)	  (เปิดแกนก่อน)
+Çekirdeğe tıkla: AI'yi kapat. Kapanınca tüm AI özellikleri devre dışı kalır, sistem planına döner.	คลิกที่แกน: ปิด AI เมื่อปิด ฟีเจอร์ AI ทั้งหมดจะหยุดทำงานและระบบกลับไปใช้แผนเดิม
+Çekirdeğe tıkla: AI'yi başlat.	คลิกที่แกน: เริ่ม AI
+Akıllı plan	แผนอัจฉริยะ
+Yüke, oyuna, pile ve ısıya göre Sessiz / Dengeli / Performans / Maksimum arasında geçer.	สลับระหว่างเงียบ / สมดุล / ประสิทธิภาพ / สูงสุด ตามโหลด เกม แบตเตอรี่ และความร้อน
+CPU güç yönetimi	การจัดการพลังงาน CPU
+GPU güç yönetimi	การจัดการพลังงาน GPU
+Oyunda darboğaza göre 80 / 95 / 120 W, ısınınca bir kademe düşer.	ในเกมใช้ 80 / 95 / 120 W ตามคอขวด ลดลงหนึ่งระดับเมื่อร้อน
+Isı koruması	ป้องกันความร้อน
+Uygulama öğrenme	การเรียนรู้แอป
+derin boşta	ว่างลึก
+2 dakika dokunulmazsa en düşük güce iner, dokununca geri döner.	เมื่อไม่ได้ใช้งาน 2 นาทีจะลดเป็นพลังงานต่ำสุด แตะแล้วกลับมา
+Derin boştayken klavye ışığını kısar.	หรี่ไฟคีย์บอร์ดเมื่ออยู่ในสถานะว่างลึก
+Pile geçince (oyun yoksa) ekranı 60 Hz yapar, adaptörde en yüksek Hz.	เมื่อใช้แบต (ไม่มีเกม) หน้าจอ 60 Hz เมื่อเสียบสายชาร์จใช้ Hz สูงสุด
+Bellek temizliği	ล้างหน่วยความจำ
+Pil koruması	ปกป้องแบตเตอรี่
+Oyun algılanınca (adaptörde) güvenli GPU hız aşırtması açar.	เมื่อตรวจพบเกม (เสียบสายชาร์จ) จะเปิดการโอเวอร์คล็อก GPU อย่างปลอดภัย
+Oyunda ağ önceliği	ให้ความสำคัญเครือข่ายในเกม
+Oyun açılınca İnternet Boost'u otomatik açar, oyuna öncelik verir.	เมื่อเปิดเกมจะเปิดเร่งอินเทอร์เน็ตอัตโนมัติและให้ความสำคัญกับเกม
+ açıldı	 เปิดแล้ว
+ kapatıldı	 ปิดแล้ว
+Hazır ayar: 	ค่าที่ตั้งไว้: 
+EN ÇOK FPS	FPS มากที่สุด
+Her şey AI'de	ให้ AI ทั้งหมด
+yük sıçraması	โหลดพุ่ง
+öğrenilmiş: 	เรียนรู้แล้ว: 
+güç sınırına takıldı	ชนขีดจำกัดพลังงาน
+tek çekirdek tepkisi	การตอบสนองคอร์เดียว
+2 dk dokunulmadı → derin boşta (CPU 	ไม่ได้ใช้ 2 นาที → ว่างลึก (CPU 
+, klavye ışığı kısıldı	, หรี่ไฟคีย์บอร์ดแล้ว
+Geri döndün → normal güç	กลับมาแล้ว → พลังงานปกติ
+ → tasarruf: CPU en fazla 15 W	 → ประหยัด: CPU สูงสุด 15 W
+ doldu → bekleme belleği boşaltıldı	 เต็ม → ล้างหน่วยความจำสแตนด์บายแล้ว
+Sıcaklık hızla artıyor (	อุณหภูมิเพิ่มเร็ว (
+çok düşük (≤12 W)	ต่ำมาก (≤12 W)
+düşük (13-20 W)	ต่ำ (13-20 W)
+ · derin boşta	 · ว่างลึก
+Zamanın dağılımı: 	การกระจายเวลา: 
+Bağlantı yok	ไม่มีการเชื่อมต่อ
+Beklemede (öncelik verilecek uygulama yok)	รออยู่ (ไม่มีแอปที่ต้องให้ความสำคัญ)
+Aktif · 	ใช้งาน · 
+ öncelikli, 	 ได้รับความสำคัญ, 
+ sınırlı uygulama	 แอปถูกจำกัด
+Geçici dosyalar	ไฟล์ชั่วคราว
+Kullanıcı ve Windows Temp klasörleri	โฟลเดอร์ Temp ของผู้ใช้และ Windows
+Windows Update önbelleği	แคช Windows Update
+Kurulmuş güncellemelerin indirilen dosyaları	ไฟล์ดาวน์โหลดของอัปเดตที่ติดตั้งแล้ว
+Teslim İyileştirme önbelleği	แคชการเพิ่มประสิทธิภาพการส่ง
+Windows'un diğer PC'lerle paylaştığı güncelleme parçaları	ส่วนของอัปเดตที่ Windows แชร์กับเครื่องอื่น
+Geri Dönüşüm Kutusu	ถังรีไซเคิล
+Tüm sürücülerdeki silinmiş dosyalar	ไฟล์ที่ลบแล้วในทุกไดรฟ์
+Hata raporları ve döküm dosyaları	รายงานข้อผิดพลาดและไฟล์ดัมพ์
+WER raporları, mavi ekran dökümleri, LiveKernelReports	รายงาน WER, ดัมพ์หน้าจอสีฟ้า, LiveKernelReports
+Tarayıcı önbellekleri	แคชเบราว์เซอร์
+Chrome, Edge, Brave, Opera GX (geçmiş / şifreler silinmez)	Chrome, Edge, Brave, Opera GX (ไม่ลบประวัติ / รหัสผ่าน)
+Küçük resim önbelleği	แคชภาพขนาดย่อ
+Gezgin küçük resimleri (yeniden oluşturulur)	ภาพขนาดย่อของ Explorer (สร้างใหม่ได้)
+Gölgelendirici önbelleği	แคชเชเดอร์
+En yeni 2 yedek kalır	เก็บสำรอง 2 รายการล่าสุดไว้
+ açık: kapatınca temizlenir	 เปิดอยู่: จะล้างเมื่อปิด
+Şafak	รุ่งอรุณ
+Lila Bahçe	สวนไลแลค
+Altın Kum	ทรายทอง
+AI yönetiyor	AI จัดการอยู่
+ boş / 	 ว่าง / 
+Koyu / açık mod (her mod kendi seçtiğin temayı kullanır)	โหมดมืด / สว่าง (แต่ละโหมดจำธีมของตัวเอง)
+İndirme / yükleme hızı ve gecikme. Tıkla: İnternet Boost	ความเร็วดาวน์โหลด / อัปโหลดและความหน่วง คลิก: เร่งอินเทอร์เน็ต
+, tam hız kilidi	, ล็อกความเร็วเต็มที่
+GPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'GPU güç yönetimi'ni kapatın.	ตอนนี้ AI จัดการพลังงาน GPU อยู่ · ปิด "การจัดการพลังงาน GPU" ในเมนู NEXUS × AI
+ teması · 	 ธีม · 
+ tema · koyu ve açık mod için ayrı seç. Başlıktaki ay / güneş düğmesi ikisi arasında geçiş yapar.	 ธีม · เลือกแยกกันสำหรับโหมดมืดและสว่าง ปุ่มพระจันทร์ / พระอาทิตย์บนแถบชื่อใช้สลับ
+ANİME · JAPON	อนิเมะ · ญี่ปุ่น
+SADE TEMALAR  ·  tek renk, düz	ธีมเรียบง่าย  ·  สีเดียว แบนราบ
+İpucu: koyu bir tema seçince koyu modun teması o olur, açık tema seçince açık modunki. Ay / güneş düğmesi ikisini hatırlar.	เคล็ดลับ: ธีมมืดที่เลือกจะเป็นธีมของโหมดมืด ธีมสว่างเป็นของโหมดสว่าง ปุ่มพระจันทร์ / พระอาทิตย์จำไว้ทั้งสองแบบ
+MAKS FPS · DÜŞÜK GECİKME	FPS สูงสุด · ความหน่วงต่ำ
+AAA / Sinematik	AAA / ภาพยนตร์
+GÖRSEL KALİTE · DENGELİ ISI	คุณภาพภาพ · ความร้อนสมดุล
+Performans mod, CPU 45 W, GPU OC +100/+500, akıllı fan eğrisi, oyun önceliği yüksek, ağ önceliği.	โหมดประสิทธิภาพ, CPU 45 W, GPU OC +100/+500, เส้นโค้งพัดลมอัจฉริยะ, ความสำคัญของเกมสูง, ความสำคัญเครือข่าย
+Serin & Sessiz	เย็นและเงียบ
+DÜŞÜK FAN · DÜŞÜK ISI	พัดลมต่ำ · ความร้อนต่ำ
+Dengeli mod, CPU 20 W, ekran 60 Hz, OC yok. Pilde oyun algılanınca otomatik seçilir.	โหมดสมดุล, CPU 20 W, หน้าจอ 60 Hz, ไม่ OC เลือกอัตโนมัติเมื่อตรวจพบเกมขณะใช้แบต
+Yayıncı	สตรีมเมอร์
+OYUN + YAYIN / DISCORD	เกม + สตรีม / DISCORD
+Performans mod, CPU 45 W (kodlama için pay), GPU OC +100/+500, fan eğrisi, OBS ve Discord'a ağ önceliği.	โหมดประสิทธิภาพ, CPU 45 W (เผื่อสำหรับการเข้ารหัส), GPU OC +100/+500, เส้นโค้งพัดลม, ความสำคัญเครือข่ายสำหรับ OBS และ Discord
+AI Otomatik	AI อัตโนมัติ
+AKILLI MOD KARAR VERİR	โหมดอัจฉริยะตัดสินใจ
+Oyun açılınca mod, watt, OC, fan, öncelik ve ağ birlikte ayarlanır.  Oyun içi panel: Shift+F2	เมื่อเปิดเกม โหมด วัตต์ OC พัดลม ความสำคัญ และเครือข่ายจะถูกตั้งค่าพร้อมกัน  แผงในเกม: Shift+F2
+Oyun algılanınca profil uygulanır, kapanınca her şey eski haline döner. Pilde "Pil Oyunu" kullanılır.	เมื่อตรวจพบเกมจะใช้โปรไฟล์ เมื่อปิดทุกอย่างกลับเหมือนเดิม เมื่อใช้แบตจะใช้ "เล่นเกมด้วยแบต"
+AI kapalı · NEXUS × AI menüsünden AI'yi açın.	AI ปิด · เปิด AI ในเมนู NEXUS × AI
+Varsayılan oyun modu: 	โหมดเกมเริ่มต้น: 
+Varsayılan (	ค่าเริ่มต้น (
+Tıkla: bu oyunun profilini değiştir (Varsayılan → eSpor → AAA → … )	คลิก: เปลี่ยนโปรไฟล์ของเกมนี้ (ค่าเริ่มต้น → อีสปอร์ต → AAA → … )
+Henüz kayıtlı oyun oturumu yok. Bir oyun oynayınca sıcaklık / watt / frekans özeti burada görünür.	ยังไม่มีเซสชันเกมที่บันทึกไว้ หลังเล่นเกมจะมีสรุปอุณหภูมิ / วัตต์ / ความถี่แสดงที่นี่
+Oyun modu: 	โหมดเกม: 
+Oyuna ve seçtiğin uygulamalara ağ önceliği verir, arka planda internet yiyen uygulamaları sınırlar.	ให้ความสำคัญเครือข่ายแก่เกมและแอปที่คุณเลือก และจำกัดแอปที่กินอินเทอร์เน็ตอยู่เบื้องหลัง
+Ağ trafiğine dokunulmaz	ไม่แตะการรับส่งข้อมูลเครือข่าย
+Oyunda oyuna öncelik verir	ระหว่างเล่นให้ความสำคัญกับเกม
+Seçtiğin uygulamalar, her zaman	แอปที่คุณเลือก ตลอดเวลา
+ÇALIŞAN UYGULAMALAR · ÖNCELİK / SINIR	แอปที่ทำงานอยู่ · ความสำคัญ / จำกัด
+çalışmıyor	ไม่ได้ทำงาน
+ · kanal 	 · ช่อง 
+ · ort. 	 · เฉลี่ย 
+Durum: 	สถานะ: 
+ · oyun bekleniyor	 · รอเกม
+taranıyor…	กำลังสแกน…
+Seçili: 	เลือกแล้ว: 
+ boşaltılabilir	 ที่ล้างได้
+Seçilen 	จะล้างหมวดที่เลือก: 
+ kategori temizlenecek. Silinen dosyalar geri alınamaz (kişisel dosyalara dokunulmaz). Devam edilsin mi?	 ไฟล์ที่ลบจะกู้คืนไม่ได้ (ไม่แตะไฟล์ส่วนตัว) ดำเนินการต่อหรือไม่?
+Temizleniyor…	กำลังล้าง…
+ boşaltıldı	 ล้างแล้ว
+Alan boşaltma: 	เพิ่มพื้นที่ว่าง: 
+Boşaltıldı	ล้างแล้ว
+Boost kapalı	ปิดบูสต์
+Trafiğe dokunma	ไม่แตะการรับส่งข้อมูล
+Oyuna öncelik	ให้ความสำคัญกับเกม
+Boost özel	บูสต์แบบกำหนดเอง
+Seçtiğin uygulamalar	แอปที่คุณเลือก
+en hızlı çekirdek	คอร์ที่เร็วที่สุด
+CPU sıcaklık (°C)	อุณหภูมิ CPU (°C)
+CPU güç (W)	พลังงาน CPU (W)
+GPU sıcaklık (°C)	อุณหภูมิ GPU (°C)
+GPU güç (W)	พลังงาน GPU (W)
+Süre · mod · oyun	ระยะเวลา · โหมด · เกม
+adaptörde	เสียบสายชาร์จ
+ Hz (en fazla 	 Hz (สูงสุด 
+Akıllı Mod	โหมดอัจฉริยะ
+ · CPU 	 · CPU 
+CPU sınırı	ขีดจำกัด CPU
+ · adaptörde	 · เสียบสายชาร์จ
+ · pilde	 · ใช้แบต
+Açık kalma	เวลาทำงาน
+İşlem sayısı	จำนวนโปรเซส
+Adaptör	อะแดปเตอร์
+Bağlantı hızı	ความเร็วลิงก์
+Radyo / kanal	วิทยุ / ช่อง
+Gecikme (1.1.1.1)	ความหน่วง (1.1.1.1)
+ ms · ort 	 ms · เฉลี่ย 
+Paket kaybı	แพ็กเก็ตสูญหาย
+Toplam indirilen / yüklenen	ดาวน์โหลด / อัปโหลดทั้งหมด
+Donanım bağlanıyor…	กำลังเชื่อมต่อฮาร์ดแวร์…
+Profiller yükleniyor…	กำลังโหลดโปรไฟล์…
+Gece Yarısı	เที่ยงคืน
+Kızıl Gezegen	ดาวเคราะห์สีแดง
+Gül Kurusu	กุหลาบแห้ง
+Neon Şehir	เมืองนีออน
+Mürdüm	พลัม
+Çelik	เหล็ก
+Şeftali	พีช
+Gül	กุหลาบ
+Gökyüzü	ท้องฟ้า
+Pamuk Şeker	สายไหม
+Kiraz Çiçeği	ดอกซากุระ
+Çöl Güneşi	ดวงอาทิตย์ทะเลทราย
+Pastel Yeşil	เขียวพาสเทล
+Deniz Köpüğü	ฟองทะเล
+Kırmızı	แดง
+Yeşil	เขียว
+Fuşya	บานเย็น
+Açık Mor	ม่วงอ่อน
+Açık Mavi	ฟ้าอ่อน
+Açık Yeşil	เขียวอ่อน
+Açık Pembe	ชมพูอ่อน
+(yok)	(ไม่มี)
+NVAPI kullanılamıyor	ใช้ NVAPI ไม่ได้
+P-state okunamadı (	อ่าน P-state ไม่ได้ (
+P0 bulunamadı	ไม่พบ P0
+Düzenlenebilir saat yok	ไม่มีสัญญาณนาฬิกาที่แก้ไขได้
+NVAPI hata kodu 	รหัสข้อผิดพลาด NVAPI 
+Güç yönetimi: maksimum performans	การจัดการพลังงาน: ประสิทธิภาพสูงสุด
+Düşük gecikme: açık	ความหน่วงต่ำ: เปิด
+Doku filtreleme: yüksek performans	การกรองพื้นผิว: ประสิทธิภาพสูง
+Dikey eşitleme: kapalı	การซิงค์แนวตั้ง: ปิด
+Kare hızı sınırı: kapalı	ขีดจำกัดอัตราเฟรม: ปิด
+Gölgelendirici önbelleği: sınırsız	แคชเชเดอร์: ไม่จำกัด
+DRS oturumu açılamadı	เปิดเซสชัน DRS ไม่ได้
+DRS ayarları yüklenemedi	โหลดการตั้งค่า DRS ไม่ได้
+Genel profil bulunamadı	ไม่พบโปรไฟล์ทั่วไป
+Kaydedilemedi (	บันทึกไม่ได้ (
+ ayarlanamadı (	 ตั้งค่าไม่ได้ (
+Intel işlemci: AMD güç sınırı yok	โปรเซสเซอร์ Intel: ไม่มีขีดจำกัดพลังงานของ AMD
+Bu Ryzen ailesi desteklenmiyor (	ไม่รองรับตระกูล Ryzen นี้ (
+İşlemci tanınamadı	ไม่รู้จักโปรเซสเซอร์
+PawnIO sürücüsü açılamadı (	เปิดไดรเวอร์ PawnIO ไม่ได้ (
+Modül yüklenemedi (	โหลดโมดูลไม่ได้ (
+ başarısız (	 ล้มเหลว (
+Otomatik: fan durması engellendi · CPU 	อัตโนมัติ: ป้องกันพัดลมหยุดแล้ว · CPU 
+AI kapalı — açmak ve ayarlamak için tıkla	AI ปิด — คลิกเพื่อเปิดและตั้งค่า
+Başlatılıyor…	กำลังเริ่ม…
+Watt'ı sabitle, mod planına bırak ya da AI yönetsin. Watt düştükçe sistem serinler ve pil uzar.	กำหนดวัตต์คงที่ ให้แผนโหมดจัดการ หรือให้ AI ดูแล วัตต์ยิ่งต่ำ ระบบยิ่งเย็นและแบตอึดขึ้น
+Her mod kendi watt'ını kullanır. İstediğin an buna dönebilirsin.	แต่ละโหมดใช้วัตต์ของตัวเอง กลับมาที่ตัวเลือกนี้ได้ทุกเมื่อ
+ · sıcaklık sınırı 	 · ขีดจำกัดอุณหภูมิ 
+EKO · SERİN	ประหยัด · เย็น
+Mod / AI belirler	โหมด / AI เป็นผู้ตัดสิน
+Eko · saat sınırı	ประหยัด · จำกัดสัญญาณนาฬิกา
+Serin · saat sınırı	เย็น · จำกัดสัญญาณนาฬิกา
+cTGP + Dynamic Boost · en çok FPS	cTGP + Dynamic Boost · FPS มากที่สุด
+CPU yavaşlamaz, GPU saatleri en yükseğe kilitlenir. Watt bir TAVANDIR: çekilen güç yüke bağlıdır.	CPU ไม่ลดความเร็ว สัญญาณนาฬิกา GPU ถูกล็อกที่สูงสุด วัตต์คือเพดาน: การใช้พลังงานจริงขึ้นกับโหลด
+Sabit CPU ve GPU watt'ını kaldırır, her mod kendi planına döner.	ยกเลิกวัตต์คงที่ของ CPU และ GPU แต่ละโหมดกลับไปใช้แผนของตัวเอง
+CPU gücünü şu an AI yönetiyor · NEXUS × AI menüsünden 'CPU güç yönetimi'ni kapatın.	ตอนนี้ AI จัดการพลังงาน CPU อยู่ · ปิด "การจัดการพลังงาน CPU" ในเมนู NEXUS × AI
+Eko / serin (saat sınırı)	ประหยัด / เย็น (จำกัดสัญญาณนาฬิกา)
+Temel güç (TGP)	พลังงานพื้นฐาน (TGP)
+Sabit: 	คงที่: 
+Plana göre (seçmek için çubuğa tıkla): 	ตามแผน (คลิกที่แถบเพื่อเลือก): 
+Seçili (uygulamak için bırak / tıkla): 	เลือกแล้ว (ปล่อย / คลิกเพื่อใช้): 
+  ·  sıcaklık sınırı 	  ·  ขีดจำกัดอุณหภูมิ 
+  ·  soğutucu / stand önerilir	  ·  แนะนำให้ใช้แท่นระบายความร้อน
+Plan: 	แผน: 
+Plan kullanılıyor.	กำลังใช้แผน
+Şu an SABİT watt kullanılıyor, plan beklemede.	ตอนนี้ใช้วัตต์คงที่ แผนรออยู่
+AI yönetiyor (CPU + GPU) · değiştirmek için NEXUS × AI menüsü.	AI จัดการอยู่ (CPU + GPU) · เปลี่ยนได้ในเมนู NEXUS × AI
+GPU gücünü AI yönetiyor	AI จัดการพลังงาน GPU
+ · NEXUS × AI menüsünden değiştir	 · เปลี่ยนในเมนู NEXUS × AI
+ W · sınır 	 W · ขีดจำกัด 
+Fabrika saatleri: OC yok (0 / 0). Sorun yaşarsan buna dön.	สัญญาณนาฬิกาโรงงาน: ไม่ OC (0 / 0) กลับมาที่นี่หากมีปัญหา
+Güvenli OC: çekirdek +100, bellek +500 MHz. Neredeyse her RTX 4070'te sorunsuz, ilk deneme için.	OC ปลอดภัย: คอร์ +100, หน่วยความจำ +500 MHz เสถียรบน RTX 4070 เกือบทุกตัว เหมาะสำหรับครั้งแรก
+Performans OC: çekirdek +150, bellek +800 MHz. Güvenli'de sorun yoksa bunu dene.	OC ประสิทธิภาพ: คอร์ +150, หน่วยความจำ +800 MHz ลองเมื่อแบบปลอดภัยเสถียร
+Sürgülerdeki çekirdek / bellek ofsetini GPU'ya uygular.	ใช้ออฟเซ็ตคอร์ / หน่วยความจำจากแถบเลื่อนกับ GPU
+OC'yi kaldırır, GPU fabrika saatlerine döner.	ยกเลิก OC GPU กลับไปใช้สัญญาณนาฬิกาโรงงาน
+Açıksa OC her Windows açılışında ve uykudan dönüşte otomatik uygulanır.	เมื่อเปิด OC จะถูกใช้อัตโนมัติทุกครั้งที่เปิด Windows และหลังตื่นจากโหมดสลีป
+GPU çekirdek saatine eklenen MHz. Yükseldikçe FPS artar, fazlası çökme yapar.	MHz ที่เพิ่มให้สัญญาณนาฬิกาคอร์ GPU ยิ่งมากยิ่งได้ FPS มากเกินไปจะแครช
+Ekran kartı belleğine eklenen MHz. Yüksek çözünürlükte FPS'e yardım eder.	MHz ที่เพิ่มให้หน่วยความจำวิดีโอ ช่วย FPS ที่ความละเอียดสูง
+AI bir hatayla karşılaştı, devam ediyor (	AI พบข้อผิดพลาดและยังทำงานต่อ (
+°C → güç 	°C → ลดพลังงานลง 
+ W kısıldı	 W
+  ·  CPU 	  ·  CPU 
+ ısı	 ความร้อน
+ · GPU 	 · GPU 
+ arka plan uygulaması verimli modda	 แอปเบื้องหลังอยู่ในโหมดประหยัด
+pilde yoğun	งานหนักขณะใช้แบต
+orta yük	โหลดปานกลาง
+boşta	ว่าง
+GPU darboğazı	คอขวดที่ GPU
+CPU darboğazı	คอขวดที่ CPU
+yoğun iş	งานหนัก
+ → Dengeli	 → สมดุล
+Pilde · 	ใช้แบต · 
+hafif iş	งานเบา
+ → Sessiz	 → เงียบ
+ · ısı yüksek → Performans	 · อุณหภูมิสูง → ประสิทธิภาพ
+) → Performans	) → ประสิทธิภาพ
+Uzun süre boşta → Sessiz	ว่างนาน → เงียบ
+) → Dengeli	) → สมดุล
+Oyun profili: 	โปรไฟล์เกม: 
+Plan → 	แผน → 
+maks. güç	พลังงานสูงสุด
+temel güç	พลังงานพื้นฐาน
+Sese göre yanar	สว่างตามเสียง
+Akışkan renkler	สีไหลลื่น
+Parıltı	ประกายวิบวับ
+Donanım uyumluluğu	ความเข้ากันได้ของฮาร์ดแวร์
+Listede seçili oyunu kaldırır.	ลบเกมที่เลือกออกจากรายการ
+Performans: HP performans modu, GPU tam güç (120 W), agresif CPU boost. Çoğu oyun için.	ประสิทธิภาพ: โหมดประสิทธิภาพของ HP, GPU พลังงานเต็ม (120 W), บูสต์ CPU แรง สำหรับเกมส่วนใหญ่
+Maksimum: iki fan da tam hız (~5800 / 6100 rpm). En serin, en gürültülü.	สูงสุด: พัดลมทั้งสองเต็มที่ (~5800 / 6100 rpm) เย็นที่สุด ดังที่สุด
+Manuel: CPU ve GPU fanını sürgülerle sabit bir hıza ayarla.	กำหนดเอง: ตั้งพัดลม CPU และ GPU เป็นความเร็วคงที่ด้วยแถบเลื่อน
+CPU fanının sabit hızı (yüzde ve rpm).	ความเร็วคงที่ของพัดลม CPU (เปอร์เซ็นต์และ rpm)
+GPU fanının sabit hızı (yüzde ve rpm).	ความเร็วคงที่ของพัดลม GPU (เปอร์เซ็นต์และ rpm)
+Her nokta bir sıcaklıkta fanın yüzde kaç döneceğini belirler. Sarı çizgi şu anki sıcaklık.	แต่ละจุดกำหนดว่าพัดลมจะหมุนกี่เปอร์เซ็นต์ที่อุณหภูมินั้น เส้นสีเหลืองคืออุณหภูมิปัจจุบัน
+Temel: cTGP ve Dynamic Boost kapalı (~80 W). Daha serin ve sessiz, daha az FPS.	พื้นฐาน: ปิด cTGP และ Dynamic Boost (~80 W) เย็นและเงียบกว่า FPS น้อยลง
+Dynamic Boost: CPU boştayken gücünü GPU'ya aktarır (~90 W).	Dynamic Boost: ส่งพลังงานที่ CPU ไม่ได้ใช้ไปให้ GPU (~90 W)
+Maksimum: cTGP + Dynamic Boost açık, RTX 4070 120 W'a kadar çeker. En çok FPS.	สูงสุด: เปิด cTGP + Dynamic Boost, RTX 4070 ดึงได้ถึง 120 W FPS มากที่สุด
+MSI Afterburner'ı stoka döndürür, kapatır ve açılışta başlamasını engeller (OC çakışmasın).	คืนค่า MSI Afterburner เป็นค่าโรงงาน ปิด และนำออกจากการเริ่มระบบ (ป้องกัน OC ขัดแย้ง)
+Ana renk: Sabit, Nefes, Kalp Atışı ve Flaş efektleri bu rengi kullanır.	สีหลัก: ใช้กับเอฟเฟกต์คงที่ หายใจ หัวใจเต้น และแฟลช
+İkinci renk: İki Renk efekti ana renk ile bu renk arasında geçiş yapar.	สีที่สอง: เอฟเฟกต์สองสีจะสลับระหว่างสีหลักและสีนี้
+Klavye ışığının parlaklığı.	ความสว่างของไฟคีย์บอร์ด
+Hareketli efektlerin hızı.	ความเร็วของเอฟเฟกต์เคลื่อนไหว
+" planını elle kullanmak istersen Akıllı Modu kapatıp bu planı seçebilirim. 	" ด้วยตัวเอง ฉันปิดโหมดอัจฉริยะแล้วเลือกแผนนี้ให้ได้ 
+İstediğin zaman alttaki anahtardan AI'yi tekrar açabilirsin.	เปิด AI อีกครั้งได้ทุกเมื่อด้วยสวิตช์ด้านล่าง
+ (sabit)	 (คงที่)
+, CPU sınırı uygulanamadı (SMU 	, ใช้ขีดจำกัด CPU ไม่ได้ (SMU 
+CPU güç sınırı güncellendi	อัปเดตขีดจำกัดพลังงาน CPU แล้ว
+CPU güç sınırı kaldırıldı (HP varsayılanı)	ยกเลิกขีดจำกัดพลังงาน CPU แล้ว (ค่าเริ่มต้น HP)
+uygulanamadı	ใช้ไม่ได้
+NEXUS · 	NEXUS · 
+NEXUS · Windows varsayılanı	NEXUS · ค่าเริ่มต้นของ Windows
+ W (adaptörde)	 W (เสียบสายชาร์จ)
+ (pilde)	 (ใช้แบต)
+GPU watt ayarı yalnız NVIDIA ekran kartlarında · bu kartta sürücü kendi yönetir	การตั้งวัตต์ GPU ใช้ได้กับการ์ด NVIDIA เท่านั้น · การ์ดนี้ไดรเวอร์จัดการเอง
+Intel işlemcide watt sınırı yok · Windows güç planı kullanılıyor	โปรเซสเซอร์ Intel ไม่มีขีดจำกัดวัตต์ · ใช้แผนพลังงานของ Windows
+Bu Ryzen ailesinde watt sınırı desteklenmiyor · Windows güç planı kullanılıyor	ตระกูล Ryzen นี้ไม่รองรับขีดจำกัดวัตต์ · ใช้แผนพลังงานของ Windows
+PawnIO sürücüsü kurulu değil · kurulum dosyasını yeniden çalıştırın	ยังไม่ได้ติดตั้งไดรเวอร์ PawnIO · เรียกใช้โปรแกรมติดตั้งอีกครั้ง
+CPU güç sınırı kullanılamıyor	ใช้ขีดจำกัดพลังงาน CPU ไม่ได้
+Intel · ölçülemiyor	Intel · วัดไม่ได้
+CPU güç sınırı (watt)	ขีดจำกัดพลังงาน CPU (วัตต์)
+ · tam destek	 · รองรับเต็มรูปแบบ
+ · deneysel destek	 · รองรับแบบทดลอง
+CPU sıcaklık / güç ölçümü	การวัดอุณหภูมิ / พลังงาน CPU
+yalnız sıcaklık (	เฉพาะอุณหภูมิ (
+bu sistemde okunamıyor	อ่านไม่ได้ในระบบนี้
+yalnız Ryzen 7040 / 8040 (Phoenix, Hawk Point)	เฉพาะ Ryzen 7040 / 8040 (Phoenix, Hawk Point)
+Ekran kartı ölçümü	การวัดการ์ดจอ
+NVIDIA · sıcaklık, güç, saat, bellek	NVIDIA · อุณหภูมิ พลังงาน สัญญาณนาฬิกา หน่วยความจำ
+kullanım + bellek (Windows sayaçları)	การใช้งาน + หน่วยความจำ (ตัวนับของ Windows)
+okunamıyor	อ่านไม่ได้
+yalnız NVIDIA ekran kartlarında	เฉพาะการ์ดจอ NVIDIA
+Fan kontrolü + termal mod	ควบคุมพัดลม + โหมดความร้อน
+HP BIOS · bu modelde kısmi olabilir	HP BIOS · รุ่นนี้อาจรองรับเพียงบางส่วน
+GPU güç modu (cTGP / Dynamic Boost)	โหมดพลังงาน GPU (cTGP / Dynamic Boost)
+HP OMEN / Victus + NVIDIA gerekli	ต้องใช้ HP OMEN / Victus + NVIDIA
+Klavye ışığı (4 bölge RGB)	ไฟคีย์บอร์ด (RGB 4 โซน)
+Pil özellikleri	ฟีเจอร์แบตเตอรี่
+pil + şarj sınırı (HP)	แบตเตอรี่ + จำกัดการชาร์จ (HP)
+pil modu (şarj sınırı yok)	โหมดแบตเตอรี่ (ไม่จำกัดการชาร์จ)
+pil yok (masaüstü)	ไม่มีแบตเตอรี่ (เดสก์ท็อป)
+Güç planı, AI, oyun modu, ağ, temizlik	แผนพลังงาน AI โหมดเกม เครือข่าย การล้างข้อมูล
+tüm bilgisayarlarda	ในทุกเครื่อง
+● tam   ◐ kısmi / yedek yol   ○ bu cihazda yok (kilitli, sistemi etkilemez)	● เต็มรูปแบบ   ◐ บางส่วน / ทางเลือก   ○ ไม่มีในอุปกรณ์นี้ (ล็อกไว้ ไม่กระทบระบบ)
+Klavye Işığı	ไฟคีย์บอร์ด
+açık	เปิด
+kapalı	ปิด
+Performans	ประสิทธิภาพ
+Maksimum	สูงสุด
+GÜNLÜK KULLANIM	ใช้งานทั่วไป
+AKTİF	ใช้งาน
+performans	ประสิทธิภาพ
+varsayılan	ค่าเริ่มต้น
+temel	พื้นฐาน
+GPU SICAKLIK	อุณหภูมิ GPU
+BIOS yok	ไม่มี BIOS
+normal	ปกติ
+SICAK	ร้อน
+AKILLI MOD (AI)	โหมดอัจฉริยะ (AI)
+CPU FANI	พัดลม CPU
+GPU FANI	พัดลม GPU
+Otomatik	อัตโนมัติ
+Manuel	กำหนดเอง
+okunamadı	อ่านไม่ได้
+Stok	ค่าโรงงาน
+Güvenli	ปลอดภัย
+NVAPI yok	ไม่มี NVAPI
+CPU Sıcaklık	อุณหภูมิ CPU
+Kapalı	ปิด
+CPU GÜÇ	พลังงาน CPU
+SOĞUTUCU ŞART	ต้องมีพัดลมเสริม
+ÖNERİLEN	แนะนำ
+Açık mod	โหมดสว่าง
+BAĞLANTI	การเชื่อมต่อ
+Derin boşta	ว่างลึก
+En çok FPS	FPS มากที่สุด
+AI YÖNETİYOR	AI จัดการอยู่
+DENGELİ	สมดุล

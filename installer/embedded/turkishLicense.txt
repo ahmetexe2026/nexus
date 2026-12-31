@@ -1,0 +1,50 @@
+﻿NEXUS PERFORMANS MERKEZİ - KULLANIM KOŞULLARI
+=============================================
+
+Lütfen kurmadan önce dikkatle okuyun.
+
+1. NE YAPAR
+   NEXUS, bilgisayarın donanımını doğrudan yönetir:
+   - HP BIOS WMI arayüzü üzerinden fan hızı, termal mod, klavye ışığı
+     ve pil ayarlarını yazar.
+   - Desteklenen AMD Ryzen mobil işlemcilerde, PawnIO çekirdek sürücüsü
+     aracılığıyla işlemcinin SMU birimine güç (watt) sınırları yazar.
+   - Windows güç planlarını oluşturur, değiştirir ve etkinleştirir.
+   - İsteğe bağlı: NVIDIA ekran kartı hız aşırtma (OC), ağ (QoS)
+     önceliklendirme, başlangıç uygulamaları ve temizlik işlemleri.
+
+2. RİSK
+   Bu ayarlar BIOS / donanım seviyesinde çalışır. Yanlış veya aşırı
+   değerler; aşırı ısınmaya, kararsızlığa, veri kaybına veya donanım
+   hasarına yol açabilir. Yazılım "OLDUĞU GİBİ" sunulur; hiçbir açık
+   veya örtük garanti verilmez. KULLANIM TÜMÜYLE SİZİN SORUMLULUĞUNUZDADIR.
+   Geliştirici, doğabilecek hiçbir zarardan sorumlu tutulamaz.
+
+3. UYUMLULUK
+   NEXUS yalnızca HP dizüstü bilgisayarlar (OMEN / Victus) için
+   tasarlanmıştır. Diğer markalarda fan ve klavye ışığı özellikleri
+   kapalı kalır. CPU watt sınırı yalnızca bilinen Ryzen mobil
+   ailelerinde etkinleşir.
+
+4. BAĞLANTI YOKTUR
+   NEXUS bağımsız bir projedir. HP Inc., OMEN, AMD veya NVIDIA ile
+   herhangi bir bağlantısı, ortaklığı veya onayı yoktur. Adı geçen
+   markalar sahiplerine aittir.
+
+5. PawnIO
+   PawnIO, namazso tarafından geliştirilen, imzalı, açık kaynaklı
+   ayrı bir sürücüdür ve kendi lisansına tabidir. Sürücüyü NEXUS
+   kurduysa, NEXUS kaldırılırken o da kaldırılır; önceden kuruluysa
+   size sorulur.
+
+6. AYARLAR
+   Ayarlarınız %APPDATA%\NEXUS klasöründe saklanır ve güncellemelerde
+   korunur.
+
+"Kabul ediyorum" seçeneğini işaretleyerek bu koşulları okuduğunuzu ve
+riskleri kabul ettiğinizi beyan edersiniz.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus

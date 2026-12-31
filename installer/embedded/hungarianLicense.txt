@@ -1,0 +1,56 @@
+﻿NEXUS TELJESÍTMÉNYKÖZPONT - FELHASZNÁLÁSI FELTÉTELEK
+====================================================
+
+Telepítés előtt figyelmesen olvassa el.
+
+1. MIT CSINÁL
+   A NEXUS közvetlenül vezérli a hardvert:
+   - A HP BIOS WMI-felületén keresztül írja a ventilátorsebességet,
+     a hőkezelési módot, a billentyűzet-világítást és az
+     akkumulátor-beállításokat.
+   - A támogatott mobil AMD Ryzen processzorokon a PawnIO
+     kernel-illesztőprogramon keresztül teljesítménykorlátokat (watt)
+     ír a processzor SMU egységébe.
+   - Windows-energiasémákat hoz létre, módosít és aktivál.
+   - Opcionálisan: NVIDIA GPU tuningolás (OC), hálózati prioritás
+     (QoS), indítási alkalmazások és tisztítási feladatok.
+
+2. KOCKÁZAT
+   Ezek a beállítások BIOS- / hardverszinten hatnak. A hibás vagy
+   szélsőséges értékek túlmelegedést, instabilitást, adatvesztést
+   vagy hardverkárosodást okozhatnak. A szoftvert "ADOTT
+   ÁLLAPOTÁBAN" biztosítjuk, mindenféle kifejezett vagy
+   hallgatólagos garancia nélkül. A HASZNÁLAT KIZÁRÓLAG A SAJÁT
+   FELELŐSSÉGÉRE TÖRTÉNIK. A fejlesztő semmilyen kárért nem vonható
+   felelősségre.
+
+3. KOMPATIBILITÁS
+   A NEXUS kizárólag HP laptopokhoz (OMEN / Victus) készült. Más
+   márkákon a ventilátor- és billentyűzetvilágítás-funkciók
+   kikapcsolva maradnak. A CPU teljesítménykorlátok csak ismert
+   mobil Ryzen családokon engedélyezettek.
+
+4. NINCS KAPCSOLAT
+   A NEXUS független projekt. Nem áll kapcsolatban a HP Inc., az
+   OMEN, az AMD vagy az NVIDIA vállalattal, és azok nem támogatják
+   vagy szponzorálják. Minden védjegy a megfelelő tulajdonosát
+   illeti.
+
+5. PawnIO
+   A PawnIO egy különálló, aláírt, nyílt forráskódú illesztőprogram,
+   amelyet namazso fejleszt, és saját licenc vonatkozik rá. Ha az
+   illesztőprogramot a NEXUS telepítette, a NEXUS eltávolításakor az
+   is törlődik; ha már korábban is telepítve volt, a program
+   rákérdez.
+
+6. BEÁLLÍTÁSOK
+   A beállításai a %APPDATA%\NEXUS mappában tárolódnak, és a
+   frissítések során megmaradnak.
+
+Az "Elfogadom a szerződést" lehetőség kiválasztásával megerősíti,
+hogy elolvasta ezeket a feltételeket, és elfogadja a kockázatokat.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus

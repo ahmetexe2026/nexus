@@ -1,0 +1,54 @@
+﻿NEXUS PRESTATIECENTRUM - GEBRUIKSVOORWAARDEN
+============================================
+
+Lees dit zorgvuldig voordat u installeert.
+
+1. WAT HET DOET
+   NEXUS bestuurt uw hardware rechtstreeks:
+   - Schrijft ventilatorsnelheid, thermische modus,
+     toetsenbordverlichting en batterij-instellingen via de
+     WMI-interface van het HP BIOS.
+   - Schrijft op ondersteunde mobiele AMD Ryzen-CPU's
+     vermogenslimieten (watt) naar de SMU van de CPU via het
+     PawnIO-kernelstuurprogramma.
+   - Maakt, wijzigt en activeert Windows-energiebeheerschema's.
+   - Optioneel: overklokken (OC) van NVIDIA-GPU's, netwerkprioriteit
+     (QoS), opstart-apps en opschoontaken.
+
+2. RISICO
+   Deze instellingen werken op BIOS- / hardwareniveau. Onjuiste of
+   extreme waarden kunnen oververhitting, instabiliteit, gegevens-
+   verlies of hardwareschade veroorzaken. De software wordt geleverd
+   "ZOALS DEZE IS", zonder enige garantie, uitdrukkelijk of
+   stilzwijgend. U GEBRUIKT HET VOLLEDIG OP EIGEN RISICO.
+   De ontwikkelaar kan niet aansprakelijk worden gesteld voor enige
+   schade.
+
+3. COMPATIBILITEIT
+   NEXUS is uitsluitend ontworpen voor HP-laptops (OMEN / Victus).
+   Bij andere merken blijven de ventilator- en toetsenbordverlichting-
+   functies uitgeschakeld. CPU-vermogenslimieten worden alleen
+   ingeschakeld op bekende mobiele Ryzen-families.
+
+4. GEEN BANDEN
+   NEXUS is een onafhankelijk project. Het is niet gelieerd aan, noch
+   goedgekeurd of gesponsord door HP Inc., OMEN, AMD of NVIDIA. Alle
+   handelsmerken zijn eigendom van hun respectieve eigenaren.
+
+5. PawnIO
+   PawnIO is een afzonderlijk, ondertekend opensourcestuurprogramma
+   van namazso met een eigen licentie. Als NEXUS het stuurprogramma
+   heeft geïnstalleerd, wordt het samen met NEXUS verwijderd; als het
+   al aanwezig was, wordt u om een keuze gevraagd.
+
+6. INSTELLINGEN
+   Uw instellingen worden opgeslagen in %APPDATA%\NEXUS en blijven
+   bij updates behouden.
+
+Door "Ik accepteer de licentieovereenkomst" te selecteren, bevestigt
+u dat u deze voorwaarden hebt gelezen en de risico's aanvaardt.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus

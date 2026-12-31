@@ -1,0 +1,51 @@
+﻿NEXUS YDELSESCENTER - BRUGSVILKÅR
+=================================
+
+Læs venligst grundigt før installation.
+
+1. HVAD PROGRAMMET GØR
+   NEXUS styrer din hardware direkte:
+   - Skriver blæserhastighed, termisk tilstand, tastaturlys og
+     batteriindstillinger via HP BIOS' WMI-grænseflade.
+   - På understøttede mobile AMD Ryzen-CPU'er skrives effektgrænser
+     (watt) til CPU'ens SMU via kernedriveren PawnIO.
+   - Opretter, ændrer og aktiverer strømstyringsplaner i Windows.
+   - Valgfrit: overclocking (OC) af NVIDIA-GPU'er, netværks-
+     prioritering (QoS), startprogrammer og oprydningsopgaver.
+
+2. RISIKO
+   Disse indstillinger virker på BIOS- / hardwareniveau. Forkerte
+   eller ekstreme værdier kan medføre overophedning, ustabilitet,
+   datatab eller hardwareskader. Softwaren leveres "SOM DEN ER",
+   uden nogen form for garanti, udtrykkelig eller underforstået.
+   DU BRUGER DEN UDELUKKENDE PÅ EGEN RISIKO.
+   Udvikleren kan ikke holdes ansvarlig for nogen skade.
+
+3. KOMPATIBILITET
+   NEXUS er udelukkende designet til bærbare HP-computere (OMEN /
+   Victus). På andre mærker forbliver blæser- og tastaturlys-
+   funktionerne deaktiveret. CPU-effektgrænser aktiveres kun på
+   kendte mobile Ryzen-familier.
+
+4. INGEN TILKNYTNING
+   NEXUS er et uafhængigt projekt. Det er ikke tilknyttet, godkendt
+   eller sponsoreret af HP Inc., OMEN, AMD eller NVIDIA. Alle
+   varemærker tilhører deres respektive ejere.
+
+5. PawnIO
+   PawnIO er en separat, signeret open source-driver fra namazso med
+   sin egen licens. Hvis NEXUS installerede driveren, fjernes den,
+   når NEXUS afinstalleres; hvis den allerede var installeret, bliver
+   du spurgt.
+
+6. INDSTILLINGER
+   Dine indstillinger gemmes i %APPDATA%\NEXUS og bevares ved
+   opdateringer.
+
+Ved at vælge "Jeg accepterer aftalen" bekræfter du, at du har læst
+disse vilkår og accepterer risiciene.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus

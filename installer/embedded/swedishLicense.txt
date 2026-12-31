@@ -1,0 +1,51 @@
+﻿NEXUS PRESTANDACENTER - ANVÄNDARVILLKOR
+=======================================
+
+Läs noggrant före installationen.
+
+1. VAD PROGRAMMET GÖR
+   NEXUS styr din maskinvara direkt:
+   - Skriver fläkthastighet, termiskt läge, tangentbordsbelysning och
+     batteriinställningar via WMI-gränssnittet i HP BIOS.
+   - På mobila AMD Ryzen-processorer som stöds skrivs effektgränser
+     (watt) till processorns SMU via kärndrivrutinen PawnIO.
+   - Skapar, ändrar och aktiverar energischeman i Windows.
+   - Valfritt: överklockning (OC) av NVIDIA-grafikkort, nätverks-
+     prioritering (QoS), autostartprogram och rensningsuppgifter.
+
+2. RISK
+   Dessa inställningar verkar på BIOS- / maskinvarunivå. Felaktiga
+   eller extrema värden kan orsaka överhettning, instabilitet,
+   dataförlust eller maskinvaruskador. Programvaran tillhandahålls
+   "I BEFINTLIGT SKICK", utan några garantier, uttryckliga eller
+   underförstådda. DU ANVÄNDER DEN HELT PÅ EGEN RISK.
+   Utvecklaren kan inte hållas ansvarig för någon skada.
+
+3. KOMPATIBILITET
+   NEXUS är endast utformat för bärbara HP-datorer (OMEN / Victus).
+   På andra märken förblir fläkt- och tangentbordsbelysnings-
+   funktionerna avstängda. CPU-effektgränser aktiveras endast på
+   kända mobila Ryzen-familjer.
+
+4. INGEN ANKNYTNING
+   NEXUS är ett oberoende projekt. Det är inte knutet till, godkänt
+   eller sponsrat av HP Inc., OMEN, AMD eller NVIDIA. Alla varumärken
+   tillhör sina respektive ägare.
+
+5. PawnIO
+   PawnIO är en separat, signerad drivrutin med öppen källkod från
+   namazso och har en egen licens. Om NEXUS installerade drivrutinen
+   tas den bort när NEXUS avinstalleras; om den redan fanns får du en
+   fråga.
+
+6. INSTÄLLNINGAR
+   Dina inställningar lagras i %APPDATA%\NEXUS och behålls vid
+   uppdateringar.
+
+Genom att välja "Jag accepterar avtalet" bekräftar du att du har
+läst dessa villkor och accepterar riskerna.
+
+--
+License: PolyForm Noncommercial 1.0.0 (LICENSE.md)
+Copyright (c) 2026 ahmetexe2026
+https://github.com/ahmetexe2026/nexus
