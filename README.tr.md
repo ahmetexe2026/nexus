@@ -39,6 +39,15 @@
 
 Tanıtım videosu (indirilir): [Türkçe](https://github.com/ahmetexe2026/nexus/releases/latest/download/NEXUS_Tanitim_TR.mp4) · [İngilizce](https://github.com/ahmetexe2026/nexus/releases/latest/download/NEXUS_Promo_EN.mp4)
 
+## Ne kadar kaynak kullanır?
+
+| | RAM | İşlemci |
+|---|---|---|
+| Tepside | 55–70 MB | %0,1–0,2 |
+| Pencere açıkken | yaklaşık 65 MB | %0,2–0,3 |
+
+1.0.0 sürümüyle test laptopunda (Ryzen 7 7840HS, Windows 11) ölçüldü; prize takılıydı, oyun açık değildi. RAM, Görev Yöneticisi'nde görünen değerdir; işlemci, tüm işlemcinin yüzdesidir. Senin laptopunda, oyun sırasında ve AI modu açıkken rakamlar değişebilir.
+
 ## Hakkında
 
 NEXUS, OMEN Gaming Hub'ın yavaşlığından ve eksiklerinden sıkılıp tek bir HP Victus 16 üzerinde geliştirildi. Fan devirleri, termal modlar, Ryzen watt sınırları, GPU gücü ve pil davranışı o laptopta ölçülerek ayarlandı.
@@ -88,7 +97,7 @@ Başka bir modelde ya da BIOS sürümünde bazı özellikler kapalı veya kısı
 | İşlemci watt sınırları | AMD Ryzen 7040 / 8040 (Phoenix, Hawk Point) |
 | GPU gücü ve hız aşırtma | NVIDIA RTX; diğer ekran kartlarında temel özellikler |
 | .NET Framework 4.8 | Windows 11'de ve güncel Windows 10'da hazır gelir |
-| Bellek / disk | Tepside yaklaşık 85 MB RAM ve %0,2 işlemci, 35 MB disk |
+| Disk | 35 MB |
 
 Diğer laptoplarda güç planları, temizlik, oyun modu, ağ ve ölçümler çalışır.
 

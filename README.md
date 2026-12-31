@@ -39,6 +39,15 @@
 
 Promo video (download): [English](https://github.com/ahmetexe2026/nexus/releases/latest/download/NEXUS_Promo_EN.mp4) · [Turkish](https://github.com/ahmetexe2026/nexus/releases/latest/download/NEXUS_Tanitim_TR.mp4)
 
+## Resource usage
+
+| | RAM | CPU |
+|---|---|---|
+| In the tray | 55–70 MB | 0.1–0.2% |
+| Window open | about 65 MB | 0.2–0.3% |
+
+Measured on the test laptop (Ryzen 7 7840HS, Windows 11) with version 1.0.0, plugged in, no game running. RAM is the value Task Manager shows, CPU is the share of the whole processor. The numbers may differ on your laptop, during games and with the AI mode on.
+
 ## About
 
 NEXUS grew out of frustration with how slow and limited OMEN Gaming Hub was, and was developed on a single HP Victus 16. Fan speeds, thermal modes, Ryzen wattage limits, GPU power and battery behaviour were tuned with measurements on that laptop.
@@ -88,7 +97,7 @@ On another model or BIOS version some features may be disabled or limited. On no
 | CPU wattage limits | AMD Ryzen 7040 / 8040 (Phoenix, Hawk Point) |
 | GPU power and overclock | NVIDIA RTX; basic features on other GPUs |
 | .NET Framework 4.8 | Built into Windows 11 and up-to-date Windows 10 |
-| Memory / disk | About 85 MB RAM and 0.2% CPU in the tray, 35 MB on disk |
+| Disk | 35 MB |
 
 On other laptops, power plans, cleanup, game mode, network and monitoring work.
 
