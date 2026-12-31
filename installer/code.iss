@@ -50,6 +50,9 @@ function RunHidden(FileName, Params: String): Integer;
 var
   Rc: Integer;
 begin
+  // Klasörsüz ad verilirse yalnızca Windows'un kendi klasöründeki dosya çalışır.
+  if Pos('\', FileName) = 0 then
+    FileName := ExpandConstant('{sys}\') + FileName;
   if Exec(FileName, Params, '', SW_HIDE, ewWaitUntilTerminated, Rc) then
     Result := Rc
   else
@@ -515,6 +518,9 @@ begin
     begin
       Log('Ayarlar yedeklendi ve sifirlandi');
       Had := False;
+      // Programın kendi yedeği de kenara alınır; yoksa sıfırlanan ayarlar oradan geri gelebilir.
+      if FileExists(SettingsDir + '\ayarlar.onceki') then
+        RenameFile(SettingsDir + '\ayarlar.onceki', SettingsDir + '\ayarlar.onceki.yedek-' + GetDateTimeString('yyyymmdd-hhnnss', #0, #0));
     end
     else
       Log('Ayarlar yedeklenemedi');

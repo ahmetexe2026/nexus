@@ -3,11 +3,11 @@
 
 [TÜRKÇE]
   1) NEXUS_Kurulum.exe dosyasını çalıştırın (yönetici izni ister).
-  2) Dili seçin: Türkçe / English.
+  2) Dili seçin (22 kurulum dili).
   3) Kullanım koşullarını okuyup kabul edin. NEXUS; HP BIOS (WMI) fan / termal
      ayarlarını, PawnIO sürücüsüyle Ryzen SMU güç sınırlarını ve Windows güç
-     planlarını değiştirir. Yalnızca HP dizüstüler içindir; HP veya AMD ile
-     bağlantısı yoktur. Kullanım sizin sorumluluğunuzdadır.
+     planlarını değiştirir. Fan, termal mod ve klavye ışığı yalnızca
+     HP Victus / OMEN'de çalışır; HP veya AMD ile bağlantısı yoktur. Kullanım sizin sorumluluğunuzdadır.
   4) Kurulum klasörü: C:\Program Files\NEXUS (değiştirilebilir).
   5) Bileşen ve seçenekleri seçin; her birine tıklayınca açıklaması görünür.
   6) Bitince "NEXUS'u başlat" ile açın.
@@ -19,10 +19,11 @@
 
 [ENGLISH]
   1) Run NEXUS_Kurulum.exe (asks for administrator rights).
-  2) Pick the language: Türkçe / English.
+  2) Pick the language (22 setup languages).
   3) Read and accept the terms. NEXUS changes HP BIOS (WMI) fan / thermal
      settings, Ryzen SMU power limits through the PawnIO driver, and Windows
-     power plans. For HP laptops only; not affiliated with HP or AMD.
+     power plans. Fans, thermal mode and keyboard light work only on
+     HP Victus / OMEN; not affiliated with HP or AMD.
      Use at your own risk.
   4) Install folder: C:\Program Files\NEXUS (can be changed).
   5) Choose components and options; click one to see its explanation.

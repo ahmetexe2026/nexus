@@ -593,9 +593,25 @@ internal static class PowerCtl
 		W(bAL, SUB_PROC, FREQ1, 0);
 	}
 
-	public static void SetOverlayRaw(Guid overlay)
+	// Geri alma: adaptör ve pil için kullanıcının ayrı ayrı seçtiği güç modları yazılır.
+	// Kayıt defterindeki yere yalnızca SYSTEM yazabildiği için Windows 11'in kendi işlevleri kullanılır;
+	// onlar yoksa (Windows 10) yalnızca o anki kaynağın değeri geri alınabilir.
+	public static void SetOverlayRaw(Guid ac, Guid dc)
 	{
-		SetOverlay(overlay);
+		try
+		{
+			Guid now = U.OnAc() ? ac : dc;
+			Native.PowerSetActiveOverlayScheme(ref now);
+			Native.PowerSetUserConfiguredACPowerMode(ref ac);
+			Native.PowerSetUserConfiguredDCPowerMode(ref dc);
+		}
+		catch (EntryPointNotFoundException)
+		{
+		}
+		catch (Exception ex)
+		{
+			Program.LogError("Windows güç modu geri alınamadı", ex);
+		}
 	}
 
 	// Planlar silindi: bir sonraki mod seçiminde yeniden oluşturulsun.

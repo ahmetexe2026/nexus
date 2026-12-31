@@ -9,7 +9,7 @@
 <p align="center"><img src="docs/img/panel.jpg" width="800" alt="NEXUS Kontrol Paneli"></p>
 
 > **Tek bir laptopta test edildi:** HP Victus 16-s0xxx (anakart 8BD4, Ryzen 7 7840HS, RTX 4070 Laptop).
-> Diğer 112 Victus ve OMEN anakartı için destek deneyseldir. Seninki bunlardan biriyse önce **Fan & Soğutma → Fan testi ve rapor** düğmesini dene.
+> Diğer 111 Victus ve OMEN anakartı için destek deneyseldir. Seninki bunlardan biriyse önce **Fan & Soğutma → Fan testi ve rapor** düğmesini dene.
 
 ## Özellikler
 
@@ -18,7 +18,7 @@
 | **4 güç modu** | Sessiz, Dengeli, Performans, Maksimum. Windows güç planı, HP BIOS termal modu ve GPU gücü birlikte ayarlanır; ekran parlaklığı sabit kalır. |
 | **NEXUS × AI** | Yüke, oyuna, sıcaklığa ve pile bakıp modu, watt'ı ve fanları kendisi seçer; hangi uygulamada hangi modu sevdiğini öğrenir. |
 | **NEXUS × AEGIS** | Pil kalkanı: kendi güç planı, 60 Hz, pilde 10 W / 55°C sınırı, Sessiz'de kilitli fanlar, yavaşlatılan arka plan uygulamaları, duraklatılan Wallpaper Engine. İndirmelere dokunmaz. |
-| **Fan kontrolü** | Otomatik, Sessiz (en fazla 2500 rpm), Maksimum, Manuel, Akıllı Eğri ve AI. CPU 92°C ya da GPU 85°C olursa Manuel, Eğri ve Sessiz modda da fanlar tam hıza çıkar. |
+| **Fan kontrolü** | Otomatik, Sessiz (55°C'ye kadar en fazla 2500 rpm, üstünde normal eğri), Maksimum, Manuel, Akıllı Eğri ve AI. CPU 92°C ya da GPU 85°C olursa Manuel, Eğri ve Sessiz modda da fanlar tam hıza çıkar. |
 | **Oyun modu** | Oyun açılınca Maksimum mod, NVIDIA GPU ve ağ önceliği. |
 | **Oyun üstü panel (Shift+F2)** | FPS, sıcaklık, fan ve ping gösteren, sürüklenebilir panel; tam ekran oyunlarda da görünür. |
 | **NEXUS × FALCON** | Akıcılık modu, kare süresi takibi, ekran nişangâhı, cm/360 hesaplayıcı; nişan, reaksiyon ve fare Hz testli antrenman merkezi. |
@@ -82,7 +82,7 @@ Başka bir modelde ya da BIOS sürümünde bazı özellikler kapalı veya kısı
    Get-FileHash .\NEXUS_Kurulum.exe -Algorithm SHA256
    ```
 
-   1.0.0 için SHA-256: `52EF17A43E79C8D8B20801DE8266A40E0F464F8954A2D419FE7B7CC4020F0D06`
+   1.0.0 için SHA-256: `4C97631721E0A1A1092D0AFFB249DB90F218077D583E3C470CBE0D0EFC7886F4`
 3. Dilini seç (22 kurulum dili). Kurulum işlemcini, modelini ve ekran kartını tanır, neyin çalışacağını gösterir.
 4. Bileşenleri seç: PawnIO sürücüsü, dil paketleri, tema görselleri, Windows ile başlat, OMEN tuşu. `C:\Program Files\NEXUS` klasörüne kurulur.
 
@@ -167,6 +167,13 @@ NEXUS oyunun dosyalarına ve belleğine dokunmaz, tuş ya da fare makrosu yoktur
 </details>
 
 <details>
+<summary><b>Görev Yöneticisi hep taban hızı (örneğin 3,80 GHz) gösteriyor, işlemcim takılı mı kaldı?</b></summary>
+
+Büyük olasılıkla hayır. Kasım 2026 güncellemelerinden (KB5132057 ve sonrası) beri Windows 11'de [Microsoft'un doğruladığı bir hata](https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2) var: Görev Yöneticisi taban hızda takılı görünebiliyor. Test laptopunda orada 3,80 GHz yazarken işlemci gerçekte 4,0–4,6 GHz'de çalışıyordu. Gerçek hızı NEXUS'un Kontrol Paneli gösterir. Sessiz ve Dengeli'de turbo bilerek kapalıdır, orada işlemci taban hızının üstüne çıkmaz.
+
+</details>
+
+<details>
 <summary><b>HP olmayan laptopta çalışır mı?</b></summary>
 
 Güç planları, temizlik, oyun modu, ağ ve ölçümler çalışır. Fan, klavye ışığı ve GPU güç modu yalnızca HP Victus ve OMEN'de vardır. Mac ve Linux desteklenmez.
@@ -191,8 +198,10 @@ NEXUS'u yalnızca kullanmak istiyorsan bu bölümü atla, yukarıdaki kurulum do
 .NET SDK 10 ya da yenisi, kurulum dosyası için de Inno Setup 6 gerekir.
 
 ```powershell
-.\build.ps1            # build\NEXUS.exe
-.\build.ps1 -Kurulum   # ayrıca installer\Output\NEXUS_Kurulum.exe
+# build\NEXUS.exe
+powershell -ExecutionPolicy Bypass -File build.ps1
+# ayrıca installer\Output\NEXUS_Kurulum.exe
+powershell -ExecutionPolicy Bypass -File build.ps1 -Kurulum
 ```
 
 Kurulum dosyasında her şey var, ama buradaki kaynak kodda iki şey yok:

@@ -160,7 +160,7 @@ internal static class Vault
 
 		public Action GpuClocks = () => Sys.GpuClockReset();
 
-		public Action<Guid> SetOverlay = (Guid g) => PowerCtl.SetOverlayRaw(g);
+		public Action<Guid, Guid> SetOverlay = (Guid ac, Guid dc) => PowerCtl.SetOverlayRaw(ac, dc);
 
 		public Func<int, List<string>> Games = (int unused) => FrameGen.RestoreAll();
 
@@ -998,8 +998,12 @@ internal static class Vault
 			r.Done.Add(n + " NEXUS güç planı silindi");
 			if (!dry)
 			{
-				string ov = OrigOf(RegKey("HKLM", SCHEMES, "ActiveOverlayAcPowerScheme"));
-				Hw.SetOverlay((!legacy && ov != null && ov != None && Guid.TryParse(ov.Substring(2), out var g)) ? g : Guid.Empty);
+				Guid Saved(string name)
+				{
+					string ov = OrigOf(RegKey("HKLM", SCHEMES, name));
+					return (!legacy && ov != null && ov != None && Guid.TryParse(ov.Substring(2), out var g)) ? g : Guid.Empty;
+				}
+				Hw.SetOverlay(Saved("ActiveOverlayAcPowerScheme"), Saved("ActiveOverlayDcPowerScheme"));
 			}
 			r.Done.Add("Windows güç modu");
 		}

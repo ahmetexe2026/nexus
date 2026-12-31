@@ -2,8 +2,8 @@
 
 | Part | Used for | License |
 |---|---|---|
-| `assets/RyzenSMU.bin` from [PawnIO.Modules](https://github.com/namazso/PawnIO.Modules) by namazso | Ryzen power limits and temperature | LGPL-2.1 (source at the link) |
-| [PawnIO](https://github.com/namazso/PawnIO) driver by namazso, installed by the setup, not in this repository | Loads the module above | GPL-2.0 |
+| `assets/RyzenSMU.bin` from [PawnIO.Modules](https://github.com/namazso/PawnIO.Modules) by namazso | Ryzen power limits and temperature | [LGPL-2.1](licenses/LGPL-2.1.txt) (source at the link) |
+| [PawnIO](https://github.com/namazso/PawnIO) driver by namazso, installed by the setup, not in this repository | Loads the module above | [GPL-2.0](licenses/GPL-2.0.txt) (source at the link) |
 | [OmenCore](https://github.com/theantipopau/omencore) by TheAntiPopAU | Board and BIOS information in `Nexus/HpModel.cs` | MIT, text below |
 | Linux [hp-wmi](https://github.com/torvalds/linux/blob/master/drivers/platform/x86/hp/hp-wmi.c) driver | Board list and command values, no code copied | GPL-2.0-or-later |
 

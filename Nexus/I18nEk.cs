@@ -72,7 +72,7 @@ internal static class I18nEk
 		"Lossless Scaling'i bir kez açıp kapat (ayar dosyası yok)", "Open and close Lossless Scaling once (no settings file yet)",
 		"Lossless Scaling ayar dosyası tanınmadı", "Lossless Scaling settings file not recognised",
 		"Yüke, oyuna, pile ve ısıya göre Dengeli / Performans arasında geçer (Maksimum elle ya da oyunda otomatik).", "Switches between Balanced and Performance by load, games, battery and heat (Maximum is chosen by you).",
-		"Boşta 8-10 W, yük gelince anında artırır; işlemci işi kadar güç alır.", "8-10 W when idle, raised at once under load; the CPU gets only the power it needs.",
+		"Performans modunda prizde 45 W'ta kalır, ısınınca kısar; pilde gücü yüke göre ayarlar.", "Stays at 45 W in Performance mode when plugged in and drops when hot; on battery it follows the load.",
 		"Oyunda darboğaza göre 80 / 95 / 120 W, ısınınca bir kademe düşer.", "80 / 95 / 120 W in games depending on the bottleneck, one step down when hot.",
 		"Sıcaklık hızla artarsa fanları erken açar, 92°C üstünde gücü kısar.", "Starts the fans early when temperature climbs fast, cuts power above 92°C.",
 		"Her uygulamanın yükünü öğrenir; açıldığı an doğru gücü hazırlar.", "Learns the load of each app and prepares the right power as soon as it opens.",

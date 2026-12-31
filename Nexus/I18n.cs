@@ -181,7 +181,7 @@ internal static class I18n
 		"Başka bir fan modu seçersen AI fan yönetimini bırakır; NEXUS × AI menüsündeki \"Fan yönetimi\" ile geri açabilirsin.", "If you pick another fan mode, the AI stops managing the fans; turn it back on with \"Fan control\" in the NEXUS × AI menu.",
 		"Akıcılık · FALCON", "Smoothness · FALCON",
 		"Isı ve yüke göre AI yönetir", "AI manages by heat and load",
-		"48°C altı en düşük hız · en fazla 2500 rpm", "lowest below 48°C · up to 2500 rpm",
+		"55°C'ye kadar en fazla 2500 rpm", "up to 2500 rpm below 55°C",
 		"Oyunda ekranın en yüksek Hz'i, pilde / günlük kullanımda 60 Hz pil ömrünü uzatır. Tek tıkla ikisi arasında geçiş yapar.", "The highest refresh rate for games; 60 Hz on battery / everyday use lasts longer. One click switches between them.",
 		"Kapalı · şarj her zaman %100'e kadar dolar.", "Off · always charges to 100%.",
 		"Donanım uyumluluğu", "Hardware compatibility",

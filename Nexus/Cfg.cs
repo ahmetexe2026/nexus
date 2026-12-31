@@ -562,6 +562,7 @@ internal class Cfg
 	}
 
 	// Ani kapanmada dosya boş ya da sıfırlarla dolu kalabilir: öyleyse null.
+	// Kurulumun yazdığı ilk dosyada "mode=" yoktur, yalnızca dil ve seçenekler vardır; o da geçerlidir.
 	private static string[] ReadValid(string path)
 	{
 		try
@@ -571,7 +572,7 @@ internal class Cfg
 				return null;
 			}
 			string text = File.ReadAllText(path, Encoding.UTF8);
-			return (text.IndexOf('\0') >= 0 || text.IndexOf("mode=", StringComparison.Ordinal) < 0) ? null : text.Replace("\r", "").Split('\n');
+			return (text.IndexOf('\0') >= 0 || (text.IndexOf("mode=", StringComparison.Ordinal) < 0 && text.IndexOf("v4=", StringComparison.Ordinal) < 0)) ? null : text.Replace("\r", "").Split('\n');
 		}
 		catch
 		{

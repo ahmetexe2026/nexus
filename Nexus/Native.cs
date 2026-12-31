@@ -127,6 +127,12 @@ internal static class Native
 	[DllImport("powrprof.dll")]
 	public static extern uint PowerSetActiveOverlayScheme(ref Guid overlay);
 
+	[DllImport("powrprof.dll")]
+	public static extern uint PowerSetUserConfiguredACPowerMode(ref Guid mode);
+
+	[DllImport("powrprof.dll")]
+	public static extern uint PowerSetUserConfiguredDCPowerMode(ref Guid mode);
+
 	[DllImport("kernel32.dll")]
 	public static extern bool GetSystemTimes(out long idle, out long kernel, out long user);
 

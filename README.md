@@ -9,7 +9,7 @@
 <p align="center"><img src="docs/img/en/panel.jpg" width="800" alt="NEXUS dashboard"></p>
 
 > **Tested on one laptop:** HP Victus 16-s0xxx (board 8BD4, Ryzen 7 7840HS, RTX 4070 Laptop).
-> Support for 112 other Victus and OMEN boards is experimental. If yours is one of them, start with **Fans & Cooling → Fan test & report**.
+> Support for 111 other Victus and OMEN boards is experimental. If yours is one of them, start with **Fans & Cooling → Fan test & report**.
 
 ## Features
 
@@ -18,7 +18,7 @@
 | **4 power modes** | Quiet, Balanced, Performance, Maximum. Windows power plan, HP BIOS thermal mode and GPU power change together; screen brightness stays put. |
 | **NEXUS × AI** | Watches load, games, temperature and battery to pick the mode, wattage and fans, and learns your favourite mode for each app. |
 | **NEXUS × AEGIS** | Battery shield: its own power plan, 60 Hz, a 10 W / 55°C cap on battery, fans locked to Quiet, background apps slowed down, Wallpaper Engine paused. Downloads are not touched. |
-| **Fan control** | Auto, Quiet (up to 2500 rpm), Maximum, Manual, Smart Curve and AI. At 92°C CPU or 85°C GPU the fans go to full speed even in Manual, Curve and Quiet. |
+| **Fan control** | Auto, Quiet (up to 2500 rpm below 55°C, normal curve above), Maximum, Manual, Smart Curve and AI. At 92°C CPU or 85°C GPU the fans go to full speed even in Manual, Curve and Quiet. |
 | **Game mode** | Maximum mode, NVIDIA GPU and network priority when a game starts. |
 | **In-game panel (Shift+F2)** | Draggable panel with FPS, temperatures, fans and ping, also in fullscreen games. |
 | **NEXUS × FALCON** | Smoothness mode, frame time tracking, on-screen crosshair, cm/360 calculator and a training centre with aim, reaction and mouse Hz tests. |
@@ -82,7 +82,7 @@ On another model or BIOS version some features may be disabled or limited. On no
    Get-FileHash .\NEXUS_Kurulum.exe -Algorithm SHA256
    ```
 
-   SHA-256 of 1.0.0: `52EF17A43E79C8D8B20801DE8266A40E0F464F8954A2D419FE7B7CC4020F0D06`
+   SHA-256 of 1.0.0: `4C97631721E0A1A1092D0AFFB249DB90F218077D583E3C470CBE0D0EFC7886F4`
 3. Pick your language (22 setup languages). Setup recognises your CPU, model and GPU and shows what will work.
 4. Choose the components: PawnIO driver, language packs, theme images, start with Windows, OMEN key. It installs to `C:\Program Files\NEXUS`.
 
@@ -167,6 +167,13 @@ NEXUS does not touch game files or memory and has no key or mouse macros; it rea
 </details>
 
 <details>
+<summary><b>Task Manager stays at the base clock (for example 3.80 GHz). Is my CPU stuck?</b></summary>
+
+Most likely not. Since the November 2026 updates (KB5132057 and later) Windows 11 has a [bug confirmed by Microsoft](https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2): Task Manager can keep showing the base speed. On the test laptop it showed 3.80 GHz while the CPU was running at 4.0–4.6 GHz. The Dashboard in NEXUS shows the real speed. In Quiet and Balanced turbo is off on purpose, so there the CPU does not go above its base speed.
+
+</details>
+
+<details>
 <summary><b>Does it work on non-HP laptops?</b></summary>
 
 Power plans, cleanup, game mode, network and monitoring work. Fans, keyboard light and GPU power mode exist only on HP Victus and OMEN. Mac and Linux are not supported.
@@ -191,8 +198,10 @@ If you only want to use NEXUS, skip this section and use the installer above.
 You need the .NET SDK 10 or newer and, for the installer, Inno Setup 6.
 
 ```powershell
-.\build.ps1            # build\NEXUS.exe
-.\build.ps1 -Kurulum   # also installer\Output\NEXUS_Kurulum.exe
+# build\NEXUS.exe
+powershell -ExecutionPolicy Bypass -File build.ps1
+# also installer\Output\NEXUS_Kurulum.exe
+powershell -ExecutionPolicy Bypass -File build.ps1 -Kurulum
 ```
 
 The installer contains everything, but two things are not in the source code here:

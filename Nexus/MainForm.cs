@@ -120,7 +120,7 @@ internal partial class MainForm : Form
 	private static readonly AiFeat[] AiFeats = new AiFeat[11]
 	{
 		new AiFeat("aiplan", "Akıllı plan", "Yüke, oyuna, pile ve ısıya göre Dengeli / Performans arasında geçer (Maksimum elle ya da oyunda otomatik).", "\ue945"),
-		new AiFeat("aiwatt", "CPU güç yönetimi", "Boşta 8-10 W, yük gelince anında artırır; işlemci işi kadar güç alır.", "\ue9d9"),
+		new AiFeat("aiwatt", "CPU güç yönetimi", "Performans modunda prizde 45 W'ta kalır, ısınınca kısar; pilde gücü yüke göre ayarlar.", "\ue9d9"),
 		new AiFeat("aigpu", "GPU güç yönetimi", "Oyunda darboğaza göre 80 / 95 / 120 W, ısınınca bir kademe düşer.", "\ue964"),
 		new AiFeat("aifan", "Isı koruması", "Sıcaklık hızla artarsa fanları erken açar, 92°C üstünde gücü kısar.", "\ue9ca"),
 		new AiFeat("ailearn", "Uygulama öğrenme", "Her uygulamanın yükünü öğrenir; açıldığı an doğru gücü hazırlar.", "\ue8f1"),
@@ -8975,7 +8975,7 @@ internal partial class MainForm : Form
 			{ "Manuel", "CPU / GPU fanını sabit hıza al" },
 			{ "Akıllı Eğri", "Sıcaklığa göre senin eğrin" },
 			{ "AI", "Isı ve yüke göre AI yönetir" },
-			{ "Sessiz", "48°C altı en düşük hız · en fazla 2500 rpm" }
+			{ "Sessiz", "55°C'ye kadar en fazla 2500 rpm" }
 		};
 		Color[] array2 = new Color[6]
 		{
@@ -10584,6 +10584,14 @@ internal partial class MainForm : Form
 			else
 			{
 				val = (flag2 ? 8 : 6);
+			}
+			// Performans adaptörde: yük azken 10-15 W'a inmek CPU'yu 0,6-0,7 GHz'e düşürüyordu. Sınır modun kendi
+			// watt'ında kalır, yalnızca ısınınca kısılır; boştaki tüketimi bu sınır değil Windows belirler.
+			int modeW = PowerCtl.Modes[2].CpuW;
+			if (flag2 && curModeV == 2 && num7 < modeW)
+			{
+				num7 = modeW;
+				bn = "";
 			}
 			num7 = Math.Max(val, num7 - aiThermalCut);
 			int num8 = aiWatt;
@@ -13139,6 +13147,11 @@ internal partial class MainForm : Form
 		else if (m != null && m.Id == 2)
 		{
 			num = ((num <= 0) ? m.CpuW : Math.Min(num, m.CpuW));
+			if (profWatt <= 0 && AiWattActive && U.OnAc())
+			{
+				// Moda yeni geçildiğinde AI'nin önceki moddan kalan düşük watt'ı uygulanmaz.
+				num = Math.Max(num, m.CpuW - aiThermalCut);
+			}
 		}
 		else if (m != null && m.Id == 3)
 		{

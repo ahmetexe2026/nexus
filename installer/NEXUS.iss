@@ -36,6 +36,7 @@ Source: "..\build\NEXUS.exe"; DestDir: "{app}"; Components: core; Flags: ignorev
 Source: "..\assets\RyzenSMU.bin"; DestDir: "{app}"; Components: core; Flags: ignoreversion
 Source: "..\assets\KURULUM_OKU.txt"; DestDir: "{app}"; Components: core; Flags: ignoreversion
 Source: "..\LICENSE.md"; DestDir: "{app}"; Components: core; Flags: ignoreversion
+Source: "..\licenses\*.txt"; DestDir: "{app}\licenses"; Components: core; Flags: ignoreversion
 Source: "..\THIRD-PARTY.md"; DestDir: "{app}"; Components: core; Flags: ignoreversion
 Source: "..\assets\diller\*.txt"; DestDir: "{app}\diller"; Components: langs; Flags: ignoreversion
 Source: "..\assets\anime\*.jpg"; DestDir: "{app}\anime"; Components: anime; Flags: ignoreversion skipifsourcedoesntexist

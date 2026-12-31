@@ -2,7 +2,7 @@ NEXUS Performans Merkezi - Kurulum
 ==================================
 
 KURMAK ICIN:
-  "NEXUS_Kurulum.exe" dosyasini calistir, dili sec (Turkce / English), adimlari izle.
+  "NEXUS_Kurulum.exe" dosyasini calistir, dili sec (22 dil), adimlari izle.
   - NEXUS'u C:\Program Files\NEXUS klasorune kurar (program dosyasi NEXUS.exe)
   - Eski kurulum (C:\Program Files\GHOST ya da eski adli GHOST.exe) varsa yeni dosyalar yerlestikten sonra silinir;
     ayarlar korunur (eski %APPDATA%\GHOST klasoru %APPDATA%\NEXUS adina tasinir)
