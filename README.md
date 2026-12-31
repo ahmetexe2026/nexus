@@ -83,6 +83,8 @@ On another model or BIOS version some features may be disabled or limited. On no
    ```
 
    SHA-256 of 1.0.0: `4C97631721E0A1A1092D0AFFB249DB90F218077D583E3C470CBE0D0EFC7886F4`
+
+   Not sure about the file? See the [VirusTotal report](https://www.virustotal.com/gui/file/4c97631721e0a1a1092d0affb249db90f218077d583e3c470cbe0d0efc7886f4): 0 of 70 engines flagged it on 31 December 2026.
 3. Pick your language (22 setup languages). Setup recognises your CPU, model and GPU and shows what will work.
 4. Choose the components: PawnIO driver, language packs, theme images, start with Windows, OMEN key. It installs to `C:\Program Files\NEXUS`.
 
@@ -127,7 +129,7 @@ On other laptops, power plans, cleanup, game mode, network and monitoring work.
 <details>
 <summary><b>Windows warns about an unknown publisher. Is it safe?</b></summary>
 
-The installer is not code-signed, so SmartScreen warns. Compare the SHA-256 value above with your file before you run it. You can also read the source code here.
+The installer is not code-signed, so SmartScreen warns. On VirusTotal 0 of 70 engines flagged it ([report](https://www.virustotal.com/gui/file/4c97631721e0a1a1092d0affb249db90f218077d583e3c470cbe0d0efc7886f4), 31 December 2026). Compare the SHA-256 value above with your file before you run it. You can also read the source code here.
 
 </details>
 

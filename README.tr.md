@@ -83,6 +83,8 @@ Başka bir modelde ya da BIOS sürümünde bazı özellikler kapalı veya kısı
    ```
 
    1.0.0 için SHA-256: `4C97631721E0A1A1092D0AFFB249DB90F218077D583E3C470CBE0D0EFC7886F4`
+
+   Dosyadan şüphen varsa [VirusTotal raporuna](https://www.virustotal.com/gui/file/4c97631721e0a1a1092d0affb249db90f218077d583e3c470cbe0d0efc7886f4) bak: 31 Aralık 2026'da 70 motorun hiçbiri zararlı bulmadı.
 3. Dilini seç (22 kurulum dili). Kurulum işlemcini, modelini ve ekran kartını tanır, neyin çalışacağını gösterir.
 4. Bileşenleri seç: PawnIO sürücüsü, dil paketleri, tema görselleri, Windows ile başlat, OMEN tuşu. `C:\Program Files\NEXUS` klasörüne kurulur.
 
@@ -127,7 +129,7 @@ Diğer laptoplarda güç planları, temizlik, oyun modu, ağ ve ölçümler çal
 <details>
 <summary><b>Windows "bilinmeyen yayımcı" uyarısı veriyor, güvenli mi?</b></summary>
 
-Kurulum dosyası dijital imzalı değil, bu yüzden SmartScreen uyarır. Çalıştırmadan önce yukarıdaki SHA-256 değerini dosyanınkiyle karşılaştır. İstersen kaynak kodunu da buradan inceleyebilirsin.
+Kurulum dosyası dijital imzalı değil, bu yüzden SmartScreen uyarır. VirusTotal'da 70 motorun hiçbiri zararlı bulmadı ([rapor](https://www.virustotal.com/gui/file/4c97631721e0a1a1092d0affb249db90f218077d583e3c470cbe0d0efc7886f4), 31 Aralık 2026). Çalıştırmadan önce yukarıdaki SHA-256 değerini dosyanınkiyle karşılaştır. İstersen kaynak kodunu da buradan inceleyebilirsin.
 
 </details>
 
