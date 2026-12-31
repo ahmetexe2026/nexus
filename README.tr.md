@@ -3,6 +3,7 @@
 <p align="center">HP Victus ve OMEN laptoplar için fan, güç modu, ekran kartı, pil ve tema; hepsi tek programda.</p>
 <p align="center">
   <a href="https://github.com/ahmetexe2026/nexus/releases/latest/download/NEXUS_Kurulum.exe"><b>⬇ Windows için indir</b></a> ·
+  <a href="https://www.virustotal.com/gui/file/4c97631721e0a1a1092d0affb249db90f218077d583e3c470cbe0d0efc7886f4">🛡 VirusTotal: 0 / 70</a> ·
   <a href="README.md">English</a>
 </p>
 
